@@ -1,6 +1,23 @@
 {
  "noticias": [
   {
+   "id": "2026-11-28-palmeiras-e-tetracampeao-da-libertadores",
+   "data": "2026-11-28",
+   "editoria": "FUTEBOL-BRASIL",
+   "titulo": "Palmeiras vence o Estudiantes por 1 a 0 e é tetracampeão da Libertadores",
+   "resumo": "Ramón Sosa marcou aos 7 minutos do segundo tempo, em Montevidéu. É o quarto título continental do Palmeiras, que iguala o Flamengo como maior campeão brasileiro da competição.",
+   "texto": [
+    "O Palmeiras é tetracampeão da Copa Libertadores. Neste sábado (28), no Estádio Centenário, em Montevidéu, o time de Abel Ferreira venceu o Estudiantes, da Argentina, por 1 a 0.",
+    "O gol saiu aos 7 minutos do segundo tempo: Jhon Arias ajeitou de cabeça e Ramón Sosa marcou.",
+    "Com a conquista, o Palmeiras chega a quatro títulos da Libertadores e iguala o Flamengo como o clube brasileiro com mais taças da competição."
+   ],
+   "fonte": "Jovem Pan e A Gazeta",
+   "link": "https://jovempan.com.br/esportes/futebol/campeao-palmeiras-vence-o-estudiantes-e-leva-a-libertadores-28-11-2026/",
+   "imagem": "",
+   "foto": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/Estadio_Centenario_%28vista_a%C3%A9rea%29.jpg/1280px-Estadio_Centenario_%28vista_a%C3%A9rea%29.jpg",
+   "credito_foto": "Estádio Centenário, em Montevidéu, palco da final: Marcelo Campi / Wikimedia Commons, CC BY-SA 2.0"
+  },
+  {
    "id": "2026-11-28-rio-preto-sera-sede-da-copinha-2027",
    "data": "2026-11-28",
    "editoria": "ESPORTE",

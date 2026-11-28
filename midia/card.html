@@ -1,0 +1,142 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="robots" content="noindex" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@900&family=Inter:wght@600;800;900&display=block"
+      rel="stylesheet"
+    />
+    <!-- Arte de feed (quadrada) do Rio Preto Informa. Uso: card.html?t=Título&s=Linha+de+apoio&k=TAG&c=%23b3122e&f=URL_DA_FOTO&cr=Crédito
+     Abra no Chrome, tire a captura em escala 1 e suba no "Criar novo post" (corte 1:1 central). -->
+    <style>
+      html,
+      body {
+        margin: 0;
+        height: 100%;
+        overflow: hidden;
+      }
+      body {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        background: var(--cor);
+      }
+      .c {
+        position: relative;
+        height: 100vh;
+        width: 100vh;
+        overflow: hidden;
+        color: #fff;
+        font-family: Inter;
+        background: var(--cor);
+      }
+      .c img.f {
+        position: absolute;
+        inset: 0;
+        width: 100%;
+        height: 62%;
+        object-fit: cover;
+      }
+      .c .g {
+        position: absolute;
+        left: 0;
+        right: 0;
+        top: 30%;
+        height: 33%;
+        background: linear-gradient(
+          180deg,
+          rgba(0, 0, 0, 0) 0%,
+          var(--cor) 100%
+        );
+      }
+      .top {
+        position: absolute;
+        top: 2.6vh;
+        left: 3.2vh;
+        display: flex;
+        align-items: center;
+        gap: 1.2vh;
+        background: #fff;
+        color: #0b2a5b;
+        padding: 1vh 1.6vh;
+        border-radius: 0.8vh;
+      }
+      .top b {
+        font: 900 2.6vh/1 "Playfair Display";
+      }
+      .top i {
+        font: 800 1.3vh Inter;
+        letter-spacing: 0.45vh;
+        font-style: normal;
+        border-left: 0.2vh solid #f5b700;
+        padding-left: 1vh;
+      }
+      .t {
+        position: absolute;
+        left: 5vh;
+        right: 5vh;
+        bottom: 5vh;
+      }
+      .t .k {
+        display: inline-block;
+        background: #fff;
+        color: var(--cor);
+        font: 900 2.1vh Inter;
+        padding: 0.8vh 1.6vh;
+        border-radius: 0.6vh;
+        letter-spacing: 0.2vh;
+      }
+      .t h1 {
+        font: 900 5.6vh/1.04 Inter;
+        margin: 1.6vh 0 1.4vh;
+        letter-spacing: -0.12vh;
+      }
+      .t p {
+        font: 600 2.5vh/1.35 Inter;
+        margin: 0 0 1.8vh;
+        opacity: 0.95;
+      }
+      .t .s {
+        font: 800 2vh Inter;
+        color: #f5b700;
+      }
+      .cr {
+        position: absolute;
+        right: 1.2vh;
+        top: 1vh;
+        font: 600 1.15vh Inter;
+        opacity: 0.85;
+        text-shadow: 0 0 0.4vh #000;
+        max-width: 60%;
+        text-align: right;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="c">
+      <img class="f" id="f" />
+      <div class="g"></div>
+      <div class="cr" id="cr"></div>
+      <div class="top"><b>Rio Preto</b><i>INFORMA</i></div>
+      <div class="t">
+        <span class="k" id="k"></span>
+        <h1 id="t"></h1>
+        <p id="s"></p>
+        <div class="s">riopretoinforma.github.io</div>
+      </div>
+    </div>
+    <script>
+      const q = new URLSearchParams(location.search);
+      document.documentElement.style.setProperty(
+        "--cor",
+        q.get("c") || "#0B2A5B",
+      );
+      for (const id of ["t", "s", "k", "cr"])
+        document.getElementById(id).textContent = q.get(id) || "";
+      const f = q.get("f");
+      if (f) document.getElementById("f").src = f;
+      else document.getElementById("f").remove();
+    </script>
+  </body>
+</html>

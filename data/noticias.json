@@ -1,10 +1,68 @@
 {
   "noticias": [
     {
+      "id": "2026-11-28-defesa-civil-plano-de-contingencia-chuvas",
+      "data": "2026-11-28",
+      "editoria": "CIDADE",
+      "destaque": true,
+      "titulo": "Com alerta de chuva forte, Rio Preto apresenta novo plano contra enchentes no dia 3",
+      "resumo": "A Defesa Civil terminou a nova versão do Plano Municipal de Contingência, que organiza a resposta a chuvas intensas e estiagem. O texto será apresentado em audiência pública na Câmara, na quinta-feira (3), às 9h. Neste domingo (29), a cidade está em alerta laranja do Inmet para até 100 mm de chuva.",
+      "texto": [
+        "A Prefeitura de Rio Preto, pela Coordenadoria Municipal de Proteção e Defesa Civil (Compdec), preparou uma nova versão do Plano Municipal de Contingência (Plancon), o documento que diz o que cada órgão faz antes, durante e depois de um desastre.",
+        "O plano trata de prevenção, preparação, resposta e recuperação, e prevê ações conjuntas entre secretarias, órgãos estaduais e federais, concessionárias e moradores. Segundo a Prefeitura, a cidade tem vulnerabilidade altíssima a chuvas intensas entre novembro e março e enfrenta estiagem entre junho e outubro.",
+        "A minuta será apresentada em audiência pública na quinta-feira, 3 de dezembro, às 9h, na Câmara Municipal. Depois ainda recebe contribuições e passa por validação antes de ser aprovada. A audiência é aberta: é a hora de o morador de bairro que sofre com alagamento levar o problema.",
+        "O assunto chega em semana de alerta: o Inmet colocou Rio Preto e região em alerta laranja para domingo (29), com previsão de 50 a 100 mm de chuva em um dia. Em emergência, ligue 199 (Defesa Civil) ou 193 (Bombeiros)."
+      ],
+      "fonte": "Prefeitura de Rio Preto",
+      "link": "https://www.riopreto.sp.gov.br/noticias/defesa-civil-prepara-rio-preto-para-enfrentar-eventos-extremos",
+      "imagem": "",
+      "foto": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ac/Catedral_Metropolitana_de_S%C3%A3o_Jos%C3%A9_do_Rio_Preto%2C_SP.jpg/1280px-Catedral_Metropolitana_de_S%C3%A3o_Jos%C3%A9_do_Rio_Preto%2C_SP.jpg",
+      "credito_foto": "Imagem ilustrativa: Catedral de São José, Rio Preto. Marcos Morelli / Prefeitura de Rio Preto, via Wikimedia Commons, CC BY 2.0"
+    },
+    {
+      "id": "2026-11-28-philadelpho-interditada-corrida",
+      "data": "2026-11-28",
+      "editoria": "TRÂNSITO",
+      "titulo": "Avenida Philadelpho fica fechada das 15h deste sábado até as 11h de domingo para corrida",
+      "resumo": "Trecho da Avenida Philadelpho Manoel Gouveia Neto, entre as ruas Bela Vista e Francisco Larosa Sobrinho, fica interditado para a montagem de uma corrida de rua. A prova, de 3, 5 e 10 km, larga às 7h de domingo (29).",
+      "texto": [
+        "A Avenida Philadelpho Manoel Gouveia Neto fica totalmente interditada entre as ruas Bela Vista e Francisco Larosa Sobrinho das 15h deste sábado (28) até as 11h de domingo (29), para a montagem e a desmontagem de uma corrida de rua.",
+        "Quem segue no sentido bairro deve desviar pelas ruas Bela Vista, Totó Duarte e Francisco Larosa Sobrinho.",
+        "A prova tem percursos de 3, 5 e 10 km, com largada às 7h de domingo e chegada na própria Philadelpho. Durante a corrida há bloqueios rápidos: das 7h às 7h10 (Philadelpho, entre a Rua Francisco Larosa Sobrinho e a Av. Solon da Silva Varginha), das 7h às 7h50 (Av. Maria da Silva Doria, entre a Av. Danilo Galeazzi e a Philadelpho), das 7h às 8h20 (Philadelpho, entre a Maria da Silva Doria e a Av. Dr. Antônio Marques dos Santos), das 7h às 8h40 (Philadelpho, entre as ruas Dr. José Bignardi e General Glicério) e das 7h às 9h (Philadelpho, entre a General Glicério e a Bela Vista).",
+        "Atenção: domingo também tem alerta laranja de chuva forte do Inmet."
+      ],
+      "fonte": "Prefeitura de Rio Preto",
+      "link": "https://www.riopreto.sp.gov.br/noticias/avenida-philadelpho-tem-interdicao-para-corrida-no-sabado-e-no-domingo",
+      "imagem": "",
+      "foto": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ac/Catedral_Metropolitana_de_S%C3%A3o_Jos%C3%A9_do_Rio_Preto%2C_SP.jpg/1280px-Catedral_Metropolitana_de_S%C3%A3o_Jos%C3%A9_do_Rio_Preto%2C_SP.jpg",
+      "credito_foto": "Imagem ilustrativa: Catedral de São José, Rio Preto. Marcos Morelli / Prefeitura de Rio Preto, via Wikimedia Commons, CC BY 2.0"
+    },
+    {
+      "id": "2026-11-28-engenheiro-schmitt-99-anos",
+      "data": "2026-11-28",
+      "editoria": "LAZER",
+      "evento": {
+        "data": "2026-11-28",
+        "hora": "18h30",
+        "local": "Engenheiro Schmitt"
+      },
+      "titulo": "Engenheiro Schmitt faz 99 anos hoje com bolo, missa e baile dos anos 80",
+      "resumo": "O distrito de Engenheiro Schmitt comemora 99 anos neste sábado (28), com corte de bolo às 18h30, missa às 19h30 e o Baile dos Anos 80 das 19h às 23h, no Salão Comunitário.",
+      "texto": [
+        "O distrito de Engenheiro Schmitt completa 99 anos neste sábado (28) e abre a contagem para o centenário, em 2027.",
+        "A programação começa às 18h30, com o corte do bolo. Às 19h30 tem missa na Igreja Santa Apolônia, e das 19h às 23h acontece o Baile dos Anos 80 no Salão Comunitário (Rua Voluntários da Pátria, 341).",
+        "O distrito tem cerca de 31 mil moradores, segundo o Censo 2022, e nasceu em torno da estação ferroviária inaugurada em 1912."
+      ],
+      "fonte": "Prefeitura de Rio Preto",
+      "link": "https://www.riopreto.sp.gov.br/noticias/engenheiro-schmitt-celebra-99-anos-neste-sabado",
+      "imagem": "",
+      "foto": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ac/Catedral_Metropolitana_de_S%C3%A3o_Jos%C3%A9_do_Rio_Preto%2C_SP.jpg/1280px-Catedral_Metropolitana_de_S%C3%A3o_Jos%C3%A9_do_Rio_Preto%2C_SP.jpg",
+      "credito_foto": "Imagem ilustrativa: Catedral de São José, Rio Preto. Marcos Morelli / Prefeitura de Rio Preto, via Wikimedia Commons, CC BY 2.0"
+    },
+    {
       "id": "2026-11-27-inmet-alerta-laranja-chuva-rio-preto-domingo",
       "data": "2026-11-27",
       "editoria": "TEMPO",
-      "destaque": true,
       "titulo": "Inmet põe Rio Preto em alerta laranja: domingo pode ter até 100 mm de chuva",
       "resumo": "O Instituto Nacional de Meteorologia emitiu alerta laranja (perigo) de chuva acumulada para São José do Rio Preto e região, válido durante todo o domingo (29). A previsão é de 50 a 100 milímetros em um dia, com risco de alagamentos.",
       "texto": [

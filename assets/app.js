@@ -185,7 +185,7 @@ function montarTopo(ativa) {
   <header class="topo"><div class="wrap">
     <a class="marca" href="./">
       <img class="selo" src="${SELO}" alt="" onerror="this.remove()">
-      <div class="nome">RIBEIRÃO <span>INFORMA</span><small>NOTÍCIAS DE RIBEIRÃO PRETO</small></div>
+      <div class="nome">RIO PRETO <span>INFORMA</span><small>NOTÍCIAS DE SÃO JOSÉ DO RIO PRETO</small></div>
     </a>
     <div class="topo-dir"><button class="btn-avisos" type="button" hidden aria-label="Ativar avisos no celular">🔔 <span>Ativar avisos</span></button><button class="btn-instalar" type="button" hidden>📲 Instalar o app</button><nav class="redes" aria-label="Redes sociais">${redesHTML()}</nav></div>
   </div></header>

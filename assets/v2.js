@@ -28,7 +28,7 @@
     <header class="v2-topo"><div class="v2-wrap">
       <a class="v2-marca" href="${HOME}">
         <span class="v2-logo3d"><img src="${SELO}" alt=""></span>
-        <span class="v2-nome"><b>RIBEIRÃO</b> <i>INFORMA</i><small>Notícias de Rio Preto</small></span>
+        <span class="v2-nome"><b>RIO PRETO</b> <i>INFORMA</i><small>Notícias de Rio Preto</small></span>
       </a>
       <div class="v2-acoes">
         <button class="btn-avisos v2-btn ouro" type="button" hidden>🔔 <span>Ativar avisos</span></button>
@@ -44,7 +44,7 @@
     $("#rodape").innerHTML = `
     <footer class="v2-rodape"><div class="v2-wrap">
       <div class="v2-rod-marca"><span class="v2-logo3d"><img src="${SELO}" alt=""></span>
-        <div><b>RIBEIRÃO <i>INFORMA</i></b><p>Tudo o que acontece em São José do Rio Preto/SP. Cada notícia cita o veículo que publicou primeiro.</p></div></div>
+        <div><b>RIO PRETO <i>INFORMA</i></b><p>Tudo o que acontece em São José do Rio Preto/SP. Cada notícia cita o veículo que publicou primeiro.</p></div></div>
       <nav>${SECOES.map((s) => `<a href="${HOME}?secao=${s.slug}">${s.nome}</a>`).join("")}<a href="agenda.html">Agenda</a><a href="sobre.html">Quem somos</a></nav>
       <nav class="redes v2-redes">${redesHTML()}</nav>
     </div></footer>`;

@@ -1,0 +1,136 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@900&family=Inter:wght@600;800;900&display=block"
+      rel="stylesheet"
+    />
+    <style>
+      html,
+      body {
+        margin: 0;
+        height: 100%;
+        background: #071c3f;
+        overflow: hidden;
+      }
+      body {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+      }
+      .c {
+        position: relative;
+        height: 100vh;
+        width: 100vh;
+        overflow: hidden;
+        color: #fff;
+        font-family: Inter;
+      }
+      .c img.f {
+        position: absolute;
+        inset: 0;
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+      }
+      .c .g {
+        position: absolute;
+        inset: 0;
+        background: linear-gradient(
+          180deg,
+          rgba(7, 28, 63, 0.55) 0%,
+          rgba(7, 28, 63, 0.35) 35%,
+          rgba(7, 28, 63, 0.92) 68%,
+          #071c3f 100%
+        );
+      }
+      .m {
+        position: absolute;
+        top: 5.5vh;
+        left: 0;
+        right: 0;
+        text-align: center;
+      }
+      .m .r {
+        font: 900 7.4vh/1 "Playfair Display";
+        letter-spacing: -0.1vh;
+      }
+      .m .l {
+        width: 30vh;
+        margin: 1vh auto;
+        border-top: 0.45vh solid #fff;
+        border-bottom: 0.15vh solid #fff;
+        height: 0.5vh;
+      }
+      .m .i {
+        font: 800 3.4vh/1 Inter;
+        letter-spacing: 1.1vh;
+        margin-right: -1.1vh;
+        color: #f5b700;
+      }
+      .t {
+        position: absolute;
+        left: 6vh;
+        right: 6vh;
+        bottom: 6vh;
+      }
+      .t .k {
+        display: inline-block;
+        background: #f5b700;
+        color: #0b2a5b;
+        font: 900 2.1vh Inter;
+        padding: 0.8vh 1.6vh;
+        border-radius: 0.6vh;
+        letter-spacing: 0.2vh;
+      }
+      .t h1 {
+        font: 900 6.4vh/1.02 Inter;
+        margin: 1.8vh 0 1.6vh;
+        letter-spacing: -0.15vh;
+      }
+      .t p {
+        font: 600 2.6vh/1.35 Inter;
+        margin: 0 0 2vh;
+        opacity: 0.95;
+      }
+      .t .s {
+        font: 800 2.3vh Inter;
+        color: #f5b700;
+      }
+      .cr {
+        position: absolute;
+        right: 1.2vh;
+        top: 1vh;
+        font: 600 1.2vh Inter;
+        opacity: 0.75;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="c">
+      <img
+        class="f"
+        src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ac/Catedral_Metropolitana_de_S%C3%A3o_Jos%C3%A9_do_Rio_Preto%2C_SP.jpg/1280px-Catedral_Metropolitana_de_S%C3%A3o_Jos%C3%A9_do_Rio_Preto%2C_SP.jpg"
+      />
+      <div class="g"></div>
+      <div class="cr">
+        Foto: Marcos Morelli / Prefeitura de Rio Preto (CC BY 2.0)
+      </div>
+      <div class="m">
+        <div class="r">Rio Preto</div>
+        <div class="l"></div>
+        <div class="i">INFORMA</div>
+      </div>
+      <div class="t">
+        <span class="k">PRAZER!</span>
+        <h1>As notícias de Rio Preto, todo dia, sempre com fonte.</h1>
+        <p>
+          Cidade, serviço, trânsito, tempo, esporte, cultura e o que fazer no
+          fim de semana. Siga e ative as notificações.
+        </p>
+        <div class="s">Site e app: riopretoinforma.github.io</div>
+      </div>
+    </div>
+  </body>
+</html>

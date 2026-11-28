@@ -2,7 +2,7 @@
 // Para ligar uma rede nova, basta preencher o link dela aqui (vazio = escondida).
 const REDES = {
   whatsapp: "",
-  instagram: "",
+  instagram: "https://www.instagram.com/riopreto.informa/",
   facebook: "",
   tiktok: "",
   threads: "",

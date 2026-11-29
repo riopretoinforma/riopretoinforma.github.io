@@ -1,6 +1,23 @@
 {
  "noticias": [
   {
+   "id": "2026-11-29-prefeitura-anuncia-50-milhoes-para-a-saude",
+   "data": "2026-11-29",
+   "editoria": "CIDADE",
+   "titulo": "Prefeitura anuncia R$ 50 milhões para a saúde de Rio Preto",
+   "resumo": "O pacote prevê novas unidades e reformas, equipamentos, reforço na frota de veículos e uma unidade odontológica móvel.",
+   "texto": [
+    "A Prefeitura de Rio Preto anunciou um investimento de R$ 50 milhões na rede municipal de saúde.",
+    "Segundo a divulgação oficial, o dinheiro vai para novas unidades e reformas, para a modernização dos espaços e a compra de equipamentos, para o reforço da frota de veículos e para uma unidade odontológica móvel.",
+    "A divulgação não trouxe o cronograma das obras nem a lista completa das unidades. Nos comentários, moradores perguntaram em quais bairros ficam as novas unidades e pediram mais atendimento na zona norte. O Rio Preto Informa vai acompanhar o detalhamento."
+   ],
+   "fonte": "Prefeitura de Rio Preto (@prefriopreto)",
+   "link": "https://www.instagram.com/p/DgSMrw2xhsV/",
+   "imagem": "",
+   "foto": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4f/OS_UBS_Eldorado._Marcos_Morelli_SMCS._17-10-2023_%2853264883477%29.jpg/960px-OS_UBS_Eldorado._Marcos_Morelli_SMCS._17-10-2023_%2853264883477%29.jpg",
+   "credito_foto": "Imagem ilustrativa: vista aérea do bairro Eldorado, em Rio Preto. Marcos Morelli / Prefeitura de Rio Preto, CC BY 2.0"
+  },
+  {
    "id": "2026-11-28-palmeiras-e-tetracampeao-da-libertadores",
    "data": "2026-11-28",
    "editoria": "FUTEBOL-BRASIL",

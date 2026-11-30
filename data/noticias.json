@@ -1,6 +1,41 @@
 {
  "noticias": [
   {
+   "id": "2026-11-30-ibama-prazo-renegociar-dividas-termina-hoje",
+   "data": "2026-11-30",
+   "editoria": "SERVIÇO",
+   "titulo": "Último dia: prazo para renegociar dívida com o Ibama com até 50% de desconto termina nesta segunda",
+   "resumo": "Acordo vale para multas ambientais e cobranças de até 60 salários mínimos de pessoas físicas, microempresas e empresas de pequeno porte. Adesão é pela internet.",
+   "texto": [
+    "Termina nesta segunda-feira (30) o prazo para aderir ao acordo que permite renegociar dívidas com o Ibama, como multas ambientais e cobranças administrativas. O prazo, aberto no meio do ano, foi prorrogado até o fim de novembro.",
+    "Podem participar pessoas físicas, microempresas e empresas de pequeno porte com débitos inscritos em dívida ativa de até 60 salários mínimos. Na região de Rio Preto, a medida interessa principalmente a produtores rurais com multa ambiental em aberto.",
+    "Pelo edital da Advocacia-Geral da União (AGU), o desconto chega a 50% para pagamento à vista e diminui conforme o número de parcelas, com prazo de até 60 meses e parcela mínima de R$ 100. A adesão só vale depois do pagamento da primeira parcela ou da parcela única.",
+    "O pedido é feito pela internet, na plataforma Resolve Dívidas, no site da AGU (gov.br/agu). Débitos já parcelados ou suspensos por decisão judicial ficam de fora."
+   ],
+   "fonte": "g1 / Nosso Campo; AGU (Edital de Transação por Adesão 2/2026)",
+   "link": "https://www.gov.br/agu/pt-br/assuntos-1/resolve-dividas-agu",
+   "imagem": "",
+   "foto": "https://upload.wikimedia.org/wikipedia/commons/6/64/200_Brazil_real_Second_Obverse.jpg",
+   "credito_foto": "Imagem ilustrativa: cédula de R$ 200, Banco Central do Brasil / Wikimedia Commons, domínio público"
+  },
+  {
+   "id": "2026-11-30-anjo-da-guarda-voluntarios-criancas",
+   "data": "2026-11-30",
+   "editoria": "CIDADE",
+   "titulo": "Voluntários dão aula de inglês e fazem até conserto elétrico para manter projeto com 193 crianças em Rio Preto",
+   "resumo": "A Associação Anjo da Guarda atende alunos de 6 a 11 anos no contraturno escolar. Moradores doam tempo e o que sabem fazer.",
+   "texto": [
+    "A Associação Anjo da Guarda, de São José do Rio Preto, atende 193 estudantes de 6 a 11 anos no contraturno da escola, segundo reportagem do g1 Rio Preto.",
+    "Boa parte das atividades depende de voluntários. Moradores da cidade dão aulas de inglês e outras oficinas, e também ajudam na manutenção da entidade, com consertos elétricos e outros serviços.",
+    "No contraturno, as crianças ficam em atividade enquanto os pais trabalham. Quem quiser ajudar pode procurar a associação e oferecer tempo ou alguma habilidade."
+   ],
+   "fonte": "g1 Rio Preto",
+   "link": "https://g1.globo.com/sp/sao-jose-do-rio-preto-aracatuba/",
+   "imagem": "",
+   "foto": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b1/Colouring_pencils.jpg/1280px-Colouring_pencils.jpg",
+   "credito_foto": "Imagem ilustrativa. MichaelMaggs / Wikimedia Commons, CC BY-SA 3.0"
+  },
+  {
    "id": "2026-11-30-chapecoense-10-anos-regiao",
    "data": "2026-11-30",
    "editoria": "ESPORTE",

@@ -1,6 +1,41 @@
 {
  "noticias": [
   {
+   "id": "2026-11-30-fundo-social-brinquedos-escolas",
+   "data": "2026-11-30",
+   "editoria": "CIDADE",
+   "titulo": "Natal: Fundo Social começa a entregar brinquedos para 8,5 mil alunos de 30 escolas municipais",
+   "resumo": "Primeira entrega da campanha \"Juntos pelo Natal\" foi nesta segunda, no Solo Sagrado, para 260 crianças. Programação segue até 15 de dezembro.",
+   "texto": [
+    "O Fundo Social de Solidariedade de Rio Preto começou nesta segunda-feira (30) a entregar os brinquedos da campanha de Natal \"Juntos pelo Natal\". A primeira parada foi a Escola Municipal Professor Clóvis Sanfelice, no Solo Sagrado, com 260 crianças atendidas.",
+    "Ao todo, a campanha vai chegar a mais de 8.500 estudantes de 30 escolas da rede municipal. As entregas são escalonadas, por região da cidade, e vão até 15 de dezembro.",
+    "A Prefeitura não divulgou o calendário completo por escola nem o custo da campanha. O Rio Preto Informa vai acompanhar as próximas entregas."
+   ],
+   "fonte": "Prefeitura de São José do Rio Preto",
+   "link": "https://www.riopreto.sp.gov.br/noticias/fundo-social-inicia-entregas-de-brinquedos-nas-escolas-municipais",
+   "imagem": "",
+   "foto": "https://upload.wikimedia.org/wikipedia/commons/3/30/Gift_box.jpg",
+   "credito_foto": "Imagem ilustrativa. Milad Mosapoor / Wikimedia Commons, CC BY"
+  },
+  {
+   "id": "2026-11-30-cao-thor-reencontra-familia-feirinha",
+   "data": "2026-11-30",
+   "editoria": "CIDADE",
+   "titulo": "Cão sumido há 7 meses é reconhecido pelo tutor em foto da feirinha de adoção e volta para casa",
+   "resumo": "Thor fugiu com medo de fogos em abril e foi resgatado doente em julho. Quase 200 cães e gatos ainda esperam um lar; próximas feirinhas são em 12 de dezembro.",
+   "texto": [
+    "Depois de quase sete meses desaparecido, o cão Thor voltou para a família no sábado (28), durante a feirinha de adoção da Secretaria Municipal de Bem-Estar Animal de Rio Preto. O tutor reconheceu o cachorro numa foto de divulgação dos animais que iam para a feirinha.",
+    "Segundo a Prefeitura, Thor fugiu em abril depois de se assustar com fogos de artifício. Em julho, foi resgatado pela equipe da secretaria, debilitado e doente, e passou por tratamento antes de ficar apto para adoção. No abrigo, era chamado de Negresco.",
+    "A feirinha de sábado teve outras quatro adoções. Mesmo assim, quase 200 cães e gatos seguem sob os cuidados do município à espera de uma família.",
+    "As próximas feirinhas serão no dia 12 de dezembro, das 9h às 12h, em dois lugares ao mesmo tempo: no Pet Camp (Avenida Juscelino Kubitschek, 3.530, perto do OBA) e no Mercadão Agropet, no estacionamento do Max Atacadista (Avenida Alberto Olivieri, 2.200, Eldorado). Vai ter também microchipagem e agendamento de castração gratuitos. Informações pelo WhatsApp (17) 99611-3103 ou pelo telefone (17) 3513-5050."
+   ],
+   "fonte": "Prefeitura de São José do Rio Preto (Bem-Estar Animal)",
+   "link": "https://www.riopreto.sp.gov.br/noticias/apos-meses-desaparecido-cao-reencontra-familia-em-feirinha-de-adocao",
+   "imagem": "",
+   "foto": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/55/Cachorro_esperando_na_ado%C3%A7%C3%A3o_20240623.jpg/1280px-Cachorro_esperando_na_ado%C3%A7%C3%A3o_20240623.jpg",
+   "credito_foto": "Imagem ilustrativa (não é o Thor). Tet / Wikimedia Commons, CC0"
+  },
+  {
    "id": "2026-11-30-ibama-prazo-renegociar-dividas-termina-hoje",
    "data": "2026-11-30",
    "editoria": "SERVIÇO",

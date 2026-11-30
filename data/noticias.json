@@ -1,6 +1,25 @@
 {
  "noticias": [
   {
+   "id": "2026-11-30-famerp-estudo-wolbachia-dengue-criancas",
+   "data": "2026-11-30",
+   "editoria": "BEM-ESTAR",
+   "titulo": "Estudo com participação da Famerp mostra 68,5% menos dengue em crianças com mosquito Wolbachia",
+   "resumo": "Pesquisa acompanhou 5.757 crianças em Belo Horizonte. A equipe do virologista Maurício Nogueira, em Rio Preto, analisou as amostras de sangue.",
+   "texto": [
+    "Um estudo internacional com participação da Faculdade de Medicina de São José do Rio Preto (Famerp) encontrou 68,5% menos infecções por dengue em crianças que moravam em áreas onde foram soltos mosquitos Aedes aegypti com a bactéria Wolbachia, na comparação com áreas que tiveram só as medidas comuns de combate ao mosquito.",
+    "A pesquisa acompanhou 5.757 crianças de Belo Horizonte (MG). Os resultados foram apresentados no dia 21 de novembro, nos Estados Unidos, na reunião anual da Sociedade Americana de Medicina Tropical.",
+    "Em Rio Preto, a equipe do virologista Maurício Nogueira, da Famerp, processou e analisou milhares de amostras de sangue das crianças ao longo de vários anos, para identificar quem foi infectado no período.",
+    "Participaram também a UFMG, a Fiocruz e o World Mosquito Program, no Brasil, e as universidades Emory, Yale, Johns Hopkins e da Flórida, nos Estados Unidos.",
+    "A Wolbachia é uma bactéria que dificulta a transmissão do vírus da dengue pelo mosquito. Enquanto isso, o cuidado de sempre continua valendo: eliminar a água parada em casa."
+   ],
+   "fonte": "Guilherme Baffi (guilhermebaffi.com.br) / Famerp",
+   "link": "https://www.guilhermebaffi.com.br/",
+   "imagem": "",
+   "foto": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/Aedes_aegypti_CDC-Gathany.jpg/960px-Aedes_aegypti_CDC-Gathany.jpg",
+   "credito_foto": "Imagem ilustrativa: Aedes aegypti. James Gathany / CDC, domínio público"
+  },
+  {
    "id": "2026-11-30-fundo-social-brinquedos-escolas",
    "data": "2026-11-30",
    "editoria": "CIDADE",

@@ -1,6 +1,41 @@
 {
  "noticias": [
   {
+   "id": "2026-11-30-pedagio-free-flow-sp326-colina",
+   "data": "2026-11-30",
+   "editoria": "SERVIÇO",
+   "titulo": "Pedágio sem cancela começa nesta terça na SP-326, em Colina, no caminho para Barretos",
+   "resumo": "O sistema free flow substitui a praça de pedágio do km 407 da Rodovia Brigadeiro Faria Lima. Quem tem TAG passa direto e tem 5% de desconto; quem não tem paga em até 30 dias.",
+   "texto": [
+    "O pedágio free flow, sem cancela, entra em operação nesta terça-feira (1º) na Rodovia Brigadeiro Faria Lima (SP-326), em Colina, no caminho entre Rio Preto e Barretos. O pórtico eletrônico substitui a praça física do km 407, segundo o Governo de São Paulo.",
+    "As tarifas continuam as mesmas. Carros de passeio com TAG têm 5% de desconto desde a primeira passagem, e há desconto progressivo para quem passa com frequência (Desconto Usuário Frequente), que aumenta até a 30ª passagem do mês.",
+    "Quem não tem TAG é identificado pela placa e tem até 30 dias para pagar, pelo site Siga Fácil (sigafacil.sp.gov.br), pelo WhatsApp 0800-326-3663 ou nos totens das bases de atendimento. Os débitos também aparecem no aplicativo CNH do Brasil.",
+    "O trecho recebe em média 12,5 mil veículos por dia e liga Colina, Barretos, Bebedouro, Jaborandi e Colômbia. A fiscalização é da Artesp."
+   ],
+   "fonte": "Governo de SP, via Diário da Região",
+   "link": "https://www.diariodaregiao.com.br/cidades/",
+   "imagem": "",
+   "foto": "https://riopretoinforma.github.io/midia/fotos/2026-11-30/sp326-colina.jpg",
+   "credito_foto": "Rodovia SP-326 perto de Colina. Marco Aurélio Esparza / Wikimedia Commons, CC BY-SA 3.0"
+  },
+  {
+   "id": "2026-11-30-golpe-a-cada-40-minutos-regiao",
+   "data": "2026-11-30",
+   "editoria": "CIDADE",
+   "titulo": "Região de Rio Preto registra um golpe a cada 40 minutos em 2026",
+   "resumo": "Foram 11.857 boletins de estelionato de janeiro a 27 de novembro nos 31 municípios da Seccional de Rio Preto. Falso fornecedor, falso advogado e falso empréstimo lideram.",
+   "texto": [
+    "A região de Rio Preto registrou, em média, um caso de estelionato a cada 40 minutos em 2026. De 1º de janeiro a 27 de novembro foram 11.857 boletins de ocorrência nos 31 municípios atendidos pela Delegacia Seccional de Rio Preto, segundo dados publicados pelo Diário da Região. No mesmo período, 60 pessoas foram presas em operações contra quadrilhas de golpes eletrônicos.",
+    "Os golpes mais registrados: falso fornecedor (880), falso advogado (859), falso empréstimo (727), falso anúncio na internet, inclusive de veículos (683), e falso parente pelo WhatsApp (516). A falsa central bancária aparece em oitavo, com 344 casos.",
+    "Como se proteger: desconfie de pedidos de pagamento urgentes, confirme por telefone com a pessoa, o advogado ou a empresa antes de qualquer Pix, nunca passe códigos recebidos por SMS e não faça pagamento para receber empréstimo. Caiu em golpe? Registre boletim de ocorrência e avise o banco na hora."
+   ],
+   "fonte": "Delegacia Seccional de Rio Preto, via Diário da Região",
+   "link": "https://www.diariodaregiao.com.br/cidades/",
+   "imagem": "",
+   "foto": "https://riopretoinforma.github.io/midia/fotos/2026-11-30/celular-ilustrativa.jpg",
+   "credito_foto": "Imagem ilustrativa. Océanos y dados / Wikimedia Commons, CC0"
+  },
+  {
    "id": "2026-11-30-upas-sem-guarda-madrugada-prefeitura-promete-reforco",
    "data": "2026-11-30",
    "editoria": "CIDADE",

@@ -1,6 +1,26 @@
 {
  "noticias": [
   {
+   "id": "2026-11-30-upas-sem-guarda-madrugada-prefeitura-promete-reforco",
+   "data": "2026-11-30",
+   "editoria": "CIDADE",
+   "titulo": "UPAs de Rio Preto ficam sem guarda dentro das unidades de madrugada; Prefeitura promete reforço, mas não diz quando",
+   "resumo": "Na madrugada de domingo (29), um médico na UPA Norte e uma técnica de enfermagem na UPA Jaguaré foram alvo de agressões. Nas duas ocorrências não havia guarda dentro da unidade. A Prefeitura promete reforçar o policiamento, mas não informou quantos agentes nem a partir de quando.",
+   "texto": [
+    "Dois episódios de violência contra profissionais de saúde na madrugada de domingo (29) expuseram uma falha na segurança das Unidades de Pronto Atendimento (UPAs) de Rio Preto: nas duas ocorrências, nenhuma equipe da Guarda Civil Municipal (GCM) estava dentro das unidades, segundo informou a própria administração ao Diário da Região.",
+    "Na UPA Norte, no Jardim Antunes, por volta das 3h30, um homem de 38 anos que acompanhava uma paciente é suspeito de ofender funcionários, tentar agredir um médico plantonista e danificar a porta de alumínio da recepção. Ele foi contido por pessoas que estavam no local e foi embora antes de a GCM chegar. O caso foi registrado como dano qualificado ao patrimônio público e difamação contra funcionário público.",
+    "Na UPA Jaguaré, segundo a Secretaria Municipal de Saúde, uma paciente em estado de agitação agrediu uma técnica de enfermagem e tentou atacar outros pacientes com uma tesoura. Ela foi contida pelos próprios funcionários.",
+    "De acordo com a GCM, as UPAs contam com policiamento presencial, mas de madrugada, \"em situações pontuais\", a segurança é feita por rondas de viaturas nas redondezas. Nos dois casos, as equipes foram chamadas pelo telefone 153.",
+    "O que a Prefeitura diz: em nota, afirmou que \"o policiamento nas UPAs será reforçado\", que os atendimentos seguem normalmente, que repudia qualquer violência contra profissionais de saúde e que os danos na UPA Norte serão apurados. A Prefeitura não informou quantos guardas serão destacados, se haverá presença fixa durante toda a madrugada nem a partir de quando o reforço começa. O valor do prejuízo também não foi divulgado.",
+    "O Rio Preto Informa vai acompanhar se o reforço prometido sai do papel. Se você trabalha ou foi atendido em uma UPA da cidade e quer relatar a situação, mande mensagem no nosso Instagram."
+   ],
+   "fonte": "Diário da Região; nota da Prefeitura de Rio Preto e da GCM",
+   "link": "https://www.diariodaregiao.com.br/cidades/apos-casos-de-violencia-prefeitura-de-rio-preto-promete-reforcar-seguranca-nas-upas.1795972886708",
+   "imagem": "",
+   "foto": "https://riopretoinforma.github.io/midia/fotos/2026-11-30/upa-24h-ilustrativa.jpg",
+   "credito_foto": "Imagem ilustrativa: UPA 24h de Votuporanga (não é unidade de Rio Preto). ASCOM Prefeitura de Votuporanga / Wikimedia Commons, domínio público"
+  },
+  {
    "id": "2026-11-30-trem-de-natal-rumo-rio-preto-regiao",
    "data": "2026-11-30",
    "editoria": "LAZER",
@@ -52,8 +72,8 @@
    "fonte": "Prefeitura de São José do Rio Preto",
    "link": "https://www.riopreto.sp.gov.br/noticias/fundo-social-inicia-entregas-de-brinquedos-nas-escolas-municipais",
    "imagem": "",
-   "foto": "https://upload.wikimedia.org/wikipedia/commons/3/30/Gift_box.jpg",
-   "credito_foto": "Imagem ilustrativa. Milad Mosapoor / Wikimedia Commons, CC BY"
+   "foto": "https://riopretoinforma.github.io/midia/fotos/2026-11-30/brinquedos.jpg",
+   "credito_foto": "Imagem ilustrativa. Shixart1985 / Wikimedia Commons, CC BY 2.0"
   },
   {
    "id": "2026-11-30-cao-thor-reencontra-familia-feirinha",

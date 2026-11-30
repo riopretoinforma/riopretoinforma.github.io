@@ -7,8 +7,8 @@
       href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@900&family=Inter:wght@600;800;900&display=block"
       rel="stylesheet"
     />
-    <!-- Arte de feed (quadrada) do Rio Preto Informa. Uso: card.html?t=Título&s=Linha+de+apoio&k=TAG&c=%23b3122e&f=URL_DA_FOTO&cr=Crédito (sem foto: &e=emoji ilustrativo, ex. ⚽ 🌧️)
-     Abra no Chrome, tire a captura em escala 1 e suba no "Criar novo post" (corte 1:1 central). -->
+    <!-- Arte de feed 4:5 (1080x1350, margens laterais seguras para a grade 3:4 do Instagram) do Rio Preto Informa. Uso: card.html?t=Título&s=Linha+de+apoio&k=TAG&c=%23b3122e&f=URL_DA_FOTO&cr=Crédito (sem foto: &e=emoji ilustrativo, ex. ⚽ 🌧️)
+     Abra no Chrome, tire a captura em escala 1 e suba no "Criar novo post" (proporção 4:5; texto e logo ficam a 90px das laterais, porque a grade corta ~35px de cada lado). -->
     <style>
       html,
       body {
@@ -25,7 +25,7 @@
       .c {
         position: relative;
         height: 100vh;
-        width: 100vh;
+        width: 80vh;
         overflow: hidden;
         color: #fff;
         font-family: Inter;
@@ -35,15 +35,15 @@
         position: absolute;
         inset: 0;
         width: 100%;
-        height: 62%;
+        height: 60%;
         object-fit: cover;
       }
       .c .g {
         position: absolute;
         left: 0;
         right: 0;
-        top: 30%;
-        height: 33%;
+        top: 32%;
+        height: 29%;
         background: linear-gradient(
           180deg,
           rgba(0, 0, 0, 0) 0%,
@@ -52,8 +52,8 @@
       }
       .top {
         position: absolute;
-        top: 2.6vh;
-        left: 3.2vh;
+        top: 4.4vh;
+        left: 6.7vh;
         display: flex;
         align-items: center;
         gap: 1.2vh;
@@ -74,9 +74,9 @@
       }
       .t {
         position: absolute;
-        left: 5vh;
-        right: 5vh;
-        bottom: 5vh;
+        left: 6.7vh;
+        right: 6.7vh;
+        bottom: 5.2vh;
       }
       .t .k {
         display: inline-block;
@@ -88,12 +88,12 @@
         letter-spacing: 0.2vh;
       }
       .t h1 {
-        font: 900 5.6vh/1.04 Inter;
+        font: 900 4.7vh/1.06 Inter;
         margin: 1.6vh 0 1.4vh;
         letter-spacing: -0.12vh;
       }
       .t p {
-        font: 600 2.5vh/1.35 Inter;
+        font: 600 2.15vh/1.38 Inter;
         margin: 0 0 1.8vh;
         opacity: 0.95;
       }
@@ -105,19 +105,19 @@
         position: absolute;
         left: 0;
         right: 0;
-        top: 9vh;
+        top: 10vh;
         height: 46vh;
         display: flex;
         align-items: center;
         justify-content: center;
-        font-size: 30vh;
+        font-size: 26vh;
         line-height: 1;
         filter: drop-shadow(0 1.5vh 3vh rgba(0, 0, 0, 0.35));
       }
       .cr {
         position: absolute;
-        right: 1.2vh;
-        top: 1vh;
+        right: 6.7vh;
+        top: 1.3vh;
         font: 600 1.15vh Inter;
         opacity: 0.85;
         text-shadow: 0 0 0.4vh #000;

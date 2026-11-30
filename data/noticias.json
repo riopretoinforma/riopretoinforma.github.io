@@ -1,6 +1,53 @@
 {
  "noticias": [
   {
+   "id": "2026-11-30-chapecoense-10-anos-regiao",
+   "data": "2026-11-30",
+   "editoria": "ESPORTE",
+   "titulo": "Dez anos da tragédia da Chapecoense: vítimas tinham laços com a região de Rio Preto",
+   "resumo": "Neste domingo (29) a queda do avião que levava a Chapecoense completou dez anos. Jogadores, membros da comissão técnica e jornalistas mortos tinham vínculos com a região.",
+   "texto": [
+    "A queda do avião que levava a delegação da Chapecoense para a final da Copa Sul-Americana completou dez anos neste domingo (29).",
+    "Segundo o g1 Rio Preto, jogadores, integrantes da comissão técnica e profissionais de imprensa que morreram no acidente tinham vínculos com a região de São José do Rio Preto. A filha de um dos jornalistas lembrou o momento em que recebeu a notícia."
+   ],
+   "fonte": "g1 Rio Preto e Araçatuba",
+   "link": "https://g1.globo.com/sp/sao-jose-do-rio-preto-aracatuba/",
+   "imagem": "",
+   "foto": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e5/Arena_Cond%C3%A1.jpg/960px-Arena_Cond%C3%A1.jpg",
+   "credito_foto": "Arena Condá, estádio da Chapecoense, em Chapecó (SC). Wikimedia Commons"
+  },
+  {
+   "id": "2026-11-30-dengue-alerta-agua-parada",
+   "data": "2026-11-30",
+   "editoria": "SERVIÇO",
+   "titulo": "Com calor e chuva, Prefeitura reforça alerta contra a dengue em Rio Preto",
+   "resumo": "A orientação é eliminar a água parada em casa, em pneus, vasos e recipientes, para não dar chance ao mosquito.",
+   "texto": [
+    "A Prefeitura de Rio Preto reforçou nesta segunda-feira (30) a campanha contra a dengue. O recado: quem já teve a doença pode ter de novo, e a segunda infecção pode ser mais grave.",
+    "A orientação é eliminar todos os focos de água parada, como pneus, vasos de plantas, garrafas e calhas. Com o calor e as chuvas do fim de novembro, o mosquito Aedes aegypti se reproduz mais rápido."
+   ],
+   "fonte": "Prefeitura de Rio Preto (@prefriopreto)",
+   "link": "https://www.instagram.com/prefriopreto/",
+   "imagem": "",
+   "foto": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/Aedes_aegypti_CDC-Gathany.jpg/960px-Aedes_aegypti_CDC-Gathany.jpg",
+   "credito_foto": "Imagem ilustrativa: mosquito Aedes aegypti. James Gathany / CDC, domínio público"
+  },
+  {
+   "id": "2026-11-30-abacaxi-produtores-margem",
+   "data": "2026-11-30",
+   "editoria": "ECONOMIA",
+   "titulo": "Abacaxi chega a R$ 16 no mercado, mas produtor da região recebe até R$ 2,50 o quilo",
+   "resumo": "Agricultores do noroeste paulista, maior polo produtor de abacaxi de São Paulo, reclamam da margem baixa no fim de novembro.",
+   "texto": [
+    "Produtores de abacaxi do noroeste paulista, o maior polo da fruta no estado, reclamam da margem de lucro. No fim de novembro, o abacaxi chega a custar R$ 16 nos mercados, enquanto o agricultor vende o quilo por até R$ 2,50 na roça, segundo reportagem do Nosso Campo, da TV TEM/g1."
+   ],
+   "fonte": "g1 / Nosso Campo",
+   "link": "https://g1.globo.com/sp/sao-jose-do-rio-preto-aracatuba/",
+   "imagem": "",
+   "foto": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Pineapple_and_cross_section.jpg/960px-Pineapple_and_cross_section.jpg",
+   "credito_foto": "Imagem ilustrativa: abacaxi. Ivar Leidus / Wikimedia Commons, CC BY-SA 4.0"
+  },
+  {
    "id": "2026-11-29-prefeitura-anuncia-50-milhoes-para-a-saude",
    "data": "2026-11-29",
    "editoria": "CIDADE",

@@ -1,6 +1,40 @@
 {
  "noticias": [
   {
+   "id": "2026-12-01-rossini-diniz-eleito-presidente-camara",
+   "data": "2026-12-01",
+   "editoria": "CIDADE",
+   "titulo": "Rossini Diniz é eleito presidente da Câmara de Rio Preto para 2027 e 2028",
+   "resumo": "O vereador do MDB, da base do prefeito Coronel Fábio Candido (PL), teve 18 votos. Alexandre Montenegro (PL), candidato da oposição, recebeu 4. Houve uma abstenção.",
+   "texto": [
+    "A Câmara de Rio Preto elegeu nesta terça-feira (1º) o vereador Rossini Diniz (MDB) para presidir a Casa no biênio 2027-2028. Ele recebeu 18 votos. Alexandre Montenegro (PL), que concorreu pela oposição, teve 4 votos, e houve uma abstenção.",
+    "Rossini faz parte da base aliada do prefeito Coronel Fábio Candido (PL). Natural de Anápolis (GO), foi eleito vereador com 2.200 votos, em campanha concentrada no bairro Nova Esperança, onde mantém um projeto social de distribuição de alimentos a famílias atendidas.",
+    "O presidente da Câmara comanda as sessões, define a pauta de votações e tem papel central na relação com a Prefeitura. O mandato de Rossini cobre os dois anos que antecedem a próxima eleição municipal."
+   ],
+   "fonte": "Diário da Região",
+   "link": "https://www.diariodaregiao.com.br/politica/rossini-diniz-e-eleito-presidente-da-camara.1796157859923",
+   "imagem": "",
+   "foto": "https://riopretoinforma.github.io/midia/fotos/2026-12-01/camara.jpg",
+   "credito_foto": "Câmara Municipal de Rio Preto. Jesiel / Wikimedia Commons, CC BY-SA 4.0"
+  },
+  {
+   "id": "2026-12-01-camara-aprova-emprestimo-49-milhoes-saude",
+   "data": "2026-12-01",
+   "editoria": "CIDADE",
+   "titulo": "Câmara autoriza Prefeitura a tomar empréstimo de R$ 49,9 milhões para a Saúde; detalhes ainda não foram explicados",
+   "resumo": "O projeto foi aprovado por 17 votos a 2, com 4 abstenções. As informações divulgadas sobre a votação não trazem o banco, os juros, o prazo de pagamento nem a lista do que será feito com o dinheiro.",
+   "texto": [
+    "A Câmara de Rio Preto aprovou nesta terça-feira (1º), em votação de mérito, o projeto que autoriza a Prefeitura a contratar um empréstimo de R$ 49,9 milhões para investimentos na Saúde. Foram 17 votos a favor, 2 contra e 4 abstenções. O texto já tinha passado pela votação de legalidade.",
+    "Um empréstimo desse tamanho é pago pela cidade nos próximos anos, com juros. As informações divulgadas sobre a votação não detalham qual banco vai emprestar o dinheiro, qual será a taxa de juros, em quanto tempo a dívida será paga nem em quais unidades, obras ou equipamentos de saúde o valor será aplicado.",
+    "O Rio Preto Informa vai acompanhar a assinatura do contrato e cobrar da Prefeitura a lista do que será feito com os R$ 49,9 milhões e o custo final da dívida para o município."
+   ],
+   "fonte": "Diário da Região",
+   "link": "https://www.diariodaregiao.com.br/politica/camara-autoriza-coronel-a-tomar-emprestimo-de-rdollar-50-milhoes.1796153606104",
+   "imagem": "",
+   "foto": "https://riopretoinforma.github.io/midia/fotos/2026-12-01/paco-municipal.jpg",
+   "credito_foto": "Paço Municipal de Rio Preto, foto de arquivo. Wikimedia Commons (Panoramio), CC BY 3.0"
+  },
+  {
    "id": "2026-12-01-trem-iluminado-natal-rio-preto",
    "data": "2026-12-01",
    "editoria": "LAZER",

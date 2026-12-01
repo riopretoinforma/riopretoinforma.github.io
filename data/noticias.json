@@ -1,6 +1,42 @@
 {
  "noticias": [
   {
+   "id": "2026-12-01-trem-iluminado-natal-rio-preto",
+   "data": "2026-12-01",
+   "editoria": "LAZER",
+   "titulo": "Trem iluminado de Natal chega a Rio Preto no sábado (5), com show de viola caipira",
+   "resumo": "O \"Rumo ao Natal\" passa pela região nesta semana. Em Rio Preto, a chegada é no sábado, a partir das 18h30, com a Orquestra de Viola Caipira. No domingo, o trem segue até Santa Adélia.",
+   "texto": [
+    "O trem iluminado de Natal da Rumo, o projeto \"Rumo ao Natal\", passa pela região de Rio Preto nesta semana. A ação é feita com a Associação Brasileira de Preservação Ferroviária (ABPF) e com apoio da Lei de Incentivo à Cultura, e segue até 20 de dezembro.",
+    "Pela programação divulgada, o trem sai de Santa Fé do Sul na quarta (2), às 19h, rumo a Jales. Na quinta (3), vai de Jales a Votuporanga, passando por Fernandópolis. Na sexta (4), sai de Votuporanga às 19h e termina o percurso em Mirassol.",
+    "Em Rio Preto, a chegada é no sábado (5), a partir das 18h30, com show da Orquestra de Viola Caipira. No domingo (6), às 19h, o trem parte de Rio Preto e passa por Engenheiro Schmitt, Cedral, Uchoa, Catiguá, Catanduva e Pindorama, até Santa Adélia.",
+    "Duas locomotivas decoradas conduzem o Papai Noel. A empresa pede que o público fique a pelo menos 15 metros da linha férrea, escolha um lugar seguro para fotos, nunca suba nas locomotivas ou vagões, mesmo parados, e redobre a atenção com as crianças."
+   ],
+   "fonte": "Diário da Região, com informações da Rumo",
+   "link": "https://www.diariodaregiao.com.br/cidades/trem-iluminado-chega-a-regiao-de-rio-preto.1796131582119",
+   "imagem": "",
+   "foto": "https://riopretoinforma.github.io/midia/fotos/2026-12-01/estacao.jpg",
+   "credito_foto": "Antiga Estação Ferroviária de Rio Preto, foto de arquivo. Jesielt / Wikimedia Commons, domínio público"
+  },
+  {
+   "id": "2026-12-01-leilao-515-veiculos-rio-preto",
+   "data": "2026-12-01",
+   "editoria": "SERVIÇO",
+   "titulo": "Governo de SP leiloa 515 veículos em Rio Preto, com lances a partir de R$ 1,2 mil",
+   "resumo": "O leilão é on-line, no dia 9 de dezembro, das 10h às 16h. São 492 veículos conservados e 23 sucatas; a maior parte era da Polícia Militar.",
+   "texto": [
+    "O Governo de São Paulo vai leiloar 515 veículos em Rio Preto, entre carros, motos e sucatas. O leilão é on-line, no dia 9 de dezembro, das 10h às 16h.",
+    "São 492 veículos conservados, muitos deles carros populares com documentação para circular, e 23 sucatas aproveitáveis. Entre os conservados, os lances começam em R$ 1,2 mil, valor de uma moto Honda XRE 2013. Há também uma Chevrolet Trailblazer 2020, com lance inicial de R$ 26 mil, e um caminhão do Corpo de Bombeiros, a partir de R$ 26,9 mil.",
+    "Do total, 285 veículos eram da Polícia Militar e 129 da Delegacia Geral de Polícia. Os demais são do Governo do Estado e do Corpo de Bombeiros.",
+    "A visitação é no Pátio de Rio Preto, na Estrada Anis Jamil Auyb, 131, no Chácara Jockey Club, até sexta (4) e na segunda (7); confira os horários no edital. O edital, com modelo, ano, estado e lance mínimo de cada veículo, está na página da Diretoria de Mobilidade Interna (dmi.sp.gov.br), e o cadastro para dar lances é feito no site da Fidalgo Leilões. O dinheiro arrecadado vai para o Fundo Social de São Paulo."
+   ],
+   "fonte": "Diário da Região e Governo do Estado de São Paulo",
+   "link": "https://www.diariodaregiao.com.br/cidades/governo-de-sp-leiloa-515-veiculos-em-rio-preto.1796132129696",
+   "imagem": "",
+   "foto": "https://riopretoinforma.github.io/midia/fotos/2026-12-01/viaturas-pm.jpg",
+   "credito_foto": "Imagem ilustrativa: viaturas da Polícia Militar. Governo do Estado de São Paulo, via Wikimedia Commons, CC BY 2.0"
+  },
+  {
    "id": "2026-12-01-eleuses-paiva-deixa-secretaria-saude",
    "data": "2026-12-01",
    "editoria": "CIDADE",

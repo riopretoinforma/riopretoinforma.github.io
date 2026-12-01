@@ -1,6 +1,43 @@
 {
  "noticias": [
   {
+   "id": "2026-12-01-barreiras-calcadao-viatura-gcm-calcada",
+   "data": "2026-12-01",
+   "editoria": "CIDADE",
+   "titulo": "Barreira no Calçadão obriga viatura da GCM a subir na calçada; Prefeitura insiste que bloqueios não atrapalham emergências",
+   "resumo": "Imagens de segunda-feira (30) mostram uma viatura da Guarda Civil Municipal tendo de invadir a calçada para contornar a barreira de concreto na esquina das ruas General Glicério e Tiradentes. A Prefeitura manteve a posição de que as estruturas não impedem viaturas e ambulâncias, mas não respondeu sobre o caso.",
+   "texto": [
+    "Duas semanas depois de a Prefeitura garantir que as barreiras de concreto instaladas no Calçadão de Rio Preto não impediam a passagem de viaturas, uma viatura da Guarda Civil Municipal (GCM) precisou subir na calçada para contornar um dos bloqueios, na esquina das ruas General Glicério e Tiradentes, na manhã de segunda-feira (30). A cena foi registrada pelo Diário da Região.",
+    "Nas imagens, o motorista espera a passagem de pedestres e invade a calçada para acessar a General Glicério. A manobra aconteceu a cerca de 200 metros do edifício Banco de São Paulo, onde um apartamento pegou fogo na mesma manhã. No atendimento ao incêndio, Bombeiros, GCM e Polícia Militar chegaram pela rua Siqueira Campos, onde não há barreiras.",
+    "Não é a primeira vez: dias depois da instalação, uma equipe da Polícia Militar também precisou manobrar para contornar um dos blocos. Na época, o secretário municipal de Trânsito, Ederson Pinha, disse que as barreiras tinham \"altura de uma sarjeta de calçada\" e que dava para passar.",
+    "O que a Prefeitura diz: em nota, manteve que as estruturas não impedem a passagem de viaturas e ambulâncias e que servem para disciplinar o trânsito, impedir a circulação irregular e proteger os pedestres. Segundo a administração, dos nove pontos de bloqueio, cinco permitem a passagem de veículos comuns autorizados e quatro restringem esse tipo de circulação. A nota cita o Código de Trânsito, que garante livre circulação a veículos de emergência.",
+    "O que ficou sem resposta: a Prefeitura não explicou por que a viatura precisou subir na calçada se a passagem é livre, nem disse se vai rever a altura ou a posição dos blocos nos quatro pontos que restringem a circulação. O Rio Preto Informa vai acompanhar."
+   ],
+   "fonte": "Diário da Região; nota da Prefeitura de Rio Preto",
+   "link": "https://www.diariodaregiao.com.br/cidades/bloqueio-em-rua-do-centro-obriga-viatura-da-gcm-a-subir-na-calcada.1796083084543",
+   "imagem": "",
+   "foto": "https://riopretoinforma.github.io/midia/fotos/2026-12-01/gcm-centro.jpg",
+   "credito_foto": "Viatura e base móvel da GCM no Centro de Rio Preto (foto de arquivo, 2024). Marcos Morelli / Prefeitura de Rio Preto, CC BY 2.0"
+  },
+  {
+   "id": "2026-12-01-aids-casos-quase-dobram-rio-preto",
+   "data": "2026-12-01",
+   "editoria": "SAÚDE",
+   "titulo": "Casos de Aids quase dobram em Rio Preto: 89 diagnósticos até setembro, o maior número desde 2017",
+   "resumo": "De janeiro a setembro de 2026, a cidade registrou 89 diagnósticos de Aids, alta de 93,5% sobre o mesmo período de 2025. Também subiram os novos casos de HIV: 101, contra 94. O dado chega no 1º de dezembro, Dia Mundial de Luta contra a Aids.",
+   "texto": [
+    "Rio Preto registrou 89 diagnósticos de Aids entre janeiro e setembro de 2026, o maior número para o período desde 2017, quando foram 93. O aumento é de 93,5% em relação aos 46 casos dos nove primeiros meses de 2025, segundo dados da Secretaria Municipal de Saúde divulgados pelo Diário da Região. O total deste ano já passa os 60 casos de todo o ano passado.",
+    "Entre os diagnosticados, 69 são homens e 20 mulheres. A faixa de 30 a 39 anos concentra o maior número de casos (32), seguida pelas de 40 a 49 anos (26), 50 a 59 anos (14) e 20 a 29 anos (12).",
+    "Os novos casos de HIV também cresceram: foram 101 até setembro, contra 94 no mesmo período de 2025, alta de 7,4%. A Aids é o estágio mais avançado da infecção pelo HIV. Com diagnóstico e tratamento, é possível viver com o vírus sem desenvolver a doença.",
+    "O teste de HIV é gratuito no SUS. Hoje, 1º de dezembro, é o Dia Mundial de Luta contra a Aids."
+   ],
+   "fonte": "Diário da Região, com dados da Secretaria Municipal de Saúde de Rio Preto",
+   "link": "https://www.diariodaregiao.com.br/cidades/aumento-de-casos-de-aids-deixa-rio-preto-em-alerta.1796083677242",
+   "imagem": "",
+   "foto": "https://riopretoinforma.github.io/midia/fotos/2026-12-01/teste-hiv.jpg",
+   "credito_foto": "Imagem ilustrativa: teste rápido de HIV. Cristine Rochol / Prefeitura de Porto Alegre, via Wikimedia Commons (atribuição)"
+  },
+  {
    "id": "2026-11-30-pedagio-free-flow-sp326-colina",
    "data": "2026-11-30",
    "editoria": "SERVIÇO",

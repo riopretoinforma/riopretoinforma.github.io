@@ -1,6 +1,42 @@
 {
  "noticias": [
   {
+   "id": "2026-12-01-eleuses-paiva-deixa-secretaria-saude",
+   "data": "2026-12-01",
+   "editoria": "CIDADE",
+   "titulo": "Eleuses Paiva deixa a Secretaria de Saúde do Estado depois de quase 4 anos",
+   "resumo": "A saída, a pedido dele, foi publicada no Diário Oficial do Estado. Manuela Nunes Santos do Carmo, assessora especial da Casa Civil, assume de forma interina.",
+   "texto": [
+    "O médico Eleuses Paiva, nome conhecido da política de Rio Preto, deixou o comando da Secretaria de Estado da Saúde de São Paulo. A exoneração, a pedido dele, foi publicada no Diário Oficial do Estado, depois de quase quatro anos no cargo.",
+    "Quem assume a pasta de forma interina é Manuela Nunes Santos do Carmo, assessora especial da Casa Civil.",
+    "Segundo a coluna do Diário da Região, os médicos José Medina Pestana e Fábio Jatene foram sondados para o cargo, mas recusaram o convite. A mesma coluna aponta que a saída coloca Eleuses de volta no tabuleiro político de Rio Preto.",
+    "O Rio Preto Informa acompanha os próximos passos e a escolha do novo titular da Saúde no Estado."
+   ],
+   "fonte": "Diário da Região (Coluna do Diário) e Diário Oficial do Estado",
+   "link": "https://www.diariodaregiao.com.br/opiniao-e-colunas/coluna-do-diario/eleuses-deixa-secretaria-de-saude-e-ja-vira-aposta-no-tabuleiro-politico-de-rio-preto.1796084545587",
+   "imagem": "",
+   "foto": "https://riopretoinforma.github.io/midia/fotos/2026-12-01/eleuses.jpg",
+   "credito_foto": "Retrato oficial de Eleuses Paiva (2023). Governo do Estado de São Paulo, via Wikimedia Commons, CC BY 2.0"
+  },
+  {
+   "id": "2026-12-01-motociclista-ferido-br-153",
+   "data": "2026-12-01",
+   "editoria": "CIDADE",
+   "titulo": "Motociclista se fere ao bater na traseira de carro na BR-153, em Rio Preto",
+   "resumo": "Segundo a PRF, o carro ultrapassava um caminhão no km 58. O motociclista, de 35 anos, foi levado ao Hospital de Base com fratura no ombro.",
+   "texto": [
+    "Um motociclista de 35 anos ficou ferido depois de bater na traseira de um carro na BR-153, no km 58, em Rio Preto.",
+    "Segundo a Polícia Rodoviária Federal, o motorista de um VW Gol fazia a ultrapassagem de um caminhão quando a moto, uma Honda CB, atingiu a traseira do carro. Com a batida, o motociclista foi arremessado.",
+    "Ele foi socorrido e levado ao Hospital de Base com fratura no ombro. O motorista do carro não se feriu.",
+    "Na rodovia, a PRF orienta manter distância segura do veículo da frente, principalmente em trechos de ultrapassagem de veículos pesados."
+   ],
+   "fonte": "Polícia Rodoviária Federal, via Diário da Região",
+   "link": "https://www.diariodaregiao.com.br/cidades/motociclista-e-arremessado-apos-bater-na-traseira-de-carro-na-br-153-em-rio-preto.1796133460101",
+   "imagem": "",
+   "foto": "https://riopretoinforma.github.io/midia/fotos/2026-12-01/br153.jpg",
+   "credito_foto": "BR-153 em Rio Preto, foto de arquivo (2025). Marcos Morelli / Prefeitura de Rio Preto, CC BY 2.0"
+  },
+  {
    "id": "2026-12-01-camara-elege-presidente-hoje",
    "data": "2026-12-01",
    "editoria": "CIDADE",

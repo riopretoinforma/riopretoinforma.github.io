@@ -1,6 +1,42 @@
 {
  "noticias": [
   {
+   "id": "2026-12-01-camara-elege-presidente-hoje",
+   "data": "2026-12-01",
+   "editoria": "CIDADE",
+   "titulo": "Câmara de Rio Preto elege novo presidente nesta terça; Rossini Diniz e Alexandre Montenegro disputam o cargo",
+   "resumo": "A votação é às 18h, em sessão extraordinária. Rossini Diniz (MDB) é o candidato da base do prefeito Coronel Fábio Candido (PL). Alexandre Montenegro (PL) é o nome da oposição.",
+   "texto": [
+    "A Câmara de Rio Preto escolhe nesta terça-feira (1º), às 18h, em sessão extraordinária, quem vai presidir a Casa. São dois candidatos oficiais: Rossini Diniz (MDB), apoiado pela base do prefeito Coronel Fábio Candido (PL), e Alexandre Montenegro (PL), que concorre pela oposição.",
+    "Rossini é comerciante, natural de Anápolis (GO), e foi suplente do PL na Câmara entre 2021 e 2024. Montenegro é advogado, natural de Santos. Apesar de ser do mesmo partido do prefeito, chegou a ser líder do governo em março de 2025, mas rompeu e passou a questionar decisões da gestão, como o aumento do IPTU e a taxa do lixo.",
+    "Segundo o Diário da Região, a véspera da eleição teve articulações dos dois lados: a oposição tentou um nome de consenso para garantir espaço nas comissões permanentes, e a base do governo buscou reforços para garantir a vitória do seu candidato.",
+    "O presidente da Câmara conduz as sessões, define a pauta de votações e tem papel central na relação com a Prefeitura. O Rio Preto Informa publica o resultado assim que sair."
+   ],
+   "fonte": "Diário da Região",
+   "link": "https://www.diariodaregiao.com.br/politica/eleicao-da-camara-chega-nesta-terca-com-2-nomes-oficiais.1796084460761",
+   "imagem": "",
+   "foto": "https://riopretoinforma.github.io/midia/fotos/2026-12-01/camara.jpg",
+   "credito_foto": "Câmara Municipal de Rio Preto. Jesiel / Wikimedia Commons, CC BY-SA 4.0"
+  },
+  {
+   "id": "2026-12-01-hospital-de-base-estudo-pressao-arterial",
+   "data": "2026-12-01",
+   "editoria": "BEM-ESTAR",
+   "titulo": "Estudo com participação do Hospital de Base mostra que pressão abaixo de 12 por 8 reduz infarto e AVC",
+   "resumo": "O estudo OPTIMAL-Stroke, feito no Brasil e coordenado no HB pela cardiologista Lilia Nigro Maia, foi publicado no New England Journal of Medicine, uma das revistas científicas mais respeitadas do mundo.",
+   "texto": [
+    "Manter a pressão arterial abaixo de 12 por 8 reduz o risco de eventos graves, como infarto, derrame, morte cardiovascular e internação por angina instável, em pacientes que já tiveram AVC ou ameaça de derrame. É o resultado do estudo OPTIMAL-Stroke, conduzido no Brasil, com participação do Hospital de Base de Rio Preto.",
+    "No HB, a pesquisa foi coordenada pela cardiologista Lilia Nigro Maia, diretora do Centro Integrado de Pesquisa (CIP) do hospital. Os resultados foram apresentados no último fim de semana no encontro da American Heart Association, nos Estados Unidos, e publicados no New England Journal of Medicine.",
+    "Por muitos anos, a meta usada pelos médicos era deixar a pressão sistólica (o número de cima) abaixo de 14. Os novos dados reforçam metas mais baixas para pacientes de alto risco.",
+    "O assunto pesa na região: segundo o Datasus, entre 2022 e 2026 a região de Rio Preto registrou 14.554 mortes por doenças hipertensivas, infarto, doenças cerebrovasculares e outras doenças do coração. Quem tem pressão alta deve seguir o acompanhamento médico e não mudar a medicação por conta própria."
+   ],
+   "fonte": "Diário da Região; Hospital de Base",
+   "link": "https://www.diariodaregiao.com.br/cidades/manter-a-pressao-arterial-mais-baixa-diminui-os-riscos-apontam-estudos.1796083210920",
+   "imagem": "",
+   "foto": "https://riopretoinforma.github.io/midia/fotos/2026-12-01/hb.jpg",
+   "credito_foto": "Hospital de Base de Rio Preto (2023). Marcos Morelli / Prefeitura de Rio Preto, CC BY 2.0"
+  },
+  {
    "id": "2026-12-01-barreiras-calcadao-viatura-gcm-calcada",
    "data": "2026-12-01",
    "editoria": "CIDADE",

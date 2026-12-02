@@ -1,6 +1,23 @@
 {
   "noticias": [
     {
+      "id": "2026-12-02-semae-negociacao-dividas-prazo-10-dezembro",
+      "data": "2026-12-02",
+      "editoria": "SERVIÇO",
+      "titulo": "Dívida com o Semae: prazo para negociar com desconto em juros e multa termina em 10 de dezembro",
+      "resumo": "Quem quitar à vista tem 100% de desconto em juros e multas de mora. No parcelamento, o desconto vai de 85% (até 24 vezes) a 40% (até 60 vezes).",
+      "texto": [
+        "Termina em 10 de dezembro o prazo do Programa de Pagamento Incentivado do Semae, que permite negociar contas de água e esgoto atrasadas com desconto em juros e multas de mora, segundo o Diário da Região.",
+        "Para pagamento à vista, o desconto é de 100% sobre juros e multas. No parcelamento, é de 85% em até 24 parcelas, 60% em até 36, 50% em até 48 e 40% em até 60 parcelas. O programa, criado pela Lei Municipal nº 14.942, vale para débitos vencidos até 31 de dezembro de 2025, inscritos ou não em dívida ativa, inclusive os que já estão na Justiça ou têm parcelamento ativo.",
+        "O Semae mandou cartas com boletos para as casas com débito desde 29 de outubro. Quem vai pagar à vista pode usar esse boleto, sem ir a um posto. Para parcelar, é preciso ir pessoalmente a um destes locais: Poupatempo (segunda a sexta, 9h às 17h; sábado, 9h às 13h); Posto de Atendimento Moacir de Araújo Goes, no Schmitt (segunda a sexta, 9h às 17h; sábado, 9h às 13h); Prefeitura Regional Norte, no Shopping Cidade Norte (segunda a sexta, 10h às 19h; sábado, 10h às 15h); Secretaria de Direitos Humanos (segunda a sexta, 8h às 12h e 13h às 17h); e CPFL (segunda a sexta, 7h30 às 16h)."
+      ],
+      "fonte": "Diário da Região",
+      "link": "https://www.diariodaregiao.com.br/cidades/prazo-para-negociar-dividas-com-o-semae-vai-ate-10-de-dezembro.1796232888520",
+      "imagem": "",
+      "foto": "https://riopretoinforma.github.io/midia/fotos/2026-12-02/torneira.jpg",
+      "credito_foto": "Imagem ilustrativa. Vien Hoang, Wikimedia Commons, CC0"
+    },
+    {
       "id": "2026-12-02-escola-civico-militar-800-mil",
       "data": "2026-12-02",
       "editoria": "CIDADE",

@@ -1,6 +1,23 @@
 {
   "noticias": [
     {
+      "id": "2026-12-02-mirassol-gremio-decisao-rebaixamento",
+      "data": "2026-12-02",
+      "editoria": "ESPORTE",
+      "titulo": "Mirassol enfrenta o Grêmio nesta quarta, às 21h30, na última rodada do Brasileirão para fugir do rebaixamento",
+      "resumo": "O Mirassol é o 15º colocado e ainda não está livre da queda; o Grêmio é o 18º, dentro da zona. Na madrugada, torcedores gremistas soltaram fogos em frente ao hotel do time paulista.",
+      "texto": [
+        "O Mirassol entra em campo nesta quarta-feira (2), às 21h30, contra o Grêmio, na Arena do Grêmio, em Porto Alegre, pela última rodada do Campeonato Brasileiro. Os dois times lutam para evitar o rebaixamento à Série B, segundo o Diário da Região.",
+        "O Grêmio ocupa a 18ª colocação, dentro da zona de rebaixamento. O Mirassol aparece em 15º lugar, mas ainda corre risco de queda.",
+        "Na madrugada desta quarta, torcedores do Grêmio soltaram fogos de artifício em frente ao hotel onde a delegação do Mirassol está hospedada, à 1h, às 2h e por volta das 4h25, numa tentativa de atrapalhar o descanso dos jogadores."
+      ],
+      "fonte": "Diário da Região",
+      "link": "https://www.diariodaregiao.com.br/esportes/fogos-durante-a-madrugada-tiram-o-sono-do-mirassol-antes-de-decisao-contra-o-gremio.1796226316710",
+      "imagem": "",
+      "foto": "https://riopretoinforma.github.io/midia/fotos/2026-12-02/torcida-mirassol.jpg",
+      "credito_foto": "Torcida do Mirassol no Estádio Maião, foto de arquivo (2024). Itinhosilva, Wikimedia Commons, CC BY-SA 4.0"
+    },
+    {
       "id": "2026-12-02-semae-negociacao-dividas-prazo-10-dezembro",
       "data": "2026-12-02",
       "editoria": "SERVIÇO",

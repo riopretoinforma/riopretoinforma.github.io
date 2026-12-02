@@ -1,6 +1,41 @@
 {
  "noticias": [
   {
+   "id": "2026-12-02-fonte-calcadao-volta-temporaria",
+   "data": "2026-12-02",
+   "editoria": "CIDADE",
+   "titulo": "Fonte do Calçadão volta a funcionar na sexta, depois de dois anos parada, mas só de forma temporária",
+   "resumo": "A religação está prevista para sexta-feira (4). O Semae ainda vai fazer um diagnóstico e prepara uma intervenção geral para corrigir vazamentos e problemas na tubulação.",
+   "texto": [
+    "A fonte do Calçadão, que já foi cartão-postal do Centro de Rio Preto, deve voltar a funcionar na sexta-feira (4), depois de cerca de dois anos parada, segundo o Diário da Região.",
+    "A reativação, porém, será temporária. O Semae vai fazer um diagnóstico do equipamento e prepara uma intervenção geral para corrigir vazamentos e problemas na tubulação. Nesta terça (1º), o espaço do chafariz passou por uma limpeza inicial.",
+    "O Rio Preto Informa vai cobrar do Semae e da Prefeitura o prazo e o custo dessa reforma, e por que a fonte ficou dois anos sem funcionar."
+   ],
+   "fonte": "Diário da Região",
+   "link": "https://www.diariodaregiao.com.br/cidades/fonte-do-calcadao-volta-a-funcionar-apos-dois-anos.1796172517583",
+   "imagem": "",
+   "foto": "https://riopretoinforma.github.io/midia/fotos/2026-12-02/calcadao.jpg",
+   "credito_foto": "Calçadão de Rio Preto, foto de arquivo (Panoramio). Wikimedia Commons, CC BY 3.0"
+  },
+  {
+   "id": "2026-12-02-teste-hiv-gratis-unesp",
+   "data": "2026-12-02",
+   "editoria": "SAÚDE",
+   "titulo": "Dezembro Vermelho: Unesp de Rio Preto tem teste de HIV grátis nesta quinta (3)",
+   "resumo": "A Secretaria de Saúde leva testagem à Unesp na quinta. Todas as UBSs fazem o teste rápido de graça, sem agendamento, e o CTA também atende.",
+   "texto": [
+    "A Secretaria de Saúde de Rio Preto faz testagem de HIV na Unesp nesta quinta-feira (3), dentro da campanha Dezembro Vermelho, de conscientização sobre HIV, Aids e outras infecções sexualmente transmissíveis. Na segunda (1º), Dia Mundial de Luta contra a Aids, a ação foi na Fatec.",
+    "Todas as UBSs da cidade oferecem o teste rápido de HIV de graça, sem necessidade de agendamento. Durante o mês, as unidades vão reforçar a testagem e as orientações nas salas de espera, inclusive no horário estendido. O teste também é feito no Centro de Testagem e Aconselhamento (CTA), no Complexo de Doenças Crônicas Transmissíveis.",
+    "Segundo a Secretaria, mais de 890 mil insumos de prevenção foram distribuídos neste ano, entre eles 745 mil preservativos, 45,8% a mais que em 2025.",
+    "Como o Rio Preto Informa mostrou, os diagnósticos de Aids na cidade quase dobraram neste ano. Fazer o teste é o primeiro passo para o tratamento, que também é gratuito pelo SUS."
+   ],
+   "fonte": "Diário da Região, com informações da Secretaria de Saúde",
+   "link": "https://www.diariodaregiao.com.br/cidades/secretaria-amplia-prevencao-ao-hiv.1796172607425",
+   "imagem": "",
+   "foto": "https://riopretoinforma.github.io/midia/fotos/2026-12-01/teste-hiv.jpg",
+   "credito_foto": "Imagem ilustrativa: teste rápido de HIV. Cristine Rochol / Prefeitura de Porto Alegre, via Wikimedia Commons (atribuição)"
+  },
+  {
    "id": "2026-12-01-rossini-diniz-eleito-presidente-camara",
    "data": "2026-12-01",
    "editoria": "CIDADE",

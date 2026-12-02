@@ -1,892 +1,927 @@
 {
- "noticias": [
-  {
-   "id": "2026-12-02-fonte-calcadao-volta-temporaria",
-   "data": "2026-12-02",
-   "editoria": "CIDADE",
-   "titulo": "Fonte do Calçadão volta a funcionar na sexta, depois de dois anos parada, mas só de forma temporária",
-   "resumo": "A religação está prevista para sexta-feira (4). O Semae ainda vai fazer um diagnóstico e prepara uma intervenção geral para corrigir vazamentos e problemas na tubulação.",
-   "texto": [
-    "A fonte do Calçadão, que já foi cartão-postal do Centro de Rio Preto, deve voltar a funcionar na sexta-feira (4), depois de cerca de dois anos parada, segundo o Diário da Região.",
-    "A reativação, porém, será temporária. O Semae vai fazer um diagnóstico do equipamento e prepara uma intervenção geral para corrigir vazamentos e problemas na tubulação. Nesta terça (1º), o espaço do chafariz passou por uma limpeza inicial.",
-    "O Rio Preto Informa vai cobrar do Semae e da Prefeitura o prazo e o custo dessa reforma, e por que a fonte ficou dois anos sem funcionar."
-   ],
-   "fonte": "Diário da Região",
-   "link": "https://www.diariodaregiao.com.br/cidades/fonte-do-calcadao-volta-a-funcionar-apos-dois-anos.1796172517583",
-   "imagem": "",
-   "foto": "https://riopretoinforma.github.io/midia/fotos/2026-12-02/calcadao.jpg",
-   "credito_foto": "Calçadão de Rio Preto, foto de arquivo (Panoramio). Wikimedia Commons, CC BY 3.0"
-  },
-  {
-   "id": "2026-12-02-teste-hiv-gratis-unesp",
-   "data": "2026-12-02",
-   "editoria": "SAÚDE",
-   "titulo": "Dezembro Vermelho: Unesp de Rio Preto tem teste de HIV grátis nesta quinta (3)",
-   "resumo": "A Secretaria de Saúde leva testagem à Unesp na quinta. Todas as UBSs fazem o teste rápido de graça, sem agendamento, e o CTA também atende.",
-   "texto": [
-    "A Secretaria de Saúde de Rio Preto faz testagem de HIV na Unesp nesta quinta-feira (3), dentro da campanha Dezembro Vermelho, de conscientização sobre HIV, Aids e outras infecções sexualmente transmissíveis. Na segunda (1º), Dia Mundial de Luta contra a Aids, a ação foi na Fatec.",
-    "Todas as UBSs da cidade oferecem o teste rápido de HIV de graça, sem necessidade de agendamento. Durante o mês, as unidades vão reforçar a testagem e as orientações nas salas de espera, inclusive no horário estendido. O teste também é feito no Centro de Testagem e Aconselhamento (CTA), no Complexo de Doenças Crônicas Transmissíveis.",
-    "Segundo a Secretaria, mais de 890 mil insumos de prevenção foram distribuídos neste ano, entre eles 745 mil preservativos, 45,8% a mais que em 2025.",
-    "Como o Rio Preto Informa mostrou, os diagnósticos de Aids na cidade quase dobraram neste ano. Fazer o teste é o primeiro passo para o tratamento, que também é gratuito pelo SUS."
-   ],
-   "fonte": "Diário da Região, com informações da Secretaria de Saúde",
-   "link": "https://www.diariodaregiao.com.br/cidades/secretaria-amplia-prevencao-ao-hiv.1796172607425",
-   "imagem": "",
-   "foto": "https://riopretoinforma.github.io/midia/fotos/2026-12-01/teste-hiv.jpg",
-   "credito_foto": "Imagem ilustrativa: teste rápido de HIV. Cristine Rochol / Prefeitura de Porto Alegre, via Wikimedia Commons (atribuição)"
-  },
-  {
-   "id": "2026-12-01-rossini-diniz-eleito-presidente-camara",
-   "data": "2026-12-01",
-   "editoria": "CIDADE",
-   "titulo": "Rossini Diniz é eleito presidente da Câmara de Rio Preto para 2027 e 2028",
-   "resumo": "O vereador do MDB, da base do prefeito Coronel Fábio Candido (PL), teve 18 votos. Alexandre Montenegro (PL), candidato da oposição, recebeu 4. Houve uma abstenção.",
-   "texto": [
-    "A Câmara de Rio Preto elegeu nesta terça-feira (1º) o vereador Rossini Diniz (MDB) para presidir a Casa no biênio 2027-2028. Ele recebeu 18 votos. Alexandre Montenegro (PL), que concorreu pela oposição, teve 4 votos, e houve uma abstenção.",
-    "Rossini faz parte da base aliada do prefeito Coronel Fábio Candido (PL). Natural de Anápolis (GO), foi eleito vereador com 2.200 votos, em campanha concentrada no bairro Nova Esperança, onde mantém um projeto social de distribuição de alimentos a famílias atendidas.",
-    "O presidente da Câmara comanda as sessões, define a pauta de votações e tem papel central na relação com a Prefeitura. O mandato de Rossini cobre os dois anos que antecedem a próxima eleição municipal."
-   ],
-   "fonte": "Diário da Região",
-   "link": "https://www.diariodaregiao.com.br/politica/rossini-diniz-e-eleito-presidente-da-camara.1796157859923",
-   "imagem": "",
-   "foto": "https://riopretoinforma.github.io/midia/fotos/2026-12-01/camara.jpg",
-   "credito_foto": "Câmara Municipal de Rio Preto. Jesiel / Wikimedia Commons, CC BY-SA 4.0"
-  },
-  {
-   "id": "2026-12-01-camara-aprova-emprestimo-49-milhoes-saude",
-   "data": "2026-12-01",
-   "editoria": "CIDADE",
-   "titulo": "Câmara autoriza Prefeitura a tomar empréstimo de R$ 49,9 milhões para a Saúde; detalhes ainda não foram explicados",
-   "resumo": "O projeto foi aprovado por 17 votos a 2, com 4 abstenções. As informações divulgadas sobre a votação não trazem o banco, os juros, o prazo de pagamento nem a lista do que será feito com o dinheiro.",
-   "texto": [
-    "A Câmara de Rio Preto aprovou nesta terça-feira (1º), em votação de mérito, o projeto que autoriza a Prefeitura a contratar um empréstimo de R$ 49,9 milhões para investimentos na Saúde. Foram 17 votos a favor, 2 contra e 4 abstenções. O texto já tinha passado pela votação de legalidade.",
-    "Um empréstimo desse tamanho é pago pela cidade nos próximos anos, com juros. As informações divulgadas sobre a votação não detalham qual banco vai emprestar o dinheiro, qual será a taxa de juros, em quanto tempo a dívida será paga nem em quais unidades, obras ou equipamentos de saúde o valor será aplicado.",
-    "O Rio Preto Informa vai acompanhar a assinatura do contrato e cobrar da Prefeitura a lista do que será feito com os R$ 49,9 milhões e o custo final da dívida para o município."
-   ],
-   "fonte": "Diário da Região",
-   "link": "https://www.diariodaregiao.com.br/politica/camara-autoriza-coronel-a-tomar-emprestimo-de-rdollar-50-milhoes.1796153606104",
-   "imagem": "",
-   "foto": "https://riopretoinforma.github.io/midia/fotos/2026-12-01/paco-municipal.jpg",
-   "credito_foto": "Paço Municipal de Rio Preto, foto de arquivo. Wikimedia Commons (Panoramio), CC BY 3.0"
-  },
-  {
-   "id": "2026-12-01-trem-iluminado-natal-rio-preto",
-   "data": "2026-12-01",
-   "editoria": "LAZER",
-   "titulo": "Trem iluminado de Natal chega a Rio Preto no sábado (5), com show de viola caipira",
-   "resumo": "O \"Rumo ao Natal\" passa pela região nesta semana. Em Rio Preto, a chegada é no sábado, a partir das 18h30, com a Orquestra de Viola Caipira. No domingo, o trem segue até Santa Adélia.",
-   "texto": [
-    "O trem iluminado de Natal da Rumo, o projeto \"Rumo ao Natal\", passa pela região de Rio Preto nesta semana. A ação é feita com a Associação Brasileira de Preservação Ferroviária (ABPF) e com apoio da Lei de Incentivo à Cultura, e segue até 20 de dezembro.",
-    "Pela programação divulgada, o trem sai de Santa Fé do Sul na quarta (2), às 19h, rumo a Jales. Na quinta (3), vai de Jales a Votuporanga, passando por Fernandópolis. Na sexta (4), sai de Votuporanga às 19h e termina o percurso em Mirassol.",
-    "Em Rio Preto, a chegada é no sábado (5), a partir das 18h30, com show da Orquestra de Viola Caipira. No domingo (6), às 19h, o trem parte de Rio Preto e passa por Engenheiro Schmitt, Cedral, Uchoa, Catiguá, Catanduva e Pindorama, até Santa Adélia.",
-    "Duas locomotivas decoradas conduzem o Papai Noel. A empresa pede que o público fique a pelo menos 15 metros da linha férrea, escolha um lugar seguro para fotos, nunca suba nas locomotivas ou vagões, mesmo parados, e redobre a atenção com as crianças."
-   ],
-   "fonte": "Diário da Região, com informações da Rumo",
-   "link": "https://www.diariodaregiao.com.br/cidades/trem-iluminado-chega-a-regiao-de-rio-preto.1796131582119",
-   "imagem": "",
-   "foto": "https://riopretoinforma.github.io/midia/fotos/2026-12-01/estacao.jpg",
-   "credito_foto": "Antiga Estação Ferroviária de Rio Preto, foto de arquivo. Jesielt / Wikimedia Commons, domínio público"
-  },
-  {
-   "id": "2026-12-01-leilao-515-veiculos-rio-preto",
-   "data": "2026-12-01",
-   "editoria": "SERVIÇO",
-   "titulo": "Governo de SP leiloa 515 veículos em Rio Preto, com lances a partir de R$ 1,2 mil",
-   "resumo": "O leilão é on-line, no dia 9 de dezembro, das 10h às 16h. São 492 veículos conservados e 23 sucatas; a maior parte era da Polícia Militar.",
-   "texto": [
-    "O Governo de São Paulo vai leiloar 515 veículos em Rio Preto, entre carros, motos e sucatas. O leilão é on-line, no dia 9 de dezembro, das 10h às 16h.",
-    "São 492 veículos conservados, muitos deles carros populares com documentação para circular, e 23 sucatas aproveitáveis. Entre os conservados, os lances começam em R$ 1,2 mil, valor de uma moto Honda XRE 2013. Há também uma Chevrolet Trailblazer 2020, com lance inicial de R$ 26 mil, e um caminhão do Corpo de Bombeiros, a partir de R$ 26,9 mil.",
-    "Do total, 285 veículos eram da Polícia Militar e 129 da Delegacia Geral de Polícia. Os demais são do Governo do Estado e do Corpo de Bombeiros.",
-    "A visitação é no Pátio de Rio Preto, na Estrada Anis Jamil Auyb, 131, no Chácara Jockey Club, até sexta (4) e na segunda (7); confira os horários no edital. O edital, com modelo, ano, estado e lance mínimo de cada veículo, está na página da Diretoria de Mobilidade Interna (dmi.sp.gov.br), e o cadastro para dar lances é feito no site da Fidalgo Leilões. O dinheiro arrecadado vai para o Fundo Social de São Paulo."
-   ],
-   "fonte": "Diário da Região e Governo do Estado de São Paulo",
-   "link": "https://www.diariodaregiao.com.br/cidades/governo-de-sp-leiloa-515-veiculos-em-rio-preto.1796132129696",
-   "imagem": "",
-   "foto": "https://riopretoinforma.github.io/midia/fotos/2026-12-01/viaturas-pm.jpg",
-   "credito_foto": "Imagem ilustrativa: viaturas da Polícia Militar. Governo do Estado de São Paulo, via Wikimedia Commons, CC BY 2.0"
-  },
-  {
-   "id": "2026-12-01-eleuses-paiva-deixa-secretaria-saude",
-   "data": "2026-12-01",
-   "editoria": "CIDADE",
-   "titulo": "Eleuses Paiva deixa a Secretaria de Saúde do Estado depois de quase 4 anos",
-   "resumo": "A saída, a pedido dele, foi publicada no Diário Oficial do Estado. Manuela Nunes Santos do Carmo, assessora especial da Casa Civil, assume de forma interina.",
-   "texto": [
-    "O médico Eleuses Paiva, nome conhecido da política de Rio Preto, deixou o comando da Secretaria de Estado da Saúde de São Paulo. A exoneração, a pedido dele, foi publicada no Diário Oficial do Estado, depois de quase quatro anos no cargo.",
-    "Quem assume a pasta de forma interina é Manuela Nunes Santos do Carmo, assessora especial da Casa Civil.",
-    "Segundo a coluna do Diário da Região, os médicos José Medina Pestana e Fábio Jatene foram sondados para o cargo, mas recusaram o convite. A mesma coluna aponta que a saída coloca Eleuses de volta no tabuleiro político de Rio Preto.",
-    "O Rio Preto Informa acompanha os próximos passos e a escolha do novo titular da Saúde no Estado."
-   ],
-   "fonte": "Diário da Região (Coluna do Diário) e Diário Oficial do Estado",
-   "link": "https://www.diariodaregiao.com.br/opiniao-e-colunas/coluna-do-diario/eleuses-deixa-secretaria-de-saude-e-ja-vira-aposta-no-tabuleiro-politico-de-rio-preto.1796084545587",
-   "imagem": "",
-   "foto": "https://riopretoinforma.github.io/midia/fotos/2026-12-01/eleuses.jpg",
-   "credito_foto": "Retrato oficial de Eleuses Paiva (2023). Governo do Estado de São Paulo, via Wikimedia Commons, CC BY 2.0"
-  },
-  {
-   "id": "2026-12-01-motociclista-ferido-br-153",
-   "data": "2026-12-01",
-   "editoria": "CIDADE",
-   "titulo": "Motociclista se fere ao bater na traseira de carro na BR-153, em Rio Preto",
-   "resumo": "Segundo a PRF, o carro ultrapassava um caminhão no km 58. O motociclista, de 35 anos, foi levado ao Hospital de Base com fratura no ombro.",
-   "texto": [
-    "Um motociclista de 35 anos ficou ferido depois de bater na traseira de um carro na BR-153, no km 58, em Rio Preto.",
-    "Segundo a Polícia Rodoviária Federal, o motorista de um VW Gol fazia a ultrapassagem de um caminhão quando a moto, uma Honda CB, atingiu a traseira do carro. Com a batida, o motociclista foi arremessado.",
-    "Ele foi socorrido e levado ao Hospital de Base com fratura no ombro. O motorista do carro não se feriu."
-   ],
-   "fonte": "Polícia Rodoviária Federal, via Diário da Região",
-   "link": "https://www.diariodaregiao.com.br/cidades/motociclista-e-arremessado-apos-bater-na-traseira-de-carro-na-br-153-em-rio-preto.1796133460101",
-   "imagem": "",
-   "foto": "https://riopretoinforma.github.io/midia/fotos/2026-12-01/br153.jpg",
-   "credito_foto": "BR-153 em Rio Preto, foto de arquivo (2025). Marcos Morelli / Prefeitura de Rio Preto, CC BY 2.0"
-  },
-  {
-   "id": "2026-12-01-camara-elege-presidente-hoje",
-   "data": "2026-12-01",
-   "editoria": "CIDADE",
-   "titulo": "Câmara de Rio Preto elege novo presidente nesta terça; Rossini Diniz e Alexandre Montenegro disputam o cargo",
-   "resumo": "A votação é às 18h, em sessão extraordinária. Rossini Diniz (MDB) é o candidato da base do prefeito Coronel Fábio Candido (PL). Alexandre Montenegro (PL) é o nome da oposição.",
-   "texto": [
-    "A Câmara de Rio Preto escolhe nesta terça-feira (1º), às 18h, em sessão extraordinária, quem vai presidir a Casa. São dois candidatos oficiais: Rossini Diniz (MDB), apoiado pela base do prefeito Coronel Fábio Candido (PL), e Alexandre Montenegro (PL), que concorre pela oposição.",
-    "Rossini é comerciante, natural de Anápolis (GO), e foi suplente do PL na Câmara entre 2021 e 2024. Montenegro é advogado, natural de Santos. Apesar de ser do mesmo partido do prefeito, chegou a ser líder do governo em março de 2025, mas rompeu e passou a questionar decisões da gestão, como o aumento do IPTU e a taxa do lixo.",
-    "Segundo o Diário da Região, a véspera da eleição teve articulações dos dois lados: a oposição tentou um nome de consenso para garantir espaço nas comissões permanentes, e a base do governo buscou reforços para garantir a vitória do seu candidato.",
-    "O presidente da Câmara conduz as sessões, define a pauta de votações e tem papel central na relação com a Prefeitura. O Rio Preto Informa publica o resultado assim que sair."
-   ],
-   "fonte": "Diário da Região",
-   "link": "https://www.diariodaregiao.com.br/politica/eleicao-da-camara-chega-nesta-terca-com-2-nomes-oficiais.1796084460761",
-   "imagem": "",
-   "foto": "https://riopretoinforma.github.io/midia/fotos/2026-12-01/camara.jpg",
-   "credito_foto": "Câmara Municipal de Rio Preto. Jesiel / Wikimedia Commons, CC BY-SA 4.0"
-  },
-  {
-   "id": "2026-12-01-hospital-de-base-estudo-pressao-arterial",
-   "data": "2026-12-01",
-   "editoria": "BEM-ESTAR",
-   "titulo": "Estudo com participação do Hospital de Base mostra que pressão abaixo de 12 por 8 reduz infarto e AVC",
-   "resumo": "O estudo OPTIMAL-Stroke, feito no Brasil e coordenado no HB pela cardiologista Lilia Nigro Maia, foi publicado no New England Journal of Medicine, uma das revistas científicas mais respeitadas do mundo.",
-   "texto": [
-    "Manter a pressão arterial abaixo de 12 por 8 reduz o risco de eventos graves, como infarto, derrame, morte cardiovascular e internação por angina instável, em pacientes que já tiveram AVC ou ameaça de derrame. É o resultado do estudo OPTIMAL-Stroke, conduzido no Brasil, com participação do Hospital de Base de Rio Preto.",
-    "No HB, a pesquisa foi coordenada pela cardiologista Lilia Nigro Maia, diretora do Centro Integrado de Pesquisa (CIP) do hospital. Os resultados foram apresentados no último fim de semana no encontro da American Heart Association, nos Estados Unidos, e publicados no New England Journal of Medicine.",
-    "Por muitos anos, a meta usada pelos médicos era deixar a pressão sistólica (o número de cima) abaixo de 14. Os novos dados reforçam metas mais baixas para pacientes de alto risco.",
-    "O assunto pesa na região: segundo o Datasus, entre 2022 e 2026 a região de Rio Preto registrou 14.554 mortes por doenças hipertensivas, infarto, doenças cerebrovasculares e outras doenças do coração. Quem tem pressão alta deve seguir o acompanhamento médico e não mudar a medicação por conta própria."
-   ],
-   "fonte": "Diário da Região; Hospital de Base",
-   "link": "https://www.diariodaregiao.com.br/cidades/manter-a-pressao-arterial-mais-baixa-diminui-os-riscos-apontam-estudos.1796083210920",
-   "imagem": "",
-   "foto": "https://riopretoinforma.github.io/midia/fotos/2026-12-01/hb.jpg",
-   "credito_foto": "Hospital de Base de Rio Preto (2023). Marcos Morelli / Prefeitura de Rio Preto, CC BY 2.0"
-  },
-  {
-   "id": "2026-12-01-barreiras-calcadao-viatura-gcm-calcada",
-   "data": "2026-12-01",
-   "editoria": "CIDADE",
-   "titulo": "Barreira no Calçadão obriga viatura da GCM a subir na calçada; Prefeitura insiste que bloqueios não atrapalham emergências",
-   "resumo": "Imagens de segunda-feira (30) mostram uma viatura da Guarda Civil Municipal tendo de invadir a calçada para contornar a barreira de concreto na esquina das ruas General Glicério e Tiradentes. A Prefeitura manteve a posição de que as estruturas não impedem viaturas e ambulâncias, mas não respondeu sobre o caso.",
-   "texto": [
-    "Duas semanas depois de a Prefeitura garantir que as barreiras de concreto instaladas no Calçadão de Rio Preto não impediam a passagem de viaturas, uma viatura da Guarda Civil Municipal (GCM) precisou subir na calçada para contornar um dos bloqueios, na esquina das ruas General Glicério e Tiradentes, na manhã de segunda-feira (30). A cena foi registrada pelo Diário da Região.",
-    "Nas imagens, o motorista espera a passagem de pedestres e invade a calçada para acessar a General Glicério. A manobra aconteceu a cerca de 200 metros do edifício Banco de São Paulo, onde um apartamento pegou fogo na mesma manhã. No atendimento ao incêndio, Bombeiros, GCM e Polícia Militar chegaram pela rua Siqueira Campos, onde não há barreiras.",
-    "Não é a primeira vez: dias depois da instalação, uma equipe da Polícia Militar também precisou manobrar para contornar um dos blocos. Na época, o secretário municipal de Trânsito, Ederson Pinha, disse que as barreiras tinham \"altura de uma sarjeta de calçada\" e que dava para passar.",
-    "O que a Prefeitura diz: em nota, manteve que as estruturas não impedem a passagem de viaturas e ambulâncias e que servem para disciplinar o trânsito, impedir a circulação irregular e proteger os pedestres. Segundo a administração, dos nove pontos de bloqueio, cinco permitem a passagem de veículos comuns autorizados e quatro restringem esse tipo de circulação. A nota cita o Código de Trânsito, que garante livre circulação a veículos de emergência.",
-    "O que ficou sem resposta: a Prefeitura não explicou por que a viatura precisou subir na calçada se a passagem é livre, nem disse se vai rever a altura ou a posição dos blocos nos quatro pontos que restringem a circulação. O Rio Preto Informa vai acompanhar."
-   ],
-   "fonte": "Diário da Região; nota da Prefeitura de Rio Preto",
-   "link": "https://www.diariodaregiao.com.br/cidades/bloqueio-em-rua-do-centro-obriga-viatura-da-gcm-a-subir-na-calcada.1796083084543",
-   "imagem": "",
-   "foto": "https://riopretoinforma.github.io/midia/fotos/2026-12-01/gcm-centro.jpg",
-   "credito_foto": "Viatura e base móvel da GCM no Centro de Rio Preto (foto de arquivo, 2024). Marcos Morelli / Prefeitura de Rio Preto, CC BY 2.0"
-  },
-  {
-   "id": "2026-12-01-aids-casos-quase-dobram-rio-preto",
-   "data": "2026-12-01",
-   "editoria": "SAÚDE",
-   "titulo": "Casos de Aids quase dobram em Rio Preto: 89 diagnósticos até setembro, o maior número desde 2017",
-   "resumo": "De janeiro a setembro de 2026, a cidade registrou 89 diagnósticos de Aids, alta de 93,5% sobre o mesmo período de 2025. Também subiram os novos casos de HIV: 101, contra 94. O dado chega no 1º de dezembro, Dia Mundial de Luta contra a Aids.",
-   "texto": [
-    "Rio Preto registrou 89 diagnósticos de Aids entre janeiro e setembro de 2026, o maior número para o período desde 2017, quando foram 93. O aumento é de 93,5% em relação aos 46 casos dos nove primeiros meses de 2025, segundo dados da Secretaria Municipal de Saúde divulgados pelo Diário da Região. O total deste ano já passa os 60 casos de todo o ano passado.",
-    "Entre os diagnosticados, 69 são homens e 20 mulheres. A faixa de 30 a 39 anos concentra o maior número de casos (32), seguida pelas de 40 a 49 anos (26), 50 a 59 anos (14) e 20 a 29 anos (12).",
-    "Os novos casos de HIV também cresceram: foram 101 até setembro, contra 94 no mesmo período de 2025, alta de 7,4%. A Aids é o estágio mais avançado da infecção pelo HIV. Com diagnóstico e tratamento, é possível viver com o vírus sem desenvolver a doença.",
-    "O teste de HIV é gratuito no SUS. Hoje, 1º de dezembro, é o Dia Mundial de Luta contra a Aids."
-   ],
-   "fonte": "Diário da Região, com dados da Secretaria Municipal de Saúde de Rio Preto",
-   "link": "https://www.diariodaregiao.com.br/cidades/aumento-de-casos-de-aids-deixa-rio-preto-em-alerta.1796083677242",
-   "imagem": "",
-   "foto": "https://riopretoinforma.github.io/midia/fotos/2026-12-01/teste-hiv.jpg",
-   "credito_foto": "Imagem ilustrativa: teste rápido de HIV. Cristine Rochol / Prefeitura de Porto Alegre, via Wikimedia Commons (atribuição)"
-  },
-  {
-   "id": "2026-11-30-pedagio-free-flow-sp326-colina",
-   "data": "2026-11-30",
-   "editoria": "SERVIÇO",
-   "titulo": "Pedágio sem cancela começa nesta terça na SP-326, em Colina, no caminho para Barretos",
-   "resumo": "O sistema free flow substitui a praça de pedágio do km 407 da Rodovia Brigadeiro Faria Lima. Quem tem TAG passa direto e tem 5% de desconto; quem não tem paga em até 30 dias.",
-   "texto": [
-    "O pedágio free flow, sem cancela, entra em operação nesta terça-feira (1º) na Rodovia Brigadeiro Faria Lima (SP-326), em Colina, no caminho entre Rio Preto e Barretos. O pórtico eletrônico substitui a praça física do km 407, segundo o Governo de São Paulo.",
-    "As tarifas continuam as mesmas. Carros de passeio com TAG têm 5% de desconto desde a primeira passagem, e há desconto progressivo para quem passa com frequência (Desconto Usuário Frequente), que aumenta até a 30ª passagem do mês.",
-    "Quem não tem TAG é identificado pela placa e tem até 30 dias para pagar, pelo site Siga Fácil (sigafacil.sp.gov.br), pelo WhatsApp 0800-326-3663 ou nos totens das bases de atendimento. Os débitos também aparecem no aplicativo CNH do Brasil.",
-    "O trecho recebe em média 12,5 mil veículos por dia e liga Colina, Barretos, Bebedouro, Jaborandi e Colômbia. A fiscalização é da Artesp."
-   ],
-   "fonte": "Governo de SP, via Diário da Região",
-   "link": "https://www.diariodaregiao.com.br/cidades/",
-   "imagem": "",
-   "foto": "https://riopretoinforma.github.io/midia/fotos/2026-11-30/sp326-colina.jpg",
-   "credito_foto": "Rodovia SP-326 perto de Colina. Marco Aurélio Esparza / Wikimedia Commons, CC BY-SA 3.0"
-  },
-  {
-   "id": "2026-11-30-golpe-a-cada-40-minutos-regiao",
-   "data": "2026-11-30",
-   "editoria": "CIDADE",
-   "titulo": "Região de Rio Preto registra um golpe a cada 40 minutos em 2026",
-   "resumo": "Foram 11.857 boletins de estelionato de janeiro a 27 de novembro nos 31 municípios da Seccional de Rio Preto. Falso fornecedor, falso advogado e falso empréstimo lideram.",
-   "texto": [
-    "A região de Rio Preto registrou, em média, um caso de estelionato a cada 40 minutos em 2026. De 1º de janeiro a 27 de novembro foram 11.857 boletins de ocorrência nos 31 municípios atendidos pela Delegacia Seccional de Rio Preto, segundo dados publicados pelo Diário da Região. No mesmo período, 60 pessoas foram presas em operações contra quadrilhas de golpes eletrônicos.",
-    "Os golpes mais registrados: falso fornecedor (880), falso advogado (859), falso empréstimo (727), falso anúncio na internet, inclusive de veículos (683), e falso parente pelo WhatsApp (516). A falsa central bancária aparece em oitavo, com 344 casos.",
-    "Como se proteger: desconfie de pedidos de pagamento urgentes, confirme por telefone com a pessoa, o advogado ou a empresa antes de qualquer Pix, nunca passe códigos recebidos por SMS e não faça pagamento para receber empréstimo. Caiu em golpe? Registre boletim de ocorrência e avise o banco na hora."
-   ],
-   "fonte": "Delegacia Seccional de Rio Preto, via Diário da Região",
-   "link": "https://www.diariodaregiao.com.br/cidades/",
-   "imagem": "",
-   "foto": "https://riopretoinforma.github.io/midia/fotos/2026-11-30/celular-ilustrativa.jpg",
-   "credito_foto": "Imagem ilustrativa. Océanos y dados / Wikimedia Commons, CC0"
-  },
-  {
-   "id": "2026-11-30-upas-sem-guarda-madrugada-prefeitura-promete-reforco",
-   "data": "2026-11-30",
-   "editoria": "CIDADE",
-   "titulo": "UPAs de Rio Preto ficam sem guarda dentro das unidades de madrugada; Prefeitura promete reforço, mas não diz quando",
-   "resumo": "Na madrugada de domingo (29), um médico na UPA Norte e uma técnica de enfermagem na UPA Jaguaré foram alvo de agressões. Nas duas ocorrências não havia guarda dentro da unidade. A Prefeitura promete reforçar o policiamento, mas não informou quantos agentes nem a partir de quando.",
-   "texto": [
-    "Dois episódios de violência contra profissionais de saúde na madrugada de domingo (29) expuseram uma falha na segurança das Unidades de Pronto Atendimento (UPAs) de Rio Preto: nas duas ocorrências, nenhuma equipe da Guarda Civil Municipal (GCM) estava dentro das unidades, segundo informou a própria administração ao Diário da Região.",
-    "Na UPA Norte, no Jardim Antunes, por volta das 3h30, um homem de 38 anos que acompanhava uma paciente é suspeito de ofender funcionários, tentar agredir um médico plantonista e danificar a porta de alumínio da recepção. Ele foi contido por pessoas que estavam no local e foi embora antes de a GCM chegar. O caso foi registrado como dano qualificado ao patrimônio público e difamação contra funcionário público.",
-    "Na UPA Jaguaré, segundo a Secretaria Municipal de Saúde, uma paciente em estado de agitação agrediu uma técnica de enfermagem e tentou atacar outros pacientes com uma tesoura. Ela foi contida pelos próprios funcionários.",
-    "De acordo com a GCM, as UPAs contam com policiamento presencial, mas de madrugada, \"em situações pontuais\", a segurança é feita por rondas de viaturas nas redondezas. Nos dois casos, as equipes foram chamadas pelo telefone 153.",
-    "O que a Prefeitura diz: em nota, afirmou que \"o policiamento nas UPAs será reforçado\", que os atendimentos seguem normalmente, que repudia qualquer violência contra profissionais de saúde e que os danos na UPA Norte serão apurados. A Prefeitura não informou quantos guardas serão destacados, se haverá presença fixa durante toda a madrugada nem a partir de quando o reforço começa. O valor do prejuízo também não foi divulgado.",
-    "O Rio Preto Informa vai acompanhar se o reforço prometido sai do papel. Se você trabalha ou foi atendido em uma UPA da cidade e quer relatar a situação, mande mensagem no nosso Instagram."
-   ],
-   "fonte": "Diário da Região; nota da Prefeitura de Rio Preto e da GCM",
-   "link": "https://www.diariodaregiao.com.br/cidades/apos-casos-de-violencia-prefeitura-de-rio-preto-promete-reforcar-seguranca-nas-upas.1795972886708",
-   "imagem": "",
-   "foto": "https://riopretoinforma.github.io/midia/fotos/2026-11-30/upa-jaguare.jpg",
-   "credito_foto": "UPA Jaguaré, em Rio Preto (foto de 2020). Ivan Feitosa / Prefeitura de Rio Preto, CC BY-NC 2.0"
-  },
-  {
-   "id": "2026-11-30-trem-de-natal-rumo-rio-preto-regiao",
-   "data": "2026-11-30",
-   "editoria": "LAZER",
-   "titulo": "Trem de Natal da Rumo passa por Rio Preto e região de 4 a 6 de dezembro; veja horários",
-   "resumo": "No sábado (5), a festa é na Estação de Engenheiro Schmitt, com Orquestra de Viola Caipira às 18h30 e chegada do trem às 19h30. No domingo (6), o trem sai de Rio Preto às 19h.",
-   "texto": [
-    "O Trem de Natal da Rumo, com locomotivas iluminadas e Papai Noel, vai passar por Rio Preto e cidades da região entre os dias 4 e 6 de dezembro, segundo a programação divulgada pela empresa.",
-    "Sexta-feira (4), de Votuporanga a Mirassol: saída de Votuporanga às 19h, com passagem prevista por Simonsen (19h25), Roseira (19h45), Cosmorama (20h10), Ecatu (20h40), Engenheiro Balduíno (21h10), Bálsamo (21h45) e chegada a Mirassol às 22h15.",
-    "Sábado (5), em Rio Preto: festa na Estação de Engenheiro Schmitt, com apresentação da Orquestra de Viola Caipira às 18h30 e chegada prevista do trem às 19h30.",
-    "Domingo (6), de Rio Preto a Santa Adélia: saída de Rio Preto às 19h, com passagem por Engenheiro Schmitt (19h45), Cedral (20h10), Uchoa (20h40), Catiguá (21h15), Catanduva (21h50), Pindorama (22h10) e chegada a Santa Adélia às 22h45.",
-    "A Rumo avisa que os horários são estimados e podem mudar por causa da operação da ferrovia e do tempo. Para ver o trem com segurança, fique a pelo menos 15 metros da linha, não entre nos trilhos, mantenha as crianças por perto e os animais sob controle."
-   ],
-   "fonte": "Rumo, via Aqui é Rio Preto (aquieriopreto.com.br)",
-   "link": "https://aquieriopreto.com.br/trem-de-natal-com-papai-noel-passara-por-rio-preto-e-regiao-de-4-a-6-de-dezembro-confira-a-programacao-completa/",
-   "imagem": "",
-   "foto": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Trem_de_Natal_da_Rumo_%2852550764954%29.jpg",
-   "credito_foto": "Trem de Natal da Rumo em edição anterior, em Votuporanga. ASCOM Prefeitura de Votuporanga / Wikimedia Commons, domínio público"
-  },
-  {
-   "id": "2026-11-30-famerp-estudo-wolbachia-dengue-criancas",
-   "data": "2026-11-30",
-   "editoria": "BEM-ESTAR",
-   "titulo": "Estudo com participação da Famerp mostra 68,5% menos dengue em crianças com mosquito Wolbachia",
-   "resumo": "Pesquisa acompanhou 5.757 crianças em Belo Horizonte. A equipe do virologista Maurício Nogueira, em Rio Preto, analisou as amostras de sangue.",
-   "texto": [
-    "Um estudo internacional com participação da Faculdade de Medicina de São José do Rio Preto (Famerp) encontrou 68,5% menos infecções por dengue em crianças que moravam em áreas onde foram soltos mosquitos Aedes aegypti com a bactéria Wolbachia, na comparação com áreas que tiveram só as medidas comuns de combate ao mosquito.",
-    "A pesquisa acompanhou 5.757 crianças de Belo Horizonte (MG). Os resultados foram apresentados no dia 21 de novembro, nos Estados Unidos, na reunião anual da Sociedade Americana de Medicina Tropical.",
-    "Em Rio Preto, a equipe do virologista Maurício Nogueira, da Famerp, processou e analisou milhares de amostras de sangue das crianças ao longo de vários anos, para identificar quem foi infectado no período.",
-    "Participaram também a UFMG, a Fiocruz e o World Mosquito Program, no Brasil, e as universidades Emory, Yale, Johns Hopkins e da Flórida, nos Estados Unidos.",
-    "A Wolbachia é uma bactéria que dificulta a transmissão do vírus da dengue pelo mosquito. Enquanto isso, o cuidado de sempre continua valendo: eliminar a água parada em casa."
-   ],
-   "fonte": "Guilherme Baffi (guilhermebaffi.com.br) / Famerp",
-   "link": "https://www.guilhermebaffi.com.br/",
-   "imagem": "",
-   "foto": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/Aedes_aegypti_CDC-Gathany.jpg/960px-Aedes_aegypti_CDC-Gathany.jpg",
-   "credito_foto": "Imagem ilustrativa: Aedes aegypti. James Gathany / CDC, domínio público"
-  },
-  {
-   "id": "2026-11-30-fundo-social-brinquedos-escolas",
-   "data": "2026-11-30",
-   "editoria": "CIDADE",
-   "titulo": "Natal: Fundo Social começa a entregar brinquedos para 8,5 mil alunos de 30 escolas municipais",
-   "resumo": "Primeira entrega da campanha \"Juntos pelo Natal\" foi nesta segunda, no Solo Sagrado, para 260 crianças. Programação segue até 15 de dezembro.",
-   "texto": [
-    "O Fundo Social de Solidariedade de Rio Preto começou nesta segunda-feira (30) a entregar os brinquedos da campanha de Natal \"Juntos pelo Natal\". A primeira parada foi a Escola Municipal Professor Clóvis Sanfelice, no Solo Sagrado, com 260 crianças atendidas.",
-    "Ao todo, a campanha vai chegar a mais de 8.500 estudantes de 30 escolas da rede municipal. As entregas são escalonadas, por região da cidade, e vão até 15 de dezembro.",
-    "A Prefeitura não divulgou o calendário completo por escola nem o custo da campanha. O Rio Preto Informa vai acompanhar as próximas entregas."
-   ],
-   "fonte": "Prefeitura de São José do Rio Preto",
-   "link": "https://www.riopreto.sp.gov.br/noticias/fundo-social-inicia-entregas-de-brinquedos-nas-escolas-municipais",
-   "imagem": "",
-   "foto": "https://riopretoinforma.github.io/midia/fotos/2026-11-30/brinquedos.jpg",
-   "credito_foto": "Imagem ilustrativa. Shixart1985 / Wikimedia Commons, CC BY 2.0"
-  },
-  {
-   "id": "2026-11-30-cao-thor-reencontra-familia-feirinha",
-   "data": "2026-11-30",
-   "editoria": "CIDADE",
-   "titulo": "Cão sumido há 7 meses é reconhecido pelo tutor em foto da feirinha de adoção e volta para casa",
-   "resumo": "Thor fugiu com medo de fogos em abril e foi resgatado doente em julho. Quase 200 cães e gatos ainda esperam um lar; próximas feirinhas são em 12 de dezembro.",
-   "texto": [
-    "Depois de quase sete meses desaparecido, o cão Thor voltou para a família no sábado (28), durante a feirinha de adoção da Secretaria Municipal de Bem-Estar Animal de Rio Preto. O tutor reconheceu o cachorro numa foto de divulgação dos animais que iam para a feirinha.",
-    "Segundo a Prefeitura, Thor fugiu em abril depois de se assustar com fogos de artifício. Em julho, foi resgatado pela equipe da secretaria, debilitado e doente, e passou por tratamento antes de ficar apto para adoção. No abrigo, era chamado de Negresco.",
-    "A feirinha de sábado teve outras quatro adoções. Mesmo assim, quase 200 cães e gatos seguem sob os cuidados do município à espera de uma família.",
-    "As próximas feirinhas serão no dia 12 de dezembro, das 9h às 12h, em dois lugares ao mesmo tempo: no Pet Camp (Avenida Juscelino Kubitschek, 3.530, perto do OBA) e no Mercadão Agropet, no estacionamento do Max Atacadista (Avenida Alberto Olivieri, 2.200, Eldorado). Vai ter também microchipagem e agendamento de castração gratuitos. Informações pelo WhatsApp (17) 99611-3103 ou pelo telefone (17) 3513-5050."
-   ],
-   "fonte": "Prefeitura de São José do Rio Preto (Bem-Estar Animal)",
-   "link": "https://www.riopreto.sp.gov.br/noticias/apos-meses-desaparecido-cao-reencontra-familia-em-feirinha-de-adocao",
-   "imagem": "",
-   "foto": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/55/Cachorro_esperando_na_ado%C3%A7%C3%A3o_20240623.jpg/1280px-Cachorro_esperando_na_ado%C3%A7%C3%A3o_20240623.jpg",
-   "credito_foto": "Imagem ilustrativa (não é o Thor). Tet / Wikimedia Commons, CC0"
-  },
-  {
-   "id": "2026-11-30-ibama-prazo-renegociar-dividas-termina-hoje",
-   "data": "2026-11-30",
-   "editoria": "SERVIÇO",
-   "titulo": "Último dia: prazo para renegociar dívida com o Ibama com até 50% de desconto termina nesta segunda",
-   "resumo": "Acordo vale para multas ambientais e cobranças de até 60 salários mínimos de pessoas físicas, microempresas e empresas de pequeno porte. Adesão é pela internet.",
-   "texto": [
-    "Termina nesta segunda-feira (30) o prazo para aderir ao acordo que permite renegociar dívidas com o Ibama, como multas ambientais e cobranças administrativas. O prazo, aberto no meio do ano, foi prorrogado até o fim de novembro.",
-    "Podem participar pessoas físicas, microempresas e empresas de pequeno porte com débitos inscritos em dívida ativa de até 60 salários mínimos. Na região de Rio Preto, a medida interessa principalmente a produtores rurais com multa ambiental em aberto.",
-    "Pelo edital da Advocacia-Geral da União (AGU), o desconto chega a 50% para pagamento à vista e diminui conforme o número de parcelas, com prazo de até 60 meses e parcela mínima de R$ 100. A adesão só vale depois do pagamento da primeira parcela ou da parcela única.",
-    "O pedido é feito pela internet, na plataforma Resolve Dívidas, no site da AGU (gov.br/agu). Débitos já parcelados ou suspensos por decisão judicial ficam de fora."
-   ],
-   "fonte": "g1 / Nosso Campo; AGU (Edital de Transação por Adesão 2/2026)",
-   "link": "https://www.gov.br/agu/pt-br/assuntos-1/resolve-dividas-agu",
-   "imagem": "",
-   "foto": "https://upload.wikimedia.org/wikipedia/commons/6/64/200_Brazil_real_Second_Obverse.jpg",
-   "credito_foto": "Imagem ilustrativa: cédula de R$ 200, Banco Central do Brasil / Wikimedia Commons, domínio público"
-  },
-  {
-   "id": "2026-11-30-anjo-da-guarda-voluntarios-criancas",
-   "data": "2026-11-30",
-   "editoria": "CIDADE",
-   "titulo": "Voluntários dão aula de inglês e fazem até conserto elétrico para manter projeto com 193 crianças em Rio Preto",
-   "resumo": "A Associação Anjo da Guarda atende alunos de 6 a 11 anos no contraturno escolar. Moradores doam tempo e o que sabem fazer.",
-   "texto": [
-    "A Associação Anjo da Guarda, de São José do Rio Preto, atende 193 estudantes de 6 a 11 anos no contraturno da escola, segundo reportagem do g1 Rio Preto.",
-    "Boa parte das atividades depende de voluntários. Moradores da cidade dão aulas de inglês e outras oficinas, e também ajudam na manutenção da entidade, com consertos elétricos e outros serviços.",
-    "No contraturno, as crianças ficam em atividade enquanto os pais trabalham. Quem quiser ajudar pode procurar a associação e oferecer tempo ou alguma habilidade."
-   ],
-   "fonte": "g1 Rio Preto",
-   "link": "https://g1.globo.com/sp/sao-jose-do-rio-preto-aracatuba/",
-   "imagem": "",
-   "foto": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b1/Colouring_pencils.jpg/1280px-Colouring_pencils.jpg",
-   "credito_foto": "Imagem ilustrativa. MichaelMaggs / Wikimedia Commons, CC BY-SA 3.0"
-  },
-  {
-   "id": "2026-11-30-chapecoense-10-anos-regiao",
-   "data": "2026-11-30",
-   "editoria": "ESPORTE",
-   "titulo": "Dez anos da tragédia da Chapecoense: vítimas tinham laços com a região de Rio Preto",
-   "resumo": "Neste domingo (29) a queda do avião que levava a Chapecoense completou dez anos. Jogadores, membros da comissão técnica e jornalistas mortos tinham vínculos com a região.",
-   "texto": [
-    "A queda do avião que levava a delegação da Chapecoense para a final da Copa Sul-Americana completou dez anos neste domingo (29).",
-    "Segundo o g1 Rio Preto, jogadores, integrantes da comissão técnica e profissionais de imprensa que morreram no acidente tinham vínculos com a região de São José do Rio Preto. A filha de um dos jornalistas lembrou o momento em que recebeu a notícia."
-   ],
-   "fonte": "g1 Rio Preto e Araçatuba",
-   "link": "https://g1.globo.com/sp/sao-jose-do-rio-preto-aracatuba/",
-   "imagem": "",
-   "foto": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e5/Arena_Cond%C3%A1.jpg/960px-Arena_Cond%C3%A1.jpg",
-   "credito_foto": "Arena Condá, estádio da Chapecoense, em Chapecó (SC). Wikimedia Commons"
-  },
-  {
-   "id": "2026-11-30-dengue-alerta-agua-parada",
-   "data": "2026-11-30",
-   "editoria": "SERVIÇO",
-   "titulo": "Com calor e chuva, Prefeitura reforça alerta contra a dengue em Rio Preto",
-   "resumo": "A orientação é eliminar a água parada em casa, em pneus, vasos e recipientes, para não dar chance ao mosquito.",
-   "texto": [
-    "A Prefeitura de Rio Preto reforçou nesta segunda-feira (30) a campanha contra a dengue. O recado: quem já teve a doença pode ter de novo, e a segunda infecção pode ser mais grave.",
-    "A orientação é eliminar todos os focos de água parada, como pneus, vasos de plantas, garrafas e calhas. Com o calor e as chuvas do fim de novembro, o mosquito Aedes aegypti se reproduz mais rápido."
-   ],
-   "fonte": "Prefeitura de Rio Preto (@prefriopreto)",
-   "link": "https://www.instagram.com/prefriopreto/",
-   "imagem": "",
-   "foto": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/Aedes_aegypti_CDC-Gathany.jpg/960px-Aedes_aegypti_CDC-Gathany.jpg",
-   "credito_foto": "Imagem ilustrativa: mosquito Aedes aegypti. James Gathany / CDC, domínio público"
-  },
-  {
-   "id": "2026-11-30-abacaxi-produtores-margem",
-   "data": "2026-11-30",
-   "editoria": "ECONOMIA",
-   "titulo": "Abacaxi chega a R$ 16 no mercado, mas produtor da região recebe até R$ 2,50 o quilo",
-   "resumo": "Agricultores do noroeste paulista, maior polo produtor de abacaxi de São Paulo, reclamam da margem baixa no fim de novembro.",
-   "texto": [
-    "Produtores de abacaxi do noroeste paulista, o maior polo da fruta no estado, reclamam da margem de lucro. No fim de novembro, o abacaxi chega a custar R$ 16 nos mercados, enquanto o agricultor vende o quilo por até R$ 2,50 na roça, segundo reportagem do Nosso Campo, da TV TEM/g1."
-   ],
-   "fonte": "g1 / Nosso Campo",
-   "link": "https://g1.globo.com/sp/sao-jose-do-rio-preto-aracatuba/",
-   "imagem": "",
-   "foto": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Pineapple_and_cross_section.jpg/960px-Pineapple_and_cross_section.jpg",
-   "credito_foto": "Imagem ilustrativa: abacaxi. Ivar Leidus / Wikimedia Commons, CC BY-SA 4.0"
-  },
-  {
-   "id": "2026-11-29-prefeitura-anuncia-50-milhoes-para-a-saude",
-   "data": "2026-11-29",
-   "editoria": "CIDADE",
-   "titulo": "Prefeitura anuncia R$ 50 milhões para a saúde de Rio Preto",
-   "resumo": "O pacote prevê novas unidades e reformas, equipamentos, reforço na frota de veículos e uma unidade odontológica móvel.",
-   "texto": [
-    "A Prefeitura de Rio Preto anunciou um investimento de R$ 50 milhões na rede municipal de saúde.",
-    "Segundo a divulgação oficial, o dinheiro vai para novas unidades e reformas, para a modernização dos espaços e a compra de equipamentos, para o reforço da frota de veículos e para uma unidade odontológica móvel.",
-    "A divulgação não trouxe o cronograma das obras nem a lista completa das unidades. Nos comentários, moradores perguntaram em quais bairros ficam as novas unidades e pediram mais atendimento na zona norte. O Rio Preto Informa vai acompanhar o detalhamento."
-   ],
-   "fonte": "Prefeitura de Rio Preto (@prefriopreto)",
-   "link": "https://www.instagram.com/p/DgSMrw2xhsV/",
-   "imagem": "",
-   "foto": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4f/OS_UBS_Eldorado._Marcos_Morelli_SMCS._17-10-2023_%2853264883477%29.jpg/960px-OS_UBS_Eldorado._Marcos_Morelli_SMCS._17-10-2023_%2853264883477%29.jpg",
-   "credito_foto": "Imagem ilustrativa: vista aérea do bairro Eldorado, em Rio Preto. Marcos Morelli / Prefeitura de Rio Preto, CC BY 2.0"
-  },
-  {
-   "id": "2026-11-28-palmeiras-e-tetracampeao-da-libertadores",
-   "data": "2026-11-28",
-   "editoria": "FUTEBOL-BRASIL",
-   "titulo": "Palmeiras vence o Estudiantes por 1 a 0 e é tetracampeão da Libertadores",
-   "resumo": "Ramón Sosa marcou aos 7 minutos do segundo tempo, em Montevidéu. É o quarto título continental do Palmeiras, que iguala o Flamengo como maior campeão brasileiro da competição.",
-   "texto": [
-    "O Palmeiras é tetracampeão da Copa Libertadores. Neste sábado (28), no Estádio Centenário, em Montevidéu, o time de Abel Ferreira venceu o Estudiantes, da Argentina, por 1 a 0.",
-    "O gol saiu aos 7 minutos do segundo tempo: Jhon Arias ajeitou de cabeça e Ramón Sosa marcou.",
-    "Com a conquista, o Palmeiras chega a quatro títulos da Libertadores e iguala o Flamengo como o clube brasileiro com mais taças da competição."
-   ],
-   "fonte": "Jovem Pan e A Gazeta",
-   "link": "https://jovempan.com.br/esportes/futebol/campeao-palmeiras-vence-o-estudiantes-e-leva-a-libertadores-28-11-2026/",
-   "imagem": "",
-   "foto": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/Estadio_Centenario_%28vista_a%C3%A9rea%29.jpg/1280px-Estadio_Centenario_%28vista_a%C3%A9rea%29.jpg",
-   "credito_foto": "Estádio Centenário, em Montevidéu, palco da final: Marcelo Campi / Wikimedia Commons, CC BY-SA 2.0"
-  },
-  {
-   "id": "2026-11-28-rio-preto-sera-sede-da-copinha-2027",
-   "data": "2026-11-28",
-   "editoria": "ESPORTE",
-   "titulo": "Copinha 2027: Teixeirão recebe o grupo do América a partir de 2 de janeiro",
-   "resumo": "Rio Preto é uma das 28 sedes da 57ª Copa São Paulo de Futebol Júnior. O Grupo 3 joga no Teixeirão, com América, Grêmio, Araucária-PR e Athletic-MG, em seis partidas da primeira fase.",
-   "texto": [
-    "Rio Preto vai receber jogos da 57ª Copa São Paulo de Futebol Júnior, a Copinha, que será disputada de 2 a 25 de janeiro de 2027 em 28 cidades paulistas.",
-    "A cidade é sede do Grupo 3, formado por América, Grêmio, Araucária (PR) e Athletic (MG). Serão seis partidas da primeira fase, todas no Estádio Benedito Teixeira, o Teixeirão.",
-    "A Secretaria Municipal de Esportes e Lazer coordena a estrutura local, com ônibus para as delegações, água e gelo para as equipes. A comissão da sede foi formalizada por portaria assinada em 24 de novembro.",
-    "As datas e horários de cada jogo ainda dependem da tabela oficial da Federação Paulista de Futebol."
-   ],
-   "fonte": "Prefeitura de São José do Rio Preto",
-   "link": "https://www.riopreto.sp.gov.br/noticias/rio-preto-tera-sede-da-copinha-com-apoio-da-secretaria-de-esportes",
-   "imagem": "",
-   "foto": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0f/Patinhas_esteve_aqui_-_Estadio_Texeir%C3%A3o_7_-_panoramio.jpg/1280px-Patinhas_esteve_aqui_-_Estadio_Texeir%C3%A3o_7_-_panoramio.jpg",
-   "credito_foto": "Estádio Benedito Teixeira, o Teixeirão. Renato Patinhas / Wikimedia Commons, CC BY 3.0"
-  },
-  {
-   "id": "2026-11-28-procon-acha-diferenca-de-41-no-preco-de-sanduicheira",
-   "data": "2026-11-28",
-   "editoria": "SERVIÇO",
-   "titulo": "Black Friday: Procon de Rio Preto acha até 41% de diferença no preço do mesmo produto",
-   "resumo": "Pesquisa em cinco grandes lojas encontrou sanduicheira de R$ 99,90 a R$ 169,90 e air fryer de R$ 229 a R$ 369. O ar-condicionado teve R$ 700 de diferença.",
-   "texto": [
-    "O Procon Municipal de Rio Preto pesquisou o preço de 11 produtos em cinco grandes redes desde 11 de setembro, com a última coleta feita na própria Black Friday, nesta sexta-feira (27).",
-    "A maior diferença percentual foi numa sanduicheira elétrica: de R$ 99,90 a R$ 169,90, ou 41,2%. Uma air fryer de 4 litros variou 37,9%, de R$ 229 a R$ 369.",
-    "Em valor, o destaque foi um ar-condicionado de 12 mil BTUs, encontrado de R$ 2.199 a R$ 2.899, R$ 700 de diferença.",
-    "Os números são prévios. O Procon vai publicar um balanço para verificar se houve a prática da \"metade do dobro\", quando o preço sobe antes da data para depois aparecer com desconto. A dica é comparar antes de fechar a compra."
-   ],
-   "fonte": "Procon / Prefeitura de São José do Rio Preto",
-   "link": "https://www.riopreto.sp.gov.br/noticias/procon-encontra-diferenca-de-ate-41-no-preco-de-sanduicheira",
-   "imagem": "",
-   "foto": "https://upload.wikimedia.org/wikipedia/commons/6/64/200_Brazil_real_Second_Obverse.jpg",
-   "credito_foto": "Imagem ilustrativa: cédula de R$ 200, Banco Central do Brasil / Wikimedia Commons, domínio público"
-  },
-  {
-   "id": "2026-11-28-novo-olhar-fecha-2026-com-728-oculos-doados",
-   "data": "2026-11-28",
-   "editoria": "CIDADE",
-   "titulo": "Campanha Novo Olhar fecha 2026 com 728 óculos de grau doados em Rio Preto",
-   "resumo": "Fundo Social entregou mais 100 óculos gratuitos nesta sexta (27) a pacientes encaminhados pela rede municipal de saúde.",
-   "texto": [
-    "O Fundo Social de Solidariedade de Rio Preto fez nesta sexta-feira (27) a sexta e última entrega do ano da Campanha Novo Olhar: 100 óculos de grau gratuitos.",
-    "Com isso, a campanha chegou a 728 óculos entregues em 2026. Os beneficiados são pessoas encaminhadas pela rede municipal de saúde, que passam pela triagem, escolhem a armação e retiram os óculos no próprio programa."
-   ],
-   "fonte": "Fundo Social / Prefeitura de São José do Rio Preto",
-   "link": "https://www.riopreto.sp.gov.br/noticias/novo-olhar-encerra-2026-com-728-oculos-doados",
-   "imagem": "",
-   "foto": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/RicardoBoni_Represa_S.J._do_Rio_Preto_SP_%2840869213511%29.jpg/960px-RicardoBoni_Represa_S.J._do_Rio_Preto_SP_%2840869213511%29.jpg",
-   "credito_foto": "Imagem ilustrativa: Parque da Represa, Rio Preto. Ricardo Boni / MTur, via Wikimedia Commons"
-  },
-  {
-   "id": "2026-11-28-defesa-civil-plano-de-contingencia-chuvas",
-   "data": "2026-11-28",
-   "editoria": "CIDADE",
-   "destaque": true,
-   "titulo": "Com alerta de chuva forte, Rio Preto apresenta novo plano contra enchentes no dia 3",
-   "resumo": "A Defesa Civil terminou a nova versão do Plano Municipal de Contingência, que organiza a resposta a chuvas intensas e estiagem. O texto será apresentado em audiência pública na Câmara, na quinta-feira (3), às 9h. Neste domingo (29), a cidade está em alerta laranja do Inmet para até 100 mm de chuva.",
-   "texto": [
-    "A Prefeitura de Rio Preto, pela Coordenadoria Municipal de Proteção e Defesa Civil (Compdec), preparou uma nova versão do Plano Municipal de Contingência (Plancon), o documento que diz o que cada órgão faz antes, durante e depois de um desastre.",
-    "O plano trata de prevenção, preparação, resposta e recuperação, e prevê ações conjuntas entre secretarias, órgãos estaduais e federais, concessionárias e moradores. Segundo a Prefeitura, a cidade tem vulnerabilidade altíssima a chuvas intensas entre novembro e março e enfrenta estiagem entre junho e outubro.",
-    "A minuta será apresentada em audiência pública na quinta-feira, 3 de dezembro, às 9h, na Câmara Municipal. Depois ainda recebe contribuições e passa por validação antes de ser aprovada. A audiência é aberta: é a hora de o morador de bairro que sofre com alagamento levar o problema.",
-    "O assunto chega em semana de alerta: o Inmet colocou Rio Preto e região em alerta laranja para domingo (29), com previsão de 50 a 100 mm de chuva em um dia. Em emergência, ligue 199 (Defesa Civil) ou 193 (Bombeiros)."
-   ],
-   "fonte": "Prefeitura de Rio Preto",
-   "link": "https://www.riopreto.sp.gov.br/noticias/defesa-civil-prepara-rio-preto-para-enfrentar-eventos-extremos",
-   "imagem": "",
-   "foto": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/41/Ponte_do_Parque_da_Represa_de_S%C3%A3o_Jos%C3%A9_do_Rio_Preto_-_panoramio.jpg/960px-Ponte_do_Parque_da_Represa_de_S%C3%A3o_Jos%C3%A9_do_Rio_Preto_-_panoramio.jpg",
-   "credito_foto": "Imagem ilustrativa: Represa Municipal e o Centro de Rio Preto. xuito / Wikimedia Commons, CC BY-SA 3.0"
-  },
-  {
-   "id": "2026-11-28-philadelpho-interditada-corrida",
-   "data": "2026-11-28",
-   "editoria": "TRÂNSITO",
-   "titulo": "Avenida Philadelpho fica fechada das 15h deste sábado até as 11h de domingo para corrida",
-   "resumo": "Trecho da Avenida Philadelpho Manoel Gouveia Neto, entre as ruas Bela Vista e Francisco Larosa Sobrinho, fica interditado para a montagem de uma corrida de rua. A prova, de 3, 5 e 10 km, larga às 7h de domingo (29).",
-   "texto": [
-    "A Avenida Philadelpho Manoel Gouveia Neto fica totalmente interditada entre as ruas Bela Vista e Francisco Larosa Sobrinho das 15h deste sábado (28) até as 11h de domingo (29), para a montagem e a desmontagem de uma corrida de rua.",
-    "Quem segue no sentido bairro deve desviar pelas ruas Bela Vista, Totó Duarte e Francisco Larosa Sobrinho.",
-    "A prova tem percursos de 3, 5 e 10 km, com largada às 7h de domingo e chegada na própria Philadelpho. Durante a corrida há bloqueios rápidos: das 7h às 7h10 (Philadelpho, entre a Rua Francisco Larosa Sobrinho e a Av. Solon da Silva Varginha), das 7h às 7h50 (Av. Maria da Silva Doria, entre a Av. Danilo Galeazzi e a Philadelpho), das 7h às 8h20 (Philadelpho, entre a Maria da Silva Doria e a Av. Dr. Antônio Marques dos Santos), das 7h às 8h40 (Philadelpho, entre as ruas Dr. José Bignardi e General Glicério) e das 7h às 9h (Philadelpho, entre a General Glicério e a Bela Vista).",
-    "Atenção: domingo também tem alerta laranja de chuva forte do Inmet."
-   ],
-   "fonte": "Prefeitura de Rio Preto",
-   "link": "https://www.riopreto.sp.gov.br/noticias/avenida-philadelpho-tem-interdicao-para-corrida-no-sabado-e-no-domingo",
-   "imagem": "",
-   "foto": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d3/RicardoBoni_Represa_S.J._do_Rio_Preto_SP_%2840827964152%29.jpg/960px-RicardoBoni_Represa_S.J._do_Rio_Preto_SP_%2840827964152%29.jpg",
-   "credito_foto": "Imagem ilustrativa: Represa Municipal de Rio Preto. Ricardo Boni / MTur, via Wikimedia Commons"
-  },
-  {
-   "id": "2026-11-28-engenheiro-schmitt-99-anos",
-   "data": "2026-11-28",
-   "editoria": "LAZER",
-   "evento": {
-    "data": "2026-11-28",
-    "hora": "18h30",
-    "local": "Engenheiro Schmitt"
-   },
-   "titulo": "Engenheiro Schmitt faz 99 anos hoje com bolo, missa e baile dos anos 80",
-   "resumo": "O distrito de Engenheiro Schmitt comemora 99 anos neste sábado (28), com corte de bolo às 18h30, missa às 19h30 e o Baile dos Anos 80 das 19h às 23h, no Salão Comunitário.",
-   "texto": [
-    "O distrito de Engenheiro Schmitt completa 99 anos neste sábado (28) e abre a contagem para o centenário, em 2027.",
-    "A programação começa às 18h30, com o corte do bolo. Às 19h30 tem missa na Igreja Santa Apolônia, e das 19h às 23h acontece o Baile dos Anos 80 no Salão Comunitário (Rua Voluntários da Pátria, 341).",
-    "O distrito tem cerca de 31 mil moradores, segundo o Censo 2022, e nasceu em torno da estação ferroviária inaugurada em 1912."
-   ],
-   "fonte": "Prefeitura de Rio Preto",
-   "link": "https://www.riopreto.sp.gov.br/noticias/engenheiro-schmitt-celebra-99-anos-neste-sabado",
-   "imagem": "",
-   "foto": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/RicardoBoni_Represa_S.J._do_Rio_Preto_SP_%2840869213511%29.jpg/960px-RicardoBoni_Represa_S.J._do_Rio_Preto_SP_%2840869213511%29.jpg",
-   "credito_foto": "Imagem ilustrativa: Parque da Represa, Rio Preto. Ricardo Boni / MTur, via Wikimedia Commons"
-  },
-  {
-   "id": "2026-11-27-inmet-alerta-laranja-chuva-rio-preto-domingo",
-   "data": "2026-11-27",
-   "editoria": "TEMPO",
-   "titulo": "Inmet põe Rio Preto em alerta laranja: domingo pode ter até 100 mm de chuva",
-   "resumo": "O Instituto Nacional de Meteorologia emitiu alerta laranja (perigo) de chuva acumulada para São José do Rio Preto e região, válido durante todo o domingo (29). A previsão é de 50 a 100 milímetros em um dia, com risco de alagamentos.",
-   "texto": [
-    "O Instituto Nacional de Meteorologia (Inmet) colocou São José do Rio Preto e cidades da região em alerta laranja, de perigo, para chuva acumulada. O aviso vale para o domingo (29), da 0h às 23h59.",
-    "A previsão é de 50 a 100 milímetros de chuva em um único dia. Segundo o Inmet, há risco de alagamentos, de deslizamentos de encostas e de transbordamento de córregos e rios, principalmente nas áreas urbanas mais baixas.",
-    "Nesta sexta-feira (27), a cidade já estava sob alertas amarelos do Inmet para chuva de até 50 mm por dia e ventos de até 60 km/h, com possibilidade de granizo.",
-    "Dicas: evite atravessar ruas alagadas, não se abrigue debaixo de árvores e tire os aparelhos da tomada durante raios. Em emergência, ligue para a Defesa Civil (199) ou para o Corpo de Bombeiros (193)."
-   ],
-   "fonte": "Inmet (via O Tempo)",
-   "link": "https://www.otempo.com.br/tempo/2026/11/27/ate-100-mm-de-chuva-em-um-dia-alerta-laranja-do-inmet-para-alagamentos-em-sao-jose-do-rio-preto-e-regiao",
-   "imagem": "",
-   "foto": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/41/Ponte_do_Parque_da_Represa_de_S%C3%A3o_Jos%C3%A9_do_Rio_Preto_-_panoramio.jpg/960px-Ponte_do_Parque_da_Represa_de_S%C3%A3o_Jos%C3%A9_do_Rio_Preto_-_panoramio.jpg",
-   "credito_foto": "Imagem ilustrativa: Represa Municipal e o Centro de Rio Preto. xuito / Wikimedia Commons, CC BY-SA 3.0"
-  },
-  {
-   "id": "2026-11-26-rio-preto-tem-835-vagas-de-emprego",
-   "data": "2026-11-26",
-   "editoria": "EMPREGO",
-   "titulo": "Rio Preto tem 835 vagas de emprego abertas; atendente lidera a lista",
-   "resumo": "O serviço gratuito de intermediação de mão de obra da Prefeitura tinha 835 vagas abertas em São José do Rio Preto nesta quinta-feira (26). A candidatura é gratuita, pela internet ou em quatro postos de atendimento.",
-   "texto": [
-    "São José do Rio Preto tinha 835 vagas de emprego abertas nesta quinta-feira (26), segundo o serviço gratuito de intermediação de mão de obra da Prefeitura.",
-    "As funções com mais vagas são atendente (54), auxiliar de produção (49), auxiliar de loja (45), jovem aprendiz (41), auxiliar de limpeza (36), auxiliar de logística (30), operador de caixa (30), vendedor (28), auxiliar agropecuário (24) e auxiliar de expedição (15).",
-    "A candidatura é gratuita e pode ser feita pela internet. O atendimento presencial é no Poupatempo (Rua Antônio de Godoy, 3033, Centro, das 9h às 17h), no Ganha Tempo Cidadão (Av. Alfredo Antônio de Oliveira, 2077, Jardim Planalto, das 10h às 19h), na Secretaria do Trabalho e Emprego (Rua Pedro Amaral, 1282, Parque Industrial, das 8h às 17h) e na Subprefeitura de Engenheiro Schmitt (Rua Voluntários da Pátria, 350, das 9h às 15h).",
-    "Informações pelo telefone (17) 3211-4950 ou pelo WhatsApp (17) 99739-8710."
-   ],
-   "fonte": "Prefeitura de Rio Preto (via RBTV)",
-   "link": "https://rbtv.com.br/noticia/35855/vagas-de-emprego-em-rio-preto-nesta-quinta-feira-26-de-novembro",
-   "imagem": "",
-   "foto": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/99/Carteiradetrabalho.jpg/1280px-Carteiradetrabalho.jpg",
-   "credito_foto": "Imagem ilustrativa: carteira de trabalho, Marcello Casal Jr. / Agência Brasil, CC BY 3.0 BR"
-  },
-  {
-   "id": "2026-11-27-mirassol-volta-ao-z4-a-duas-rodadas-do-fim",
-   "data": "2026-11-27",
-   "editoria": "FUTEBOL",
-   "titulo": "Mirassol perde para o Fluminense e volta ao Z4 a duas rodadas do fim",
-   "resumo": "O vizinho Mirassol perdeu por 1 a 0 para o Fluminense e voltou à zona de rebaixamento do Brasileirão. Faltam duas rodadas, e o time ainda enfrenta o Grêmio, fora de casa.",
-   "texto": [
-    "O Mirassol, time da cidade vizinha e o mais forte da região, perdeu por 1 a 0 para o Fluminense e voltou à zona de rebaixamento do Campeonato Brasileiro.",
-    "Faltam duas rodadas para o fim da competição. Segundo o cálculo de probabilidades do ge, o risco de queda do Mirassol é de 43,27%.",
-    "Um dos jogos que restam é contra o Grêmio, em Porto Alegre, adversário que também luta para escapar do rebaixamento."
-   ],
-   "fonte": "TV Sim Brasil, com dados do ge",
-   "link": "https://tvsimbrasil.com.br/brasil/esportes/noticia/2026/11/27/cinco-times-fuga-rebaixamento-reta-final-brasileirao",
-   "imagem": "",
-   "foto": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/Maracan%C3%A3_stadium.jpg/1280px-Maracan%C3%A3_stadium.jpg",
-   "credito_foto": "Imagem ilustrativa: estádio de futebol, Leandro Neumann Ciuffo / Wikimedia Commons, CC BY 2.0"
-  },
-  {
-   "id": "2026-11-27-expectativa-de-vida-do-brasileiro-sobe-para-76-9-anos-diz-ib",
-   "data": "2026-11-27",
-   "editoria": "BRASIL",
-   "titulo": "Expectativa de vida do brasileiro sobe para 76,9 anos, diz IBGE",
-   "resumo": "A expectativa de vida ao nascer no Brasil chegou a 76,9 anos em 2025, segundo o IBGE, acima dos 76,6 anos registrados em 2024. A tabela completa, com a expectativa para todas as idades, foi publicada no Diário Oficial da União nesta sexta-feira (27).",
-   "texto": [
-    "A expectativa de vida ao nascer no Brasil chegou a 76,9 anos em 2025, segundo o IBGE, acima dos 76,6 anos registrados em 2024. A tabela completa, com a expectativa para todas as idades, foi publicada no Diário Oficial da União nesta sexta-feira (27).",
-    "Pelos dados, quem tem 18 anos pode viver, em média, mais 60,3 anos, chegando aos 78,3. Já quem tem 65 anos pode viver mais 18,9 anos, até os 83,9."
-   ],
-   "fonte": "IBGE, via Tribuna Rio Preto",
-   "link": "https://www.tribunaribeirao.com.br/expectativa-de-vida-no-brasil-sobe-para-769-anos-diz-ibge/",
-   "imagem": "",
-   "foto": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/41/Ponte_do_Parque_da_Represa_de_S%C3%A3o_Jos%C3%A9_do_Rio_Preto_-_panoramio.jpg/960px-Ponte_do_Parque_da_Represa_de_S%C3%A3o_Jos%C3%A9_do_Rio_Preto_-_panoramio.jpg",
-   "credito_foto": "Imagem ilustrativa: Represa Municipal e o Centro de Rio Preto. xuito / Wikimedia Commons, CC BY-SA 3.0"
-  },
-  {
-   "id": "2026-11-27-palmeiras-corre-para-ter-murilo-e-piquerez-na-final-da-liber",
-   "data": "2026-11-27",
-   "editoria": "FUTEBOL-BRASIL",
-   "titulo": "Palmeiras corre para ter Murilo e Piquerez na final da Libertadores",
-   "resumo": "Já em Montevidéu, o Palmeiras trata o zagueiro Murilo e o lateral Piquerez como dúvidas para a final da Libertadores contra o Estudiantes, neste sábado (28), às 17h, no Estádio Centenário. Os dois se recuperam de lesões musculares e estão na fase de transição física; Murilo, que começou o tratamento antes, tem mais chance de jogar.",
-   "texto": [
-    "Já em Montevidéu, o Palmeiras trata o zagueiro Murilo e o lateral Piquerez como dúvidas para a final da Libertadores contra o Estudiantes, neste sábado (28), às 17h, no Estádio Centenário. Os dois se recuperam de lesões musculares e estão na fase de transição física; Murilo, que começou o tratamento antes, tem mais chance de jogar.",
-    "Se Piquerez não tiver condições, Arthur deve assumir a lateral esquerda. No meio e no ataque, Marlon Freitas, Evangelista e Andreas Pereira disputam duas vagas, e Vitor Roque e Mauricio brigam por outra. O jogo tem transmissão da Globo e da ESPN."
-   ],
-   "fonte": "Tribuna Rio Preto",
-   "link": "https://www.tribunaribeirao.com.br/ja-no-uruguai-palmeiras-corre-contra-o-tempo-para-ter-murilo-e-piquerez-na-final/",
-   "imagem": "",
-   "foto": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/Estadio_Centenario_%28vista_a%C3%A9rea%29.jpg/1280px-Estadio_Centenario_%28vista_a%C3%A9rea%29.jpg",
-   "credito_foto": "Estádio Centenário: Marcelo Campi / Wikimedia Commons, CC BY-SA 2.0"
-  },
-  {
-   "id": "2026-11-27-rompimento-de-cabos-deixa-sistemas-do-estado-instaveis-deleg",
-   "data": "2026-11-27",
-   "editoria": "ESTADO",
-   "titulo": "Rompimento de cabos deixa sistemas do Estado instáveis; delegacias e Poupatempo podem ser afetados",
-   "resumo": "Dois cabos de fibra óptica foram rompidos durante uma obra em Taboão da Serra, na Grande São Paulo, na manhã desta sexta-feira (27), e deixaram instáveis os sistemas da Prodesp, a empresa de processamento de dados do governo paulista. A falha atingiu serviços de segurança pública em todo o Estado, e delegacias tiveram dificuldade para registrar boletins de ocorrência.",
-   "texto": [
-    "Dois cabos de fibra óptica foram rompidos durante uma obra em Taboão da Serra, na Grande São Paulo, na manhã desta sexta-feira (27), e deixaram instáveis os sistemas da Prodesp, a empresa de processamento de dados do governo paulista. A falha atingiu serviços de segurança pública em todo o Estado, e delegacias tiveram dificuldade para registrar boletins de ocorrência.",
-    "A Polícia Civil acionou planos de contingência. A instabilidade também pode afetar sistemas de saúde e educação, portais do governo, o Detran-SP e o Poupatempo. A Prodesp informou que trabalha com a empresa fornecedora para restabelecer a conexão. Quem precisa desses serviços hoje pode encontrar lentidão."
-   ],
-   "fonte": "Tribuna Rio Preto",
-   "link": "https://www.tribunaribeirao.com.br/rompimento-de-cabos-afeta-servicos-de-seguranca/",
-   "imagem": "",
-   "foto": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/Pal%C3%A1cio_dos_Bandeirantes_2018_052.jpg/1280px-Pal%C3%A1cio_dos_Bandeirantes_2018_052.jpg",
-   "credito_foto": "Imagem ilustrativa: Palácio dos Bandeirantes / Wikimedia Commons"
-  },
-  {
-   "id": "2026-11-27-palmeiras-decide-a-libertadores-neste-sabado-as-17h-contra-o",
-   "data": "2026-11-27",
-   "editoria": "FUTEBOL-BRASIL",
-   "titulo": "Palmeiras decide a Libertadores neste sábado, às 17h, contra o Estudiantes",
-   "resumo": "O Palmeiras enfrenta o Estudiantes, da Argentina, na final da Copa Libertadores neste sábado (28), às 17h (horário de Brasília), no Estádio Centenário, em Montevidéu, no Uruguai. A decisão é em jogo único.",
-   "texto": [
-    "O Palmeiras enfrenta o Estudiantes, da Argentina, na final da Copa Libertadores neste sábado (28), às 17h (horário de Brasília), no Estádio Centenário, em Montevidéu, no Uruguai. A decisão é em jogo único.",
-    "A final tem transmissão da TV Globo, na TV aberta, e da ESPN, na TV fechada, além do Disney+ e do Paramount+."
-   ],
-   "fonte": "Conmebol, via Trivela e DGABC",
-   "link": "https://trivela.com.br/onde-assistir/palpite-escalacoes-palmeiras-x-estudiantes-28-11-2026/",
-   "imagem": "",
-   "foto": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/Estadio_Centenario_%28vista_a%C3%A9rea%29.jpg/1280px-Estadio_Centenario_%28vista_a%C3%A9rea%29.jpg",
-   "credito_foto": "Estádio Centenário, em Montevidéu: Marcelo Campi / Wikimedia Commons, CC BY-SA 2.0"
-  },
-  {
-   "id": "2026-11-26-anvisa-manda-apreender-tirzepatida-e-retatrutida-sem-registr",
-   "data": "2026-11-26",
-   "editoria": "BRASIL",
-   "titulo": "Anvisa manda apreender tirzepatida e retatrutida sem registro",
-   "resumo": "A Anvisa determinou a apreensão dos produtos TZ Gold (tirzepatida 20 mg/0,6 mL), Retatrutide (Ayus Genetics, 20 mg/1 mL) e GHK-CU (Ayus Genetics, 100 mg). A resolução saiu no Diário Oficial da União na quinta-feira (26). Segundo a agência, eles não têm registro, são feitos por empresa não identificada e não podem ser importados, vendidos, distribuídos, divulgados nem usados.",
-   "texto": [
-    "A Anvisa determinou a apreensão dos produtos TZ Gold (tirzepatida 20 mg/0,6 mL), Retatrutide (Ayus Genetics, 20 mg/1 mL) e GHK-CU (Ayus Genetics, 100 mg). A resolução saiu no Diário Oficial da União na quinta-feira (26). Segundo a agência, eles não têm registro, são feitos por empresa não identificada e não podem ser importados, vendidos, distribuídos, divulgados nem usados.",
-    "A tirzepatida é o princípio ativo do Mounjaro, uma das canetas usadas para emagrecer. A retatrutida ainda é experimental e não teve registro pedido em nenhuma agência reguladora. A fiscalização vale para pessoas, empresas e veículos que vendam ou divulguem esses produtos."
-   ],
-   "fonte": "Revide",
-   "link": "https://www.revide.com.br/noticias/brasil/anvisa-proibe-tirzepatida-e-retatrutida-sem-registro/",
-   "imagem": "",
-   "foto": "https://upload.wikimedia.org/wikipedia/commons/c/c2/Logotipo_da_Anvisa.jpg",
-   "credito_foto": "Logotipo da Anvisa / Wikimedia Commons"
-  },
-  {
-   "id": "2026-11-26-ccj-do-senado-aprova-fim-da-fianca-para-quem-mata-no-transit",
-   "data": "2026-11-26",
-   "editoria": "BRASIL",
-   "titulo": "CCJ do Senado aprova fim da fiança para quem mata no trânsito embriagado",
-   "resumo": "A Comissão de Constituição e Justiça do Senado aprovou na quarta-feira (25) o projeto que acaba com a fiança para motoristas que cometerem homicídio culposo no trânsito sob efeito de álcool. O texto também prevê prisão em flagrante para condutores envolvidos em acidentes com morte, mesmo quando prestarem socorro, e exame toxicológico.",
-   "texto": [
-    "A Comissão de Constituição e Justiça do Senado aprovou na quarta-feira (25) o projeto que acaba com a fiança para motoristas que cometerem homicídio culposo no trânsito sob efeito de álcool. O texto também prevê prisão em flagrante para condutores envolvidos em acidentes com morte, mesmo quando prestarem socorro, e exame toxicológico.",
-    "O PL 1.229/2024, do senador Fabiano Contarato (PT-ES), foi aprovado em caráter terminativo e segue para a Câmara se não houver recurso para o plenário. As mudanças ainda não valem: dependem da Câmara e da sanção presidencial."
-   ],
-   "fonte": "ACidade ON",
-   "link": "https://www.acidadeon.com/ribeiraopreto/politica/senado-aprova-fim-da-fianca-para-casos-de-morte-no-transito-por-embriaguez-entenda/",
-   "imagem": "",
-   "foto": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/94/Imagens_de_Bras%C3%ADlia_-_Fachada_do_Pal%C3%A1cio_do_Congresso_Nacional_%2853457492293%29.jpg/1280px-Imagens_de_Bras%C3%ADlia_-_Fachada_do_Pal%C3%A1cio_do_Congresso_Nacional_%2853457492293%29.jpg",
-   "credito_foto": "Congresso Nacional: Agência Senado / Wikimedia Commons, CC BY 2.0"
-  },
-  {
-   "id": "2026-11-26-bolsa-dispara-6-e-dolar-cai-a-r-5-74-com-trabuco-a-caminho-d",
-   "data": "2026-11-26",
-   "editoria": "BRASIL",
-   "titulo": "Bolsa dispara 6% e dólar cai a R$ 5,74 com Trabuco a caminho da Fazenda",
-   "resumo": "O Ibovespa fechou esta quinta-feira (26) aos 176.799 pontos, alta de 6,07%, a maior em um dia desde o primeiro turno das eleições, em 5 de outubro. O dólar comercial caiu 1,25% e terminou cotado a R$ 5,744, o menor valor desde 13 de novembro e a quarta queda seguida.",
-   "texto": [
-    "O Ibovespa fechou esta quinta-feira (26) aos 176.799 pontos, alta de 6,07%, a maior em um dia desde o primeiro turno das eleições, em 5 de outubro. O dólar comercial caiu 1,25% e terminou cotado a R$ 5,744, o menor valor desde 13 de novembro e a quarta queda seguida.",
-    "O mercado reagiu à expectativa de Luiz Carlos Trabuco no Ministério da Fazenda e à prévia da inflação de novembro (IPCA-15), que subiu 0,22%, abaixo do esperado. No ano, a Bolsa acumula alta de 9,73%."
-   ],
-   "fonte": "Agência Brasil",
-   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/bolsa-sobe-6-e-tem-maior-alta-desde-o-1o-turno-dolar-cai-r-574",
-   "imagem": "",
-   "foto": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b8/Sao_Paulo_Stock_Exchange.jpg/1280px-Sao_Paulo_Stock_Exchange.jpg",
-   "credito_foto": "Imagem ilustrativa: antigo pregão da Bovespa, Rafael Matsunaga / Wikimedia Commons, CC BY 2.0"
-  },
-  {
-   "id": "2026-11-26-trabuco-aceita-convite-de-lula-e-vai-comandar-a-fazenda-no-p",
-   "data": "2026-11-26",
-   "editoria": "BRASIL",
-   "titulo": "Trabuco aceita convite de Lula e vai comandar a Fazenda no próximo mandato",
-   "resumo": "O Palácio do Planalto confirmou que o banqueiro Luiz Carlos Trabuco Cappi, de 75 anos, aceitou o convite do presidente Lula para ser ministro da Fazenda no próximo mandato. O acerto saiu numa reunião nesta quinta-feira (26), no Palácio da Alvorada, com a presença do atual ministro da Fazenda, Dario Durigan, e do ministro do Planejamento, Bruno Moretti.",
-   "texto": [
-    "O Palácio do Planalto confirmou que o banqueiro Luiz Carlos Trabuco Cappi, de 75 anos, aceitou o convite do presidente Lula para ser ministro da Fazenda no próximo mandato. O acerto saiu numa reunião nesta quinta-feira (26), no Palácio da Alvorada, com a presença do atual ministro da Fazenda, Dario Durigan, e do ministro do Planejamento, Bruno Moretti.",
-    "Trabuco preside o Conselho de Administração do Bradesco e integra o Conselhão do governo. Em 2014 ele já tinha sido convidado para a Fazenda, no governo Dilma, mas recusou o cargo."
-   ],
-   "fonte": "Agência Brasil",
-   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/trabuco-aceita-convite-de-lula-para-comandar-fazenda-diz-planalto",
-   "imagem": "",
-   "foto": "https://upload.wikimedia.org/wikipedia/commons/5/54/Luiz_Carlos_Trabuco_Cappi.jpg",
-   "credito_foto": "Foto de arquivo: Luiz Carlos Trabuco, Bradesco / Wikimedia Commons, CC BY-SA 3.0"
-  },
-  {
-   "id": "2026-11-26-sp-paga-auxilio-aluguel-de-r-500-a-mulheres-vitimas-de-viole",
-   "data": "2026-11-26",
-   "editoria": "ESTADO",
-   "titulo": "SP paga auxílio-aluguel de R$ 500 a mulheres vítimas de violência doméstica",
-   "resumo": "O Governo de São Paulo informou que o auxílio-aluguel para mulheres vítimas de violência doméstica, lançado em fevereiro de 2025, já atendeu 11,3 mil mulheres, com R$ 39,5 milhões investidos. O benefício é de R$ 500 por mês, por seis meses, prorrogáveis por mais seis após avaliação da assistência social. Para ter direito, é preciso ter medida protetiva expedida pela Justiça, morar no Estado, comprovar vulnerabilidade social e ter renda familiar de até dois salários mínimos. O cadastro é feito pela assistência social do município que aderiu ao programa; quem mora em cidade que não aderiu pode procurar a SEDS pelo e-mail auxiliomulher.seds@sp.gov.br.",
-   "texto": [
-    "O Governo de São Paulo informou que o auxílio-aluguel para mulheres vítimas de violência doméstica, lançado em fevereiro de 2025, já atendeu 11,3 mil mulheres, com R$ 39,5 milhões investidos. O benefício é de R$ 500 por mês, por seis meses, prorrogáveis por mais seis após avaliação da assistência social. Para ter direito, é preciso ter medida protetiva expedida pela Justiça, morar no Estado, comprovar vulnerabilidade social e ter renda familiar de até dois salários mínimos. O cadastro é feito pela assistência social do município que aderiu ao programa; quem mora em cidade que não aderiu pode procurar a SEDS pelo e-mail auxiliomulher.seds@sp.gov.br.",
-    "O Estado também cofinancia 47 serviços de acolhimento institucional em 92 municípios, com 1.296 vagas. O acolhimento é voluntário, dura até seis meses (prorrogáveis), oferece moradia protegida e sigilosa, alimentação e acompanhamento psicossocial, e recebe também os filhos menores de 18 anos. Em caso de violência, ligue 190 (Polícia Militar) ou 180 (Central de Atendimento à Mulher)."
-   ],
-   "fonte": "Agência SP",
-   "link": "https://www.agenciasp.sp.gov.br/politicas-para-mulheres/sp-amplia-auxilio/",
-   "imagem": "",
-   "foto": "https://upload.wikimedia.org/wikipedia/commons/1/1d/200_Brazil_real_Second_Reverse.jpg",
-   "credito_foto": "Imagem ilustrativa: Banco Central do Brasil / Wikimedia Commons, domínio público"
-  },
-  {
-   "id": "2026-11-26-pix-tera-novas-regras-de-seguranca-e-melhorias-a-partir-de-2",
-   "data": "2026-11-26",
-   "editoria": "BRASIL",
-   "titulo": "Pix terá novas regras de segurança e melhorias a partir de 2027",
-   "resumo": "O Banco Central anunciou nesta quinta-feira (26), na reunião plenária do Fórum Pix, mudanças previstas para 2027. Entre elas estão regras para as mensagens enviadas junto com as transferências, com ferramenta para mascarar textos inapropriados, e um indicador de probabilidade de fraude calculado em tempo real para cada transação e compartilhado com os bancos.",
-   "texto": [
-    "O Banco Central anunciou nesta quinta-feira (26), na reunião plenária do Fórum Pix, mudanças previstas para 2027. Entre elas estão regras para as mensagens enviadas junto com as transferências, com ferramenta para mascarar textos inapropriados, e um indicador de probabilidade de fraude calculado em tempo real para cada transação e compartilhado com os bancos.",
-    "O Pix Automático também será aprimorado, e há uma ferramenta prevista para facilitar a devolução de Pix enviado por engano, ainda sem detalhes nem data. Segundo o BC, as medidas dependem de implementação e não estarão necessariamente disponíveis no início de 2027."
-   ],
-   "fonte": "Agência Brasil",
-   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/pix-tera-novas-regras-de-seguranca-e-melhorias-em-2027",
-   "imagem": "",
-   "foto": "https://upload.wikimedia.org/wikipedia/commons/1/1d/200_Brazil_real_Second_Reverse.jpg",
-   "credito_foto": "Imagem ilustrativa: cédula de R$ 200 / Banco Central do Brasil, Wikimedia Commons, domínio público"
-  },
-  {
-   "id": "2026-11-26-governo-de-sp-abre-inscricoes-para-concurso-com-5-mil-vagas",
-   "data": "2026-11-26",
-   "editoria": "ESTADO",
-   "titulo": "Governo de SP abre inscrições para concurso com 5 mil vagas de professor",
-   "resumo": "A Secretaria da Educação do Estado de São Paulo abriu nesta quinta-feira (26), a partir das 16h, as inscrições do concurso para 5.000 professores efetivos de Ensino Fundamental e Médio. As inscrições vão até as 16h de 15 de fevereiro de 2027, só pelo site da FGV (conhecimento.fgv.br/concursos/concursoseducsp27), com taxa de R$ 64.",
-   "texto": [
-    "A Secretaria da Educação do Estado de São Paulo abriu nesta quinta-feira (26), a partir das 16h, as inscrições do concurso para 5.000 professores efetivos de Ensino Fundamental e Médio. As inscrições vão até as 16h de 15 de fevereiro de 2027, só pelo site da FGV (conhecimento.fgv.br/concursos/concursoseducsp27), com taxa de R$ 64.",
-    "São 3.000 vagas de 40 horas semanais, com salário inicial de R$ 5.565, e 2.000 vagas de 25 horas, com R$ 3.478,13; 5% das vagas são reservadas a pessoas com deficiência. A prova objetiva presencial está prevista para 25 de abril de 2027."
-   ],
-   "fonte": "Agência SP (Governo do Estado)",
-   "link": "https://www.agenciasp.sp.gov.br/educacao/concurso-5-000-professores/",
-   "imagem": "",
-   "foto": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5c/Escola_Estadual_Rom%C3%A3o_Puiggari_2.jpg/1280px-Escola_Estadual_Rom%C3%A3o_Puiggari_2.jpg",
-   "credito_foto": "Imagem ilustrativa: sala de aula de escola estadual paulista, Camila Del Manto Bomtempo / Wikimedia Commons, CC BY-SA 4.0"
-  },
-  {
-   "id": "2026-11-26-brasileirao-flamengo-ja-e-campeao-e-briga-contra-a-queda-esq",
-   "data": "2026-11-26",
-   "editoria": "FUTEBOL-BRASIL",
-   "titulo": "Brasileirão: Flamengo já é campeão e briga contra a queda esquenta",
-   "resumo": "Com 80 pontos, o Flamengo garantiu o título do Brasileirão 2026 com antecedência, depois do empate em 1 a 1 com o vice-líder Palmeiras. Cruzeiro (66) e Fluminense (63) disputam a última vaga direta na Libertadores.\nChapecoense e Remo já estão rebaixados. Internacional (38) e Mirassol (41) ocupam a zona, colados em Grêmio e Corinthians, também com 41.\nA 37ª rodada segue até domingo (29), com São Paulo x Remo hoje, Fluminense x Cruzeiro na sexta e Corinthians x Grêmio no domingo. A última rodada será na quarta, 2 de dezembro, às 21h30, com os dez jogos ao mesmo tempo.",
-   "texto": [
-    "Com 80 pontos, o Flamengo garantiu o título do Brasileirão 2026 com antecedência, depois do empate em 1 a 1 com o vice-líder Palmeiras. Cruzeiro (66) e Fluminense (63) disputam a última vaga direta na Libertadores.\nChapecoense e Remo já estão rebaixados. Internacional (38) e Mirassol (41) ocupam a zona, colados em Grêmio e Corinthians, também com 41.\nA 37ª rodada segue até domingo (29), com São Paulo x Remo hoje, Fluminense x Cruzeiro na sexta e Corinthians x Grêmio no domingo. A última rodada será na quarta, 2 de dezembro, às 21h30, com os dez jogos ao mesmo tempo."
-   ],
-   "fonte": "O Tempo",
-   "link": "https://www.otempo.com.br/sports/futebol-nacional/2026/11/26/classificacao-do-brasileirao-apos-a-36-rodada-veja-a-tabela-situacao-dos-times-e-proximos-jogos",
-   "imagem": "",
-   "foto": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/Maracan%C3%A3_stadium.jpg/1280px-Maracan%C3%A3_stadium.jpg",
-   "credito_foto": "Imagem ilustrativa: Maracanã, Leandro Neumann Ciuffo / Wikimedia Commons, CC BY 2.0"
-  },
-  {
-   "id": "2026-11-26-saresp-alunos-do-7o-e-8o-anos-fazem-a-prova-a-partir-de-hoje",
-   "data": "2026-11-26",
-   "editoria": "ESTADO",
-   "titulo": "Saresp: alunos do 7º e 8º anos fazem a prova a partir de hoje",
-   "resumo": "A rede estadual de São Paulo aplica o Saresp aos alunos do 7º ano nesta quinta (26) e sexta (27). O 8º ano faz a avaliação em 30 de novembro e 1º de dezembro. Ao todo, são 629,5 mil estudantes.\nA prova é digital, feita na própria escola e no horário normal de aula. No primeiro dia caem Linguagens e Ciências da Natureza; no segundo, Matemática e Ciências Humanas.\nO 6º ano já fez a prova em 18 e 19 de novembro, e o 9º ano no fim de outubro. O Saresp também serve para avaliar as redes municipais.",
-   "texto": [
-    "A rede estadual de São Paulo aplica o Saresp aos alunos do 7º ano nesta quinta (26) e sexta (27). O 8º ano faz a avaliação em 30 de novembro e 1º de dezembro. Ao todo, são 629,5 mil estudantes.\nA prova é digital, feita na própria escola e no horário normal de aula. No primeiro dia caem Linguagens e Ciências da Natureza; no segundo, Matemática e Ciências Humanas.\nO 6º ano já fez a prova em 18 e 19 de novembro, e o 9º ano no fim de outubro. O Saresp também serve para avaliar as redes municipais."
-   ],
-   "fonte": "Agência SP (Governo do Estado de São Paulo)",
-   "link": "https://www.agenciasp.sp.gov.br/educacao/saresp-2026-7o-e-8o-anos/",
-   "imagem": "",
-   "foto": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/Escola_Estadual_Rom%C3%A3o_Puiggari_4.jpg/1280px-Escola_Estadual_Rom%C3%A3o_Puiggari_4.jpg",
-   "credito_foto": "Imagem ilustrativa: sala de aula de escola estadual paulista, Camila Del Manto Bomtempo / Wikimedia Commons, CC BY-SA 4.0"
-  },
-  {
-   "id": "2026-11-26-concurso-do-estado-tem-5-mil-vagas-para-professor-inscricoes",
-   "data": "2026-11-26",
-   "editoria": "ESTADO",
-   "titulo": "Concurso do Estado tem 5 mil vagas para professor; inscrições abrem hoje",
-   "resumo": "A Secretaria da Educação de São Paulo abre nesta quinta-feira (26), às 16h, as inscrições para o concurso com 5.000 vagas efetivas de professor. Elas vão até as 16h de 15 de fevereiro de 2027, só pelo site da FGV, que organiza a seleção. A taxa é de R$ 64.\nSão 3.000 vagas para jornada de 40 horas, com salário inicial de R$ 5.565, e 2.000 para 25 horas, com R$ 3.478,13. Em todas, 5% das vagas são reservadas a pessoas com deficiência. Matemática (1.262) e língua portuguesa (1.197) têm mais vagas; também há física, ciências, inglês e educação física.\nA seleção terá prova objetiva, discursiva, uma aula gravada em vídeo e avaliação de títulos. As provas presenciais estão previstas para 25 de abril de 2027.",
-   "texto": [
-    "A Secretaria da Educação de São Paulo abre nesta quinta-feira (26), às 16h, as inscrições para o concurso com 5.000 vagas efetivas de professor. Elas vão até as 16h de 15 de fevereiro de 2027, só pelo site da FGV, que organiza a seleção. A taxa é de R$ 64.\nSão 3.000 vagas para jornada de 40 horas, com salário inicial de R$ 5.565, e 2.000 para 25 horas, com R$ 3.478,13. Em todas, 5% das vagas são reservadas a pessoas com deficiência. Matemática (1.262) e língua portuguesa (1.197) têm mais vagas; também há física, ciências, inglês e educação física.\nA seleção terá prova objetiva, discursiva, uma aula gravada em vídeo e avaliação de títulos. As provas presenciais estão previstas para 25 de abril de 2027."
-   ],
-   "fonte": "Agência SP (Governo do Estado de São Paulo)",
-   "link": "https://www.agenciasp.sp.gov.br/educacao/concurso-5-000-professores/",
-   "imagem": "",
-   "foto": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/Pal%C3%A1cio_dos_Bandeirantes_2018_052.jpg/1280px-Pal%C3%A1cio_dos_Bandeirantes_2018_052.jpg",
-   "credito_foto": "Palácio dos Bandeirantes: Mike Peel / Wikimedia Commons, CC BY-SA 4.0"
-  },
-  {
-   "id": "2026-11-25-black-friday-governo-federal-lanca-guia-para-nao-cair-em-gol",
-   "data": "2026-11-25",
-   "editoria": "BRASIL",
-   "titulo": "Black Friday: governo federal lança guia para não cair em golpe",
-   "resumo": "A Senacon, do Ministério da Justiça, lançou a cartilha \"Black Friday nas compras on-line\", com dicas para comprar com segurança nesta sexta (27).\nA orientação é pesquisar preços antes, comparar o valor final com frete e juros e desconfiar de descontos exagerados. Confira o endereço oficial da loja e as avaliações, e consulte o consumidor.gov.br.\nNo Pix ou boleto, confira o nome e o CPF ou CNPJ de quem vai receber. Nunca passe senha ou código para supostos atendentes. Em compra pela internet, você pode desistir em até 7 dias depois de receber o produto, sem justificar.",
-   "texto": [
-    "A Senacon, do Ministério da Justiça, lançou a cartilha \"Black Friday nas compras on-line\", com dicas para comprar com segurança nesta sexta (27).\nA orientação é pesquisar preços antes, comparar o valor final com frete e juros e desconfiar de descontos exagerados. Confira o endereço oficial da loja e as avaliações, e consulte o consumidor.gov.br.\nNo Pix ou boleto, confira o nome e o CPF ou CNPJ de quem vai receber. Nunca passe senha ou código para supostos atendentes. Em compra pela internet, você pode desistir em até 7 dias depois de receber o produto, sem justificar."
-   ],
-   "fonte": "Agência Gov (Governo Federal)",
-   "link": "https://agenciagov.ebc.com.br/noticias/202611/senacon-lanca-cartilha-com-orientacoes-para-compras-seguras-na-black-friday",
-   "imagem": "",
-   "foto": "https://upload.wikimedia.org/wikipedia/commons/6/64/200_Brazil_real_Second_Obverse.jpg",
-   "credito_foto": "Imagem ilustrativa: cédula de R$ 200, Banco Central do Brasil / Wikimedia Commons, domínio público"
-  },
-  {
-   "id": "2026-11-25-voto-valeu-como-prova-de-vida-para-22-4-milhoes-de-aposentad",
-   "data": "2026-11-25",
-   "editoria": "BRASIL",
-   "titulo": "Voto valeu como prova de vida para 22,4 milhões de aposentados do INSS",
-   "resumo": "Mais de 22,4 milhões de benefícios do INSS tiveram a prova de vida renovada automaticamente quando o aposentado ou pensionista votou nas eleições de 2026. Isso equivale a 72% dos 31,2 milhões de benefícios com a prova de vida em dia.\nO estado de São Paulo liderou, com mais de 4,1 milhões de renovações. Quem votou não precisa fazer nada: o próprio governo cruza os dados.\nA maioria dos beneficiados tem entre 60 e 69 anos (42,3%). Aposentadorias por idade foram o tipo de benefício mais renovado.",
-   "texto": [
-    "Mais de 22,4 milhões de benefícios do INSS tiveram a prova de vida renovada automaticamente quando o aposentado ou pensionista votou nas eleições de 2026. Isso equivale a 72% dos 31,2 milhões de benefícios com a prova de vida em dia.\nO estado de São Paulo liderou, com mais de 4,1 milhões de renovações. Quem votou não precisa fazer nada: o próprio governo cruza os dados.\nA maioria dos beneficiados tem entre 60 e 69 anos (42,3%). Aposentadorias por idade foram o tipo de benefício mais renovado."
-   ],
-   "fonte": "Agência Gov (Governo Federal)",
-   "link": "https://agenciagov.ebc.com.br/noticias/202611/aposentadorias-representaram-a-maior-parte-dos-beneficios-do-inss-que-comprovaram-vida-durante-as-eleicoes-de-2026",
-   "imagem": "",
-   "foto": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/19/Fachada_do_Instituto_Nacional_do_Seguro_Social_%28INSS%29_%2847095608621%29.jpg/1280px-Fachada_do_Instituto_Nacional_do_Seguro_Social_%28INSS%29_%2847095608621%29.jpg",
-   "credito_foto": "Imagem ilustrativa: agência do INSS, Senado Federal / Wikimedia Commons, CC BY 2.0"
-  },
-  {
-   "id": "2026-11-24-primeira-parcela-do-13o-salario-deve-ser-paga-ate-segunda-30",
-   "data": "2026-11-24",
-   "editoria": "BRASIL",
-   "titulo": "Primeira parcela do 13º salário deve ser paga até segunda (30)",
-   "resumo": "Empresas e órgãos públicos têm até segunda-feira, 30 de novembro, para pagar a primeira parcela do 13º salário de 2026. Em regra, ela corresponde a 50% do valor, sem descontos de INSS ou Imposto de Renda. A segunda parcela vence em 20 de dezembro, mas como cai num domingo deve ser antecipada para sexta, dia 18, já com os descontos.",
-   "texto": [
-    "Empresas e órgãos públicos têm até segunda-feira, 30 de novembro, para pagar a primeira parcela do 13º salário de 2026. Em regra, ela corresponde a 50% do valor, sem descontos de INSS ou Imposto de Renda. A segunda parcela vence em 20 de dezembro, mas como cai num domingo deve ser antecipada para sexta, dia 18, já com os descontos.",
-    "Têm direito trabalhadores com carteira assinada, domésticos registrados, servidores, avulsos, intermitentes (proporcional) e aposentados e pensionistas. Autônomos, informais, estagiários e beneficiários do Bolsa Família e do BPC não recebem. Se o pagamento atrasar, o trabalhador pode procurar o RH, o sindicato, o Ministério do Trabalho ou a Justiça do Trabalho."
-   ],
-   "fonte": "Agência Brasil",
-   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/empresas-tem-ate-30-de-novembro-para-pagar-primeira-parcela-do-13o",
-   "imagem": "",
-   "foto": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/99/Carteiradetrabalho.jpg/1280px-Carteiradetrabalho.jpg",
-   "credito_foto": "Imagem ilustrativa: carteira de trabalho, Marcello Casal Jr. / Agência Brasil, CC BY 3.0 BR"
-  }
- ]
+  "noticias": [
+    {
+      "id": "2026-12-02-emprestimo-49-milhoes-custo-juros",
+      "data": "2026-12-02",
+      "editoria": "CIDADE",
+      "titulo": "Empréstimo de R$ 49,9 milhões para a Saúde vai custar mais de R$ 100 milhões até ser quitado",
+      "resumo": "A operação será feita com a Caixa, por meio do BNDES, com juros de 11,59% ao ano, carência de 24 meses e 20 anos para pagar, segundo a Prefeitura.",
+      "texto": [
+        "O empréstimo de R$ 49,9 milhões aprovado pela Câmara na terça-feira (1º) vai custar pouco mais de R$ 100 milhões aos cofres de Rio Preto até a quitação, segundo informações da própria Prefeitura publicadas pelo Diário da Região.",
+        "A operação de crédito será feita com a Caixa Econômica Federal, por meio do BNDES, com juros de 11,59% ao ano, carência de 24 meses e amortização em 20 anos. O projeto passou em segunda discussão com 17 votos a favor, 2 contra e 4 abstenções; as cinco emendas da oposição foram rejeitadas.",
+        "Segundo a lista divulgada pelo governo municipal no sábado (28), R$ 39,7 milhões irão para 16 obras em UBSs, UPAs e no Centro de Especialidades Odontológicas, e R$ 7,9 milhões para 273 equipamentos, como aparelhos de raio X digital, além de 11 veículos, entre eles duas ambulâncias.",
+        "Na sessão, vereadores questionaram o endividamento do município e cobraram explicações sobre a tentativa do governo, em setembro, de remanejar R$ 32 milhões da Saúde, proposta que a Câmara rejeitou. A Prefeitura ainda não explicou publicamente esse ponto. O Rio Preto Informa vai acompanhar a assinatura do contrato e o andamento de cada obra prometida."
+      ],
+      "fonte": "Diário da Região",
+      "link": "https://www.diariodaregiao.com.br/politica/camara-da-aval-para-emprestimode-rdollar-499-mi.1796171293777",
+      "imagem": "",
+      "foto": "https://riopretoinforma.github.io/midia/fotos/2026-12-01/paco-municipal.jpg",
+      "credito_foto": "Paço Municipal de Rio Preto, foto de arquivo. Wikimedia Commons (Panoramio), CC BY 3.0"
+    },
+    {
+      "id": "2026-12-02-cancer-pele-internacoes-dobram",
+      "data": "2026-12-02",
+      "editoria": "SAÚDE",
+      "titulo": "Internações por câncer de pele dobram em dez anos na região de Rio Preto; El Niño aumenta o alerta",
+      "resumo": "Foram 1.022 internações em 2016 e 2.017 em 2025, segundo o DataSUS. As mortes no Noroeste paulista subiram de 22 para 37 no mesmo período.",
+      "texto": [
+        "O número de internações por câncer de pele na região de Rio Preto dobrou em dez anos: passou de 1.022 em 2016 para 2.017 em 2025, segundo dados do DataSUS levantados pelo Diário da Região. No período, foram 257 mortes no Noroeste paulista, e o número anual subiu de 22 para 37.",
+        "O alerta cresce com a chegada do verão. O El Niño segue ativo, com intensidade de forte a muito forte, segundo o Inpe, o que favorece dias de céu aberto, baixa umidade e picos de radiação ultravioleta na região.",
+        "No país, o Instituto Nacional de Câncer (Inca) estima mais de 272 mil casos novos por ano de câncer de pele no triênio 2026–2028, contra cerca de 229 mil em 2023–2025, com as maiores taxas no Sul e no Sudeste."
+      ],
+      "fonte": "Diário da Região",
+      "link": "https://www.diariodaregiao.com.br/cidades/sol-forte-do-el-nino-liga-o-alerta-para-cancer-de-pele.1796172822373",
+      "imagem": "",
+      "foto": "https://riopretoinforma.github.io/midia/fotos/2026-12-02/represa.jpg",
+      "credito_foto": "Represa Municipal de Rio Preto, foto de arquivo. Jesiel, Wikimedia Commons, CC BY-SA 4.0"
+    },
+    {
+      "id": "2026-12-02-fonte-calcadao-volta-temporaria",
+      "data": "2026-12-02",
+      "editoria": "CIDADE",
+      "titulo": "Fonte do Calçadão volta a funcionar na sexta, depois de dois anos parada, mas só de forma temporária",
+      "resumo": "A religação está prevista para sexta-feira (4). O Semae ainda vai fazer um diagnóstico e prepara uma intervenção geral para corrigir vazamentos e problemas na tubulação.",
+      "texto": [
+        "A fonte do Calçadão, que já foi cartão-postal do Centro de Rio Preto, deve voltar a funcionar na sexta-feira (4), depois de cerca de dois anos parada, segundo o Diário da Região.",
+        "A reativação, porém, será temporária. O Semae vai fazer um diagnóstico do equipamento e prepara uma intervenção geral para corrigir vazamentos e problemas na tubulação. Nesta terça (1º), o espaço do chafariz passou por uma limpeza inicial.",
+        "O Rio Preto Informa vai cobrar do Semae e da Prefeitura o prazo e o custo dessa reforma, e por que a fonte ficou dois anos sem funcionar."
+      ],
+      "fonte": "Diário da Região",
+      "link": "https://www.diariodaregiao.com.br/cidades/fonte-do-calcadao-volta-a-funcionar-apos-dois-anos.1796172517583",
+      "imagem": "",
+      "foto": "https://riopretoinforma.github.io/midia/fotos/2026-12-02/calcadao.jpg",
+      "credito_foto": "Calçadão de Rio Preto, foto de arquivo (Panoramio). Wikimedia Commons, CC BY 3.0"
+    },
+    {
+      "id": "2026-12-02-teste-hiv-gratis-unesp",
+      "data": "2026-12-02",
+      "editoria": "SAÚDE",
+      "titulo": "Dezembro Vermelho: Unesp de Rio Preto tem teste de HIV grátis nesta quinta (3)",
+      "resumo": "A Secretaria de Saúde leva testagem à Unesp na quinta. Todas as UBSs fazem o teste rápido de graça, sem agendamento, e o CTA também atende.",
+      "texto": [
+        "A Secretaria de Saúde de Rio Preto faz testagem de HIV na Unesp nesta quinta-feira (3), dentro da campanha Dezembro Vermelho, de conscientização sobre HIV, Aids e outras infecções sexualmente transmissíveis. Na segunda (1º), Dia Mundial de Luta contra a Aids, a ação foi na Fatec.",
+        "Todas as UBSs da cidade oferecem o teste rápido de HIV de graça, sem necessidade de agendamento. Durante o mês, as unidades vão reforçar a testagem e as orientações nas salas de espera, inclusive no horário estendido. O teste também é feito no Centro de Testagem e Aconselhamento (CTA), no Complexo de Doenças Crônicas Transmissíveis.",
+        "Segundo a Secretaria, mais de 890 mil insumos de prevenção foram distribuídos neste ano, entre eles 745 mil preservativos, 45,8% a mais que em 2025.",
+        "Como o Rio Preto Informa mostrou, os diagnósticos de Aids na cidade quase dobraram neste ano. Fazer o teste é o primeiro passo para o tratamento, que também é gratuito pelo SUS."
+      ],
+      "fonte": "Diário da Região, com informações da Secretaria de Saúde",
+      "link": "https://www.diariodaregiao.com.br/cidades/secretaria-amplia-prevencao-ao-hiv.1796172607425",
+      "imagem": "",
+      "foto": "https://riopretoinforma.github.io/midia/fotos/2026-12-01/teste-hiv.jpg",
+      "credito_foto": "Imagem ilustrativa: teste rápido de HIV. Cristine Rochol / Prefeitura de Porto Alegre, via Wikimedia Commons (atribuição)"
+    },
+    {
+      "id": "2026-12-01-rossini-diniz-eleito-presidente-camara",
+      "data": "2026-12-01",
+      "editoria": "CIDADE",
+      "titulo": "Rossini Diniz é eleito presidente da Câmara de Rio Preto para 2027 e 2028",
+      "resumo": "O vereador do MDB, da base do prefeito Coronel Fábio Candido (PL), teve 18 votos. Alexandre Montenegro (PL), candidato da oposição, recebeu 4. Houve uma abstenção.",
+      "texto": [
+        "A Câmara de Rio Preto elegeu nesta terça-feira (1º) o vereador Rossini Diniz (MDB) para presidir a Casa no biênio 2027-2028. Ele recebeu 18 votos. Alexandre Montenegro (PL), que concorreu pela oposição, teve 4 votos, e houve uma abstenção.",
+        "Rossini faz parte da base aliada do prefeito Coronel Fábio Candido (PL). Natural de Anápolis (GO), foi eleito vereador com 2.200 votos, em campanha concentrada no bairro Nova Esperança, onde mantém um projeto social de distribuição de alimentos a famílias atendidas.",
+        "O presidente da Câmara comanda as sessões, define a pauta de votações e tem papel central na relação com a Prefeitura. O mandato de Rossini cobre os dois anos que antecedem a próxima eleição municipal."
+      ],
+      "fonte": "Diário da Região",
+      "link": "https://www.diariodaregiao.com.br/politica/rossini-diniz-e-eleito-presidente-da-camara.1796157859923",
+      "imagem": "",
+      "foto": "https://riopretoinforma.github.io/midia/fotos/2026-12-01/camara.jpg",
+      "credito_foto": "Câmara Municipal de Rio Preto. Jesiel / Wikimedia Commons, CC BY-SA 4.0"
+    },
+    {
+      "id": "2026-12-01-camara-aprova-emprestimo-49-milhoes-saude",
+      "data": "2026-12-01",
+      "editoria": "CIDADE",
+      "titulo": "Câmara autoriza Prefeitura a tomar empréstimo de R$ 49,9 milhões para a Saúde; detalhes ainda não foram explicados",
+      "resumo": "O projeto foi aprovado por 17 votos a 2, com 4 abstenções. As informações divulgadas sobre a votação não trazem o banco, os juros, o prazo de pagamento nem a lista do que será feito com o dinheiro.",
+      "texto": [
+        "A Câmara de Rio Preto aprovou nesta terça-feira (1º), em votação de mérito, o projeto que autoriza a Prefeitura a contratar um empréstimo de R$ 49,9 milhões para investimentos na Saúde. Foram 17 votos a favor, 2 contra e 4 abstenções. O texto já tinha passado pela votação de legalidade.",
+        "Um empréstimo desse tamanho é pago pela cidade nos próximos anos, com juros. As informações divulgadas sobre a votação não detalham qual banco vai emprestar o dinheiro, qual será a taxa de juros, em quanto tempo a dívida será paga nem em quais unidades, obras ou equipamentos de saúde o valor será aplicado.",
+        "O Rio Preto Informa vai acompanhar a assinatura do contrato e cobrar da Prefeitura a lista do que será feito com os R$ 49,9 milhões e o custo final da dívida para o município."
+      ],
+      "fonte": "Diário da Região",
+      "link": "https://www.diariodaregiao.com.br/politica/camara-autoriza-coronel-a-tomar-emprestimo-de-rdollar-50-milhoes.1796153606104",
+      "imagem": "",
+      "foto": "https://riopretoinforma.github.io/midia/fotos/2026-12-01/paco-municipal.jpg",
+      "credito_foto": "Paço Municipal de Rio Preto, foto de arquivo. Wikimedia Commons (Panoramio), CC BY 3.0"
+    },
+    {
+      "id": "2026-12-01-trem-iluminado-natal-rio-preto",
+      "data": "2026-12-01",
+      "editoria": "LAZER",
+      "titulo": "Trem iluminado de Natal chega a Rio Preto no sábado (5), com show de viola caipira",
+      "resumo": "O \"Rumo ao Natal\" passa pela região nesta semana. Em Rio Preto, a chegada é no sábado, a partir das 18h30, com a Orquestra de Viola Caipira. No domingo, o trem segue até Santa Adélia.",
+      "texto": [
+        "O trem iluminado de Natal da Rumo, o projeto \"Rumo ao Natal\", passa pela região de Rio Preto nesta semana. A ação é feita com a Associação Brasileira de Preservação Ferroviária (ABPF) e com apoio da Lei de Incentivo à Cultura, e segue até 20 de dezembro.",
+        "Pela programação divulgada, o trem sai de Santa Fé do Sul na quarta (2), às 19h, rumo a Jales. Na quinta (3), vai de Jales a Votuporanga, passando por Fernandópolis. Na sexta (4), sai de Votuporanga às 19h e termina o percurso em Mirassol.",
+        "Em Rio Preto, a chegada é no sábado (5), a partir das 18h30, com show da Orquestra de Viola Caipira. No domingo (6), às 19h, o trem parte de Rio Preto e passa por Engenheiro Schmitt, Cedral, Uchoa, Catiguá, Catanduva e Pindorama, até Santa Adélia.",
+        "Duas locomotivas decoradas conduzem o Papai Noel. A empresa pede que o público fique a pelo menos 15 metros da linha férrea, escolha um lugar seguro para fotos, nunca suba nas locomotivas ou vagões, mesmo parados, e redobre a atenção com as crianças."
+      ],
+      "fonte": "Diário da Região, com informações da Rumo",
+      "link": "https://www.diariodaregiao.com.br/cidades/trem-iluminado-chega-a-regiao-de-rio-preto.1796131582119",
+      "imagem": "",
+      "foto": "https://riopretoinforma.github.io/midia/fotos/2026-12-01/estacao.jpg",
+      "credito_foto": "Antiga Estação Ferroviária de Rio Preto, foto de arquivo. Jesielt / Wikimedia Commons, domínio público"
+    },
+    {
+      "id": "2026-12-01-leilao-515-veiculos-rio-preto",
+      "data": "2026-12-01",
+      "editoria": "SERVIÇO",
+      "titulo": "Governo de SP leiloa 515 veículos em Rio Preto, com lances a partir de R$ 1,2 mil",
+      "resumo": "O leilão é on-line, no dia 9 de dezembro, das 10h às 16h. São 492 veículos conservados e 23 sucatas; a maior parte era da Polícia Militar.",
+      "texto": [
+        "O Governo de São Paulo vai leiloar 515 veículos em Rio Preto, entre carros, motos e sucatas. O leilão é on-line, no dia 9 de dezembro, das 10h às 16h.",
+        "São 492 veículos conservados, muitos deles carros populares com documentação para circular, e 23 sucatas aproveitáveis. Entre os conservados, os lances começam em R$ 1,2 mil, valor de uma moto Honda XRE 2013. Há também uma Chevrolet Trailblazer 2020, com lance inicial de R$ 26 mil, e um caminhão do Corpo de Bombeiros, a partir de R$ 26,9 mil.",
+        "Do total, 285 veículos eram da Polícia Militar e 129 da Delegacia Geral de Polícia. Os demais são do Governo do Estado e do Corpo de Bombeiros.",
+        "A visitação é no Pátio de Rio Preto, na Estrada Anis Jamil Auyb, 131, no Chácara Jockey Club, até sexta (4) e na segunda (7); confira os horários no edital. O edital, com modelo, ano, estado e lance mínimo de cada veículo, está na página da Diretoria de Mobilidade Interna (dmi.sp.gov.br), e o cadastro para dar lances é feito no site da Fidalgo Leilões. O dinheiro arrecadado vai para o Fundo Social de São Paulo."
+      ],
+      "fonte": "Diário da Região e Governo do Estado de São Paulo",
+      "link": "https://www.diariodaregiao.com.br/cidades/governo-de-sp-leiloa-515-veiculos-em-rio-preto.1796132129696",
+      "imagem": "",
+      "foto": "https://riopretoinforma.github.io/midia/fotos/2026-12-01/viaturas-pm.jpg",
+      "credito_foto": "Imagem ilustrativa: viaturas da Polícia Militar. Governo do Estado de São Paulo, via Wikimedia Commons, CC BY 2.0"
+    },
+    {
+      "id": "2026-12-01-eleuses-paiva-deixa-secretaria-saude",
+      "data": "2026-12-01",
+      "editoria": "CIDADE",
+      "titulo": "Eleuses Paiva deixa a Secretaria de Saúde do Estado depois de quase 4 anos",
+      "resumo": "A saída, a pedido dele, foi publicada no Diário Oficial do Estado. Manuela Nunes Santos do Carmo, assessora especial da Casa Civil, assume de forma interina.",
+      "texto": [
+        "O médico Eleuses Paiva, nome conhecido da política de Rio Preto, deixou o comando da Secretaria de Estado da Saúde de São Paulo. A exoneração, a pedido dele, foi publicada no Diário Oficial do Estado, depois de quase quatro anos no cargo.",
+        "Quem assume a pasta de forma interina é Manuela Nunes Santos do Carmo, assessora especial da Casa Civil.",
+        "Segundo a coluna do Diário da Região, os médicos José Medina Pestana e Fábio Jatene foram sondados para o cargo, mas recusaram o convite. A mesma coluna aponta que a saída coloca Eleuses de volta no tabuleiro político de Rio Preto.",
+        "O Rio Preto Informa acompanha os próximos passos e a escolha do novo titular da Saúde no Estado."
+      ],
+      "fonte": "Diário da Região (Coluna do Diário) e Diário Oficial do Estado",
+      "link": "https://www.diariodaregiao.com.br/opiniao-e-colunas/coluna-do-diario/eleuses-deixa-secretaria-de-saude-e-ja-vira-aposta-no-tabuleiro-politico-de-rio-preto.1796084545587",
+      "imagem": "",
+      "foto": "https://riopretoinforma.github.io/midia/fotos/2026-12-01/eleuses.jpg",
+      "credito_foto": "Retrato oficial de Eleuses Paiva (2023). Governo do Estado de São Paulo, via Wikimedia Commons, CC BY 2.0"
+    },
+    {
+      "id": "2026-12-01-motociclista-ferido-br-153",
+      "data": "2026-12-01",
+      "editoria": "CIDADE",
+      "titulo": "Motociclista se fere ao bater na traseira de carro na BR-153, em Rio Preto",
+      "resumo": "Segundo a PRF, o carro ultrapassava um caminhão no km 58. O motociclista, de 35 anos, foi levado ao Hospital de Base com fratura no ombro.",
+      "texto": [
+        "Um motociclista de 35 anos ficou ferido depois de bater na traseira de um carro na BR-153, no km 58, em Rio Preto.",
+        "Segundo a Polícia Rodoviária Federal, o motorista de um VW Gol fazia a ultrapassagem de um caminhão quando a moto, uma Honda CB, atingiu a traseira do carro. Com a batida, o motociclista foi arremessado.",
+        "Ele foi socorrido e levado ao Hospital de Base com fratura no ombro. O motorista do carro não se feriu."
+      ],
+      "fonte": "Polícia Rodoviária Federal, via Diário da Região",
+      "link": "https://www.diariodaregiao.com.br/cidades/motociclista-e-arremessado-apos-bater-na-traseira-de-carro-na-br-153-em-rio-preto.1796133460101",
+      "imagem": "",
+      "foto": "https://riopretoinforma.github.io/midia/fotos/2026-12-01/br153.jpg",
+      "credito_foto": "BR-153 em Rio Preto, foto de arquivo (2025). Marcos Morelli / Prefeitura de Rio Preto, CC BY 2.0"
+    },
+    {
+      "id": "2026-12-01-camara-elege-presidente-hoje",
+      "data": "2026-12-01",
+      "editoria": "CIDADE",
+      "titulo": "Câmara de Rio Preto elege novo presidente nesta terça; Rossini Diniz e Alexandre Montenegro disputam o cargo",
+      "resumo": "A votação é às 18h, em sessão extraordinária. Rossini Diniz (MDB) é o candidato da base do prefeito Coronel Fábio Candido (PL). Alexandre Montenegro (PL) é o nome da oposição.",
+      "texto": [
+        "A Câmara de Rio Preto escolhe nesta terça-feira (1º), às 18h, em sessão extraordinária, quem vai presidir a Casa. São dois candidatos oficiais: Rossini Diniz (MDB), apoiado pela base do prefeito Coronel Fábio Candido (PL), e Alexandre Montenegro (PL), que concorre pela oposição.",
+        "Rossini é comerciante, natural de Anápolis (GO), e foi suplente do PL na Câmara entre 2021 e 2024. Montenegro é advogado, natural de Santos. Apesar de ser do mesmo partido do prefeito, chegou a ser líder do governo em março de 2025, mas rompeu e passou a questionar decisões da gestão, como o aumento do IPTU e a taxa do lixo.",
+        "Segundo o Diário da Região, a véspera da eleição teve articulações dos dois lados: a oposição tentou um nome de consenso para garantir espaço nas comissões permanentes, e a base do governo buscou reforços para garantir a vitória do seu candidato.",
+        "O presidente da Câmara conduz as sessões, define a pauta de votações e tem papel central na relação com a Prefeitura. O Rio Preto Informa publica o resultado assim que sair."
+      ],
+      "fonte": "Diário da Região",
+      "link": "https://www.diariodaregiao.com.br/politica/eleicao-da-camara-chega-nesta-terca-com-2-nomes-oficiais.1796084460761",
+      "imagem": "",
+      "foto": "https://riopretoinforma.github.io/midia/fotos/2026-12-01/camara.jpg",
+      "credito_foto": "Câmara Municipal de Rio Preto. Jesiel / Wikimedia Commons, CC BY-SA 4.0"
+    },
+    {
+      "id": "2026-12-01-hospital-de-base-estudo-pressao-arterial",
+      "data": "2026-12-01",
+      "editoria": "BEM-ESTAR",
+      "titulo": "Estudo com participação do Hospital de Base mostra que pressão abaixo de 12 por 8 reduz infarto e AVC",
+      "resumo": "O estudo OPTIMAL-Stroke, feito no Brasil e coordenado no HB pela cardiologista Lilia Nigro Maia, foi publicado no New England Journal of Medicine, uma das revistas científicas mais respeitadas do mundo.",
+      "texto": [
+        "Manter a pressão arterial abaixo de 12 por 8 reduz o risco de eventos graves, como infarto, derrame, morte cardiovascular e internação por angina instável, em pacientes que já tiveram AVC ou ameaça de derrame. É o resultado do estudo OPTIMAL-Stroke, conduzido no Brasil, com participação do Hospital de Base de Rio Preto.",
+        "No HB, a pesquisa foi coordenada pela cardiologista Lilia Nigro Maia, diretora do Centro Integrado de Pesquisa (CIP) do hospital. Os resultados foram apresentados no último fim de semana no encontro da American Heart Association, nos Estados Unidos, e publicados no New England Journal of Medicine.",
+        "Por muitos anos, a meta usada pelos médicos era deixar a pressão sistólica (o número de cima) abaixo de 14. Os novos dados reforçam metas mais baixas para pacientes de alto risco.",
+        "O assunto pesa na região: segundo o Datasus, entre 2022 e 2026 a região de Rio Preto registrou 14.554 mortes por doenças hipertensivas, infarto, doenças cerebrovasculares e outras doenças do coração. Quem tem pressão alta deve seguir o acompanhamento médico e não mudar a medicação por conta própria."
+      ],
+      "fonte": "Diário da Região; Hospital de Base",
+      "link": "https://www.diariodaregiao.com.br/cidades/manter-a-pressao-arterial-mais-baixa-diminui-os-riscos-apontam-estudos.1796083210920",
+      "imagem": "",
+      "foto": "https://riopretoinforma.github.io/midia/fotos/2026-12-01/hb.jpg",
+      "credito_foto": "Hospital de Base de Rio Preto (2023). Marcos Morelli / Prefeitura de Rio Preto, CC BY 2.0"
+    },
+    {
+      "id": "2026-12-01-barreiras-calcadao-viatura-gcm-calcada",
+      "data": "2026-12-01",
+      "editoria": "CIDADE",
+      "titulo": "Barreira no Calçadão obriga viatura da GCM a subir na calçada; Prefeitura insiste que bloqueios não atrapalham emergências",
+      "resumo": "Imagens de segunda-feira (30) mostram uma viatura da Guarda Civil Municipal tendo de invadir a calçada para contornar a barreira de concreto na esquina das ruas General Glicério e Tiradentes. A Prefeitura manteve a posição de que as estruturas não impedem viaturas e ambulâncias, mas não respondeu sobre o caso.",
+      "texto": [
+        "Duas semanas depois de a Prefeitura garantir que as barreiras de concreto instaladas no Calçadão de Rio Preto não impediam a passagem de viaturas, uma viatura da Guarda Civil Municipal (GCM) precisou subir na calçada para contornar um dos bloqueios, na esquina das ruas General Glicério e Tiradentes, na manhã de segunda-feira (30). A cena foi registrada pelo Diário da Região.",
+        "Nas imagens, o motorista espera a passagem de pedestres e invade a calçada para acessar a General Glicério. A manobra aconteceu a cerca de 200 metros do edifício Banco de São Paulo, onde um apartamento pegou fogo na mesma manhã. No atendimento ao incêndio, Bombeiros, GCM e Polícia Militar chegaram pela rua Siqueira Campos, onde não há barreiras.",
+        "Não é a primeira vez: dias depois da instalação, uma equipe da Polícia Militar também precisou manobrar para contornar um dos blocos. Na época, o secretário municipal de Trânsito, Ederson Pinha, disse que as barreiras tinham \"altura de uma sarjeta de calçada\" e que dava para passar.",
+        "O que a Prefeitura diz: em nota, manteve que as estruturas não impedem a passagem de viaturas e ambulâncias e que servem para disciplinar o trânsito, impedir a circulação irregular e proteger os pedestres. Segundo a administração, dos nove pontos de bloqueio, cinco permitem a passagem de veículos comuns autorizados e quatro restringem esse tipo de circulação. A nota cita o Código de Trânsito, que garante livre circulação a veículos de emergência.",
+        "O que ficou sem resposta: a Prefeitura não explicou por que a viatura precisou subir na calçada se a passagem é livre, nem disse se vai rever a altura ou a posição dos blocos nos quatro pontos que restringem a circulação. O Rio Preto Informa vai acompanhar."
+      ],
+      "fonte": "Diário da Região; nota da Prefeitura de Rio Preto",
+      "link": "https://www.diariodaregiao.com.br/cidades/bloqueio-em-rua-do-centro-obriga-viatura-da-gcm-a-subir-na-calcada.1796083084543",
+      "imagem": "",
+      "foto": "https://riopretoinforma.github.io/midia/fotos/2026-12-01/gcm-centro.jpg",
+      "credito_foto": "Viatura e base móvel da GCM no Centro de Rio Preto (foto de arquivo, 2024). Marcos Morelli / Prefeitura de Rio Preto, CC BY 2.0"
+    },
+    {
+      "id": "2026-12-01-aids-casos-quase-dobram-rio-preto",
+      "data": "2026-12-01",
+      "editoria": "SAÚDE",
+      "titulo": "Casos de Aids quase dobram em Rio Preto: 89 diagnósticos até setembro, o maior número desde 2017",
+      "resumo": "De janeiro a setembro de 2026, a cidade registrou 89 diagnósticos de Aids, alta de 93,5% sobre o mesmo período de 2025. Também subiram os novos casos de HIV: 101, contra 94. O dado chega no 1º de dezembro, Dia Mundial de Luta contra a Aids.",
+      "texto": [
+        "Rio Preto registrou 89 diagnósticos de Aids entre janeiro e setembro de 2026, o maior número para o período desde 2017, quando foram 93. O aumento é de 93,5% em relação aos 46 casos dos nove primeiros meses de 2025, segundo dados da Secretaria Municipal de Saúde divulgados pelo Diário da Região. O total deste ano já passa os 60 casos de todo o ano passado.",
+        "Entre os diagnosticados, 69 são homens e 20 mulheres. A faixa de 30 a 39 anos concentra o maior número de casos (32), seguida pelas de 40 a 49 anos (26), 50 a 59 anos (14) e 20 a 29 anos (12).",
+        "Os novos casos de HIV também cresceram: foram 101 até setembro, contra 94 no mesmo período de 2025, alta de 7,4%. A Aids é o estágio mais avançado da infecção pelo HIV. Com diagnóstico e tratamento, é possível viver com o vírus sem desenvolver a doença.",
+        "O teste de HIV é gratuito no SUS. Hoje, 1º de dezembro, é o Dia Mundial de Luta contra a Aids."
+      ],
+      "fonte": "Diário da Região, com dados da Secretaria Municipal de Saúde de Rio Preto",
+      "link": "https://www.diariodaregiao.com.br/cidades/aumento-de-casos-de-aids-deixa-rio-preto-em-alerta.1796083677242",
+      "imagem": "",
+      "foto": "https://riopretoinforma.github.io/midia/fotos/2026-12-01/teste-hiv.jpg",
+      "credito_foto": "Imagem ilustrativa: teste rápido de HIV. Cristine Rochol / Prefeitura de Porto Alegre, via Wikimedia Commons (atribuição)"
+    },
+    {
+      "id": "2026-11-30-pedagio-free-flow-sp326-colina",
+      "data": "2026-11-30",
+      "editoria": "SERVIÇO",
+      "titulo": "Pedágio sem cancela começa nesta terça na SP-326, em Colina, no caminho para Barretos",
+      "resumo": "O sistema free flow substitui a praça de pedágio do km 407 da Rodovia Brigadeiro Faria Lima. Quem tem TAG passa direto e tem 5% de desconto; quem não tem paga em até 30 dias.",
+      "texto": [
+        "O pedágio free flow, sem cancela, entra em operação nesta terça-feira (1º) na Rodovia Brigadeiro Faria Lima (SP-326), em Colina, no caminho entre Rio Preto e Barretos. O pórtico eletrônico substitui a praça física do km 407, segundo o Governo de São Paulo.",
+        "As tarifas continuam as mesmas. Carros de passeio com TAG têm 5% de desconto desde a primeira passagem, e há desconto progressivo para quem passa com frequência (Desconto Usuário Frequente), que aumenta até a 30ª passagem do mês.",
+        "Quem não tem TAG é identificado pela placa e tem até 30 dias para pagar, pelo site Siga Fácil (sigafacil.sp.gov.br), pelo WhatsApp 0800-326-3663 ou nos totens das bases de atendimento. Os débitos também aparecem no aplicativo CNH do Brasil.",
+        "O trecho recebe em média 12,5 mil veículos por dia e liga Colina, Barretos, Bebedouro, Jaborandi e Colômbia. A fiscalização é da Artesp."
+      ],
+      "fonte": "Governo de SP, via Diário da Região",
+      "link": "https://www.diariodaregiao.com.br/cidades/",
+      "imagem": "",
+      "foto": "https://riopretoinforma.github.io/midia/fotos/2026-11-30/sp326-colina.jpg",
+      "credito_foto": "Rodovia SP-326 perto de Colina. Marco Aurélio Esparza / Wikimedia Commons, CC BY-SA 3.0"
+    },
+    {
+      "id": "2026-11-30-golpe-a-cada-40-minutos-regiao",
+      "data": "2026-11-30",
+      "editoria": "CIDADE",
+      "titulo": "Região de Rio Preto registra um golpe a cada 40 minutos em 2026",
+      "resumo": "Foram 11.857 boletins de estelionato de janeiro a 27 de novembro nos 31 municípios da Seccional de Rio Preto. Falso fornecedor, falso advogado e falso empréstimo lideram.",
+      "texto": [
+        "A região de Rio Preto registrou, em média, um caso de estelionato a cada 40 minutos em 2026. De 1º de janeiro a 27 de novembro foram 11.857 boletins de ocorrência nos 31 municípios atendidos pela Delegacia Seccional de Rio Preto, segundo dados publicados pelo Diário da Região. No mesmo período, 60 pessoas foram presas em operações contra quadrilhas de golpes eletrônicos.",
+        "Os golpes mais registrados: falso fornecedor (880), falso advogado (859), falso empréstimo (727), falso anúncio na internet, inclusive de veículos (683), e falso parente pelo WhatsApp (516). A falsa central bancária aparece em oitavo, com 344 casos.",
+        "Como se proteger: desconfie de pedidos de pagamento urgentes, confirme por telefone com a pessoa, o advogado ou a empresa antes de qualquer Pix, nunca passe códigos recebidos por SMS e não faça pagamento para receber empréstimo. Caiu em golpe? Registre boletim de ocorrência e avise o banco na hora."
+      ],
+      "fonte": "Delegacia Seccional de Rio Preto, via Diário da Região",
+      "link": "https://www.diariodaregiao.com.br/cidades/",
+      "imagem": "",
+      "foto": "https://riopretoinforma.github.io/midia/fotos/2026-11-30/celular-ilustrativa.jpg",
+      "credito_foto": "Imagem ilustrativa. Océanos y dados / Wikimedia Commons, CC0"
+    },
+    {
+      "id": "2026-11-30-upas-sem-guarda-madrugada-prefeitura-promete-reforco",
+      "data": "2026-11-30",
+      "editoria": "CIDADE",
+      "titulo": "UPAs de Rio Preto ficam sem guarda dentro das unidades de madrugada; Prefeitura promete reforço, mas não diz quando",
+      "resumo": "Na madrugada de domingo (29), um médico na UPA Norte e uma técnica de enfermagem na UPA Jaguaré foram alvo de agressões. Nas duas ocorrências não havia guarda dentro da unidade. A Prefeitura promete reforçar o policiamento, mas não informou quantos agentes nem a partir de quando.",
+      "texto": [
+        "Dois episódios de violência contra profissionais de saúde na madrugada de domingo (29) expuseram uma falha na segurança das Unidades de Pronto Atendimento (UPAs) de Rio Preto: nas duas ocorrências, nenhuma equipe da Guarda Civil Municipal (GCM) estava dentro das unidades, segundo informou a própria administração ao Diário da Região.",
+        "Na UPA Norte, no Jardim Antunes, por volta das 3h30, um homem de 38 anos que acompanhava uma paciente é suspeito de ofender funcionários, tentar agredir um médico plantonista e danificar a porta de alumínio da recepção. Ele foi contido por pessoas que estavam no local e foi embora antes de a GCM chegar. O caso foi registrado como dano qualificado ao patrimônio público e difamação contra funcionário público.",
+        "Na UPA Jaguaré, segundo a Secretaria Municipal de Saúde, uma paciente em estado de agitação agrediu uma técnica de enfermagem e tentou atacar outros pacientes com uma tesoura. Ela foi contida pelos próprios funcionários.",
+        "De acordo com a GCM, as UPAs contam com policiamento presencial, mas de madrugada, \"em situações pontuais\", a segurança é feita por rondas de viaturas nas redondezas. Nos dois casos, as equipes foram chamadas pelo telefone 153.",
+        "O que a Prefeitura diz: em nota, afirmou que \"o policiamento nas UPAs será reforçado\", que os atendimentos seguem normalmente, que repudia qualquer violência contra profissionais de saúde e que os danos na UPA Norte serão apurados. A Prefeitura não informou quantos guardas serão destacados, se haverá presença fixa durante toda a madrugada nem a partir de quando o reforço começa. O valor do prejuízo também não foi divulgado.",
+        "O Rio Preto Informa vai acompanhar se o reforço prometido sai do papel. Se você trabalha ou foi atendido em uma UPA da cidade e quer relatar a situação, mande mensagem no nosso Instagram."
+      ],
+      "fonte": "Diário da Região; nota da Prefeitura de Rio Preto e da GCM",
+      "link": "https://www.diariodaregiao.com.br/cidades/apos-casos-de-violencia-prefeitura-de-rio-preto-promete-reforcar-seguranca-nas-upas.1795972886708",
+      "imagem": "",
+      "foto": "https://riopretoinforma.github.io/midia/fotos/2026-11-30/upa-jaguare.jpg",
+      "credito_foto": "UPA Jaguaré, em Rio Preto (foto de 2020). Ivan Feitosa / Prefeitura de Rio Preto, CC BY-NC 2.0"
+    },
+    {
+      "id": "2026-11-30-trem-de-natal-rumo-rio-preto-regiao",
+      "data": "2026-11-30",
+      "editoria": "LAZER",
+      "titulo": "Trem de Natal da Rumo passa por Rio Preto e região de 4 a 6 de dezembro; veja horários",
+      "resumo": "No sábado (5), a festa é na Estação de Engenheiro Schmitt, com Orquestra de Viola Caipira às 18h30 e chegada do trem às 19h30. No domingo (6), o trem sai de Rio Preto às 19h.",
+      "texto": [
+        "O Trem de Natal da Rumo, com locomotivas iluminadas e Papai Noel, vai passar por Rio Preto e cidades da região entre os dias 4 e 6 de dezembro, segundo a programação divulgada pela empresa.",
+        "Sexta-feira (4), de Votuporanga a Mirassol: saída de Votuporanga às 19h, com passagem prevista por Simonsen (19h25), Roseira (19h45), Cosmorama (20h10), Ecatu (20h40), Engenheiro Balduíno (21h10), Bálsamo (21h45) e chegada a Mirassol às 22h15.",
+        "Sábado (5), em Rio Preto: festa na Estação de Engenheiro Schmitt, com apresentação da Orquestra de Viola Caipira às 18h30 e chegada prevista do trem às 19h30.",
+        "Domingo (6), de Rio Preto a Santa Adélia: saída de Rio Preto às 19h, com passagem por Engenheiro Schmitt (19h45), Cedral (20h10), Uchoa (20h40), Catiguá (21h15), Catanduva (21h50), Pindorama (22h10) e chegada a Santa Adélia às 22h45.",
+        "A Rumo avisa que os horários são estimados e podem mudar por causa da operação da ferrovia e do tempo. Para ver o trem com segurança, fique a pelo menos 15 metros da linha, não entre nos trilhos, mantenha as crianças por perto e os animais sob controle."
+      ],
+      "fonte": "Rumo, via Aqui é Rio Preto (aquieriopreto.com.br)",
+      "link": "https://aquieriopreto.com.br/trem-de-natal-com-papai-noel-passara-por-rio-preto-e-regiao-de-4-a-6-de-dezembro-confira-a-programacao-completa/",
+      "imagem": "",
+      "foto": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Trem_de_Natal_da_Rumo_%2852550764954%29.jpg",
+      "credito_foto": "Trem de Natal da Rumo em edição anterior, em Votuporanga. ASCOM Prefeitura de Votuporanga / Wikimedia Commons, domínio público"
+    },
+    {
+      "id": "2026-11-30-famerp-estudo-wolbachia-dengue-criancas",
+      "data": "2026-11-30",
+      "editoria": "BEM-ESTAR",
+      "titulo": "Estudo com participação da Famerp mostra 68,5% menos dengue em crianças com mosquito Wolbachia",
+      "resumo": "Pesquisa acompanhou 5.757 crianças em Belo Horizonte. A equipe do virologista Maurício Nogueira, em Rio Preto, analisou as amostras de sangue.",
+      "texto": [
+        "Um estudo internacional com participação da Faculdade de Medicina de São José do Rio Preto (Famerp) encontrou 68,5% menos infecções por dengue em crianças que moravam em áreas onde foram soltos mosquitos Aedes aegypti com a bactéria Wolbachia, na comparação com áreas que tiveram só as medidas comuns de combate ao mosquito.",
+        "A pesquisa acompanhou 5.757 crianças de Belo Horizonte (MG). Os resultados foram apresentados no dia 21 de novembro, nos Estados Unidos, na reunião anual da Sociedade Americana de Medicina Tropical.",
+        "Em Rio Preto, a equipe do virologista Maurício Nogueira, da Famerp, processou e analisou milhares de amostras de sangue das crianças ao longo de vários anos, para identificar quem foi infectado no período.",
+        "Participaram também a UFMG, a Fiocruz e o World Mosquito Program, no Brasil, e as universidades Emory, Yale, Johns Hopkins e da Flórida, nos Estados Unidos.",
+        "A Wolbachia é uma bactéria que dificulta a transmissão do vírus da dengue pelo mosquito. Enquanto isso, o cuidado de sempre continua valendo: eliminar a água parada em casa."
+      ],
+      "fonte": "Guilherme Baffi (guilhermebaffi.com.br) / Famerp",
+      "link": "https://www.guilhermebaffi.com.br/",
+      "imagem": "",
+      "foto": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/Aedes_aegypti_CDC-Gathany.jpg/960px-Aedes_aegypti_CDC-Gathany.jpg",
+      "credito_foto": "Imagem ilustrativa: Aedes aegypti. James Gathany / CDC, domínio público"
+    },
+    {
+      "id": "2026-11-30-fundo-social-brinquedos-escolas",
+      "data": "2026-11-30",
+      "editoria": "CIDADE",
+      "titulo": "Natal: Fundo Social começa a entregar brinquedos para 8,5 mil alunos de 30 escolas municipais",
+      "resumo": "Primeira entrega da campanha \"Juntos pelo Natal\" foi nesta segunda, no Solo Sagrado, para 260 crianças. Programação segue até 15 de dezembro.",
+      "texto": [
+        "O Fundo Social de Solidariedade de Rio Preto começou nesta segunda-feira (30) a entregar os brinquedos da campanha de Natal \"Juntos pelo Natal\". A primeira parada foi a Escola Municipal Professor Clóvis Sanfelice, no Solo Sagrado, com 260 crianças atendidas.",
+        "Ao todo, a campanha vai chegar a mais de 8.500 estudantes de 30 escolas da rede municipal. As entregas são escalonadas, por região da cidade, e vão até 15 de dezembro.",
+        "A Prefeitura não divulgou o calendário completo por escola nem o custo da campanha. O Rio Preto Informa vai acompanhar as próximas entregas."
+      ],
+      "fonte": "Prefeitura de São José do Rio Preto",
+      "link": "https://www.riopreto.sp.gov.br/noticias/fundo-social-inicia-entregas-de-brinquedos-nas-escolas-municipais",
+      "imagem": "",
+      "foto": "https://riopretoinforma.github.io/midia/fotos/2026-11-30/brinquedos.jpg",
+      "credito_foto": "Imagem ilustrativa. Shixart1985 / Wikimedia Commons, CC BY 2.0"
+    },
+    {
+      "id": "2026-11-30-cao-thor-reencontra-familia-feirinha",
+      "data": "2026-11-30",
+      "editoria": "CIDADE",
+      "titulo": "Cão sumido há 7 meses é reconhecido pelo tutor em foto da feirinha de adoção e volta para casa",
+      "resumo": "Thor fugiu com medo de fogos em abril e foi resgatado doente em julho. Quase 200 cães e gatos ainda esperam um lar; próximas feirinhas são em 12 de dezembro.",
+      "texto": [
+        "Depois de quase sete meses desaparecido, o cão Thor voltou para a família no sábado (28), durante a feirinha de adoção da Secretaria Municipal de Bem-Estar Animal de Rio Preto. O tutor reconheceu o cachorro numa foto de divulgação dos animais que iam para a feirinha.",
+        "Segundo a Prefeitura, Thor fugiu em abril depois de se assustar com fogos de artifício. Em julho, foi resgatado pela equipe da secretaria, debilitado e doente, e passou por tratamento antes de ficar apto para adoção. No abrigo, era chamado de Negresco.",
+        "A feirinha de sábado teve outras quatro adoções. Mesmo assim, quase 200 cães e gatos seguem sob os cuidados do município à espera de uma família.",
+        "As próximas feirinhas serão no dia 12 de dezembro, das 9h às 12h, em dois lugares ao mesmo tempo: no Pet Camp (Avenida Juscelino Kubitschek, 3.530, perto do OBA) e no Mercadão Agropet, no estacionamento do Max Atacadista (Avenida Alberto Olivieri, 2.200, Eldorado). Vai ter também microchipagem e agendamento de castração gratuitos. Informações pelo WhatsApp (17) 99611-3103 ou pelo telefone (17) 3513-5050."
+      ],
+      "fonte": "Prefeitura de São José do Rio Preto (Bem-Estar Animal)",
+      "link": "https://www.riopreto.sp.gov.br/noticias/apos-meses-desaparecido-cao-reencontra-familia-em-feirinha-de-adocao",
+      "imagem": "",
+      "foto": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/55/Cachorro_esperando_na_ado%C3%A7%C3%A3o_20240623.jpg/1280px-Cachorro_esperando_na_ado%C3%A7%C3%A3o_20240623.jpg",
+      "credito_foto": "Imagem ilustrativa (não é o Thor). Tet / Wikimedia Commons, CC0"
+    },
+    {
+      "id": "2026-11-30-ibama-prazo-renegociar-dividas-termina-hoje",
+      "data": "2026-11-30",
+      "editoria": "SERVIÇO",
+      "titulo": "Último dia: prazo para renegociar dívida com o Ibama com até 50% de desconto termina nesta segunda",
+      "resumo": "Acordo vale para multas ambientais e cobranças de até 60 salários mínimos de pessoas físicas, microempresas e empresas de pequeno porte. Adesão é pela internet.",
+      "texto": [
+        "Termina nesta segunda-feira (30) o prazo para aderir ao acordo que permite renegociar dívidas com o Ibama, como multas ambientais e cobranças administrativas. O prazo, aberto no meio do ano, foi prorrogado até o fim de novembro.",
+        "Podem participar pessoas físicas, microempresas e empresas de pequeno porte com débitos inscritos em dívida ativa de até 60 salários mínimos. Na região de Rio Preto, a medida interessa principalmente a produtores rurais com multa ambiental em aberto.",
+        "Pelo edital da Advocacia-Geral da União (AGU), o desconto chega a 50% para pagamento à vista e diminui conforme o número de parcelas, com prazo de até 60 meses e parcela mínima de R$ 100. A adesão só vale depois do pagamento da primeira parcela ou da parcela única.",
+        "O pedido é feito pela internet, na plataforma Resolve Dívidas, no site da AGU (gov.br/agu). Débitos já parcelados ou suspensos por decisão judicial ficam de fora."
+      ],
+      "fonte": "g1 / Nosso Campo; AGU (Edital de Transação por Adesão 2/2026)",
+      "link": "https://www.gov.br/agu/pt-br/assuntos-1/resolve-dividas-agu",
+      "imagem": "",
+      "foto": "https://upload.wikimedia.org/wikipedia/commons/6/64/200_Brazil_real_Second_Obverse.jpg",
+      "credito_foto": "Imagem ilustrativa: cédula de R$ 200, Banco Central do Brasil / Wikimedia Commons, domínio público"
+    },
+    {
+      "id": "2026-11-30-anjo-da-guarda-voluntarios-criancas",
+      "data": "2026-11-30",
+      "editoria": "CIDADE",
+      "titulo": "Voluntários dão aula de inglês e fazem até conserto elétrico para manter projeto com 193 crianças em Rio Preto",
+      "resumo": "A Associação Anjo da Guarda atende alunos de 6 a 11 anos no contraturno escolar. Moradores doam tempo e o que sabem fazer.",
+      "texto": [
+        "A Associação Anjo da Guarda, de São José do Rio Preto, atende 193 estudantes de 6 a 11 anos no contraturno da escola, segundo reportagem do g1 Rio Preto.",
+        "Boa parte das atividades depende de voluntários. Moradores da cidade dão aulas de inglês e outras oficinas, e também ajudam na manutenção da entidade, com consertos elétricos e outros serviços.",
+        "No contraturno, as crianças ficam em atividade enquanto os pais trabalham. Quem quiser ajudar pode procurar a associação e oferecer tempo ou alguma habilidade."
+      ],
+      "fonte": "g1 Rio Preto",
+      "link": "https://g1.globo.com/sp/sao-jose-do-rio-preto-aracatuba/",
+      "imagem": "",
+      "foto": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b1/Colouring_pencils.jpg/1280px-Colouring_pencils.jpg",
+      "credito_foto": "Imagem ilustrativa. MichaelMaggs / Wikimedia Commons, CC BY-SA 3.0"
+    },
+    {
+      "id": "2026-11-30-chapecoense-10-anos-regiao",
+      "data": "2026-11-30",
+      "editoria": "ESPORTE",
+      "titulo": "Dez anos da tragédia da Chapecoense: vítimas tinham laços com a região de Rio Preto",
+      "resumo": "Neste domingo (29) a queda do avião que levava a Chapecoense completou dez anos. Jogadores, membros da comissão técnica e jornalistas mortos tinham vínculos com a região.",
+      "texto": [
+        "A queda do avião que levava a delegação da Chapecoense para a final da Copa Sul-Americana completou dez anos neste domingo (29).",
+        "Segundo o g1 Rio Preto, jogadores, integrantes da comissão técnica e profissionais de imprensa que morreram no acidente tinham vínculos com a região de São José do Rio Preto. A filha de um dos jornalistas lembrou o momento em que recebeu a notícia."
+      ],
+      "fonte": "g1 Rio Preto e Araçatuba",
+      "link": "https://g1.globo.com/sp/sao-jose-do-rio-preto-aracatuba/",
+      "imagem": "",
+      "foto": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e5/Arena_Cond%C3%A1.jpg/960px-Arena_Cond%C3%A1.jpg",
+      "credito_foto": "Arena Condá, estádio da Chapecoense, em Chapecó (SC). Wikimedia Commons"
+    },
+    {
+      "id": "2026-11-30-dengue-alerta-agua-parada",
+      "data": "2026-11-30",
+      "editoria": "SERVIÇO",
+      "titulo": "Com calor e chuva, Prefeitura reforça alerta contra a dengue em Rio Preto",
+      "resumo": "A orientação é eliminar a água parada em casa, em pneus, vasos e recipientes, para não dar chance ao mosquito.",
+      "texto": [
+        "A Prefeitura de Rio Preto reforçou nesta segunda-feira (30) a campanha contra a dengue. O recado: quem já teve a doença pode ter de novo, e a segunda infecção pode ser mais grave.",
+        "A orientação é eliminar todos os focos de água parada, como pneus, vasos de plantas, garrafas e calhas. Com o calor e as chuvas do fim de novembro, o mosquito Aedes aegypti se reproduz mais rápido."
+      ],
+      "fonte": "Prefeitura de Rio Preto (@prefriopreto)",
+      "link": "https://www.instagram.com/prefriopreto/",
+      "imagem": "",
+      "foto": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/Aedes_aegypti_CDC-Gathany.jpg/960px-Aedes_aegypti_CDC-Gathany.jpg",
+      "credito_foto": "Imagem ilustrativa: mosquito Aedes aegypti. James Gathany / CDC, domínio público"
+    },
+    {
+      "id": "2026-11-30-abacaxi-produtores-margem",
+      "data": "2026-11-30",
+      "editoria": "ECONOMIA",
+      "titulo": "Abacaxi chega a R$ 16 no mercado, mas produtor da região recebe até R$ 2,50 o quilo",
+      "resumo": "Agricultores do noroeste paulista, maior polo produtor de abacaxi de São Paulo, reclamam da margem baixa no fim de novembro.",
+      "texto": [
+        "Produtores de abacaxi do noroeste paulista, o maior polo da fruta no estado, reclamam da margem de lucro. No fim de novembro, o abacaxi chega a custar R$ 16 nos mercados, enquanto o agricultor vende o quilo por até R$ 2,50 na roça, segundo reportagem do Nosso Campo, da TV TEM/g1."
+      ],
+      "fonte": "g1 / Nosso Campo",
+      "link": "https://g1.globo.com/sp/sao-jose-do-rio-preto-aracatuba/",
+      "imagem": "",
+      "foto": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Pineapple_and_cross_section.jpg/960px-Pineapple_and_cross_section.jpg",
+      "credito_foto": "Imagem ilustrativa: abacaxi. Ivar Leidus / Wikimedia Commons, CC BY-SA 4.0"
+    },
+    {
+      "id": "2026-11-29-prefeitura-anuncia-50-milhoes-para-a-saude",
+      "data": "2026-11-29",
+      "editoria": "CIDADE",
+      "titulo": "Prefeitura anuncia R$ 50 milhões para a saúde de Rio Preto",
+      "resumo": "O pacote prevê novas unidades e reformas, equipamentos, reforço na frota de veículos e uma unidade odontológica móvel.",
+      "texto": [
+        "A Prefeitura de Rio Preto anunciou um investimento de R$ 50 milhões na rede municipal de saúde.",
+        "Segundo a divulgação oficial, o dinheiro vai para novas unidades e reformas, para a modernização dos espaços e a compra de equipamentos, para o reforço da frota de veículos e para uma unidade odontológica móvel.",
+        "A divulgação não trouxe o cronograma das obras nem a lista completa das unidades. Nos comentários, moradores perguntaram em quais bairros ficam as novas unidades e pediram mais atendimento na zona norte. O Rio Preto Informa vai acompanhar o detalhamento."
+      ],
+      "fonte": "Prefeitura de Rio Preto (@prefriopreto)",
+      "link": "https://www.instagram.com/p/DgSMrw2xhsV/",
+      "imagem": "",
+      "foto": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4f/OS_UBS_Eldorado._Marcos_Morelli_SMCS._17-10-2023_%2853264883477%29.jpg/960px-OS_UBS_Eldorado._Marcos_Morelli_SMCS._17-10-2023_%2853264883477%29.jpg",
+      "credito_foto": "Imagem ilustrativa: vista aérea do bairro Eldorado, em Rio Preto. Marcos Morelli / Prefeitura de Rio Preto, CC BY 2.0"
+    },
+    {
+      "id": "2026-11-28-palmeiras-e-tetracampeao-da-libertadores",
+      "data": "2026-11-28",
+      "editoria": "FUTEBOL-BRASIL",
+      "titulo": "Palmeiras vence o Estudiantes por 1 a 0 e é tetracampeão da Libertadores",
+      "resumo": "Ramón Sosa marcou aos 7 minutos do segundo tempo, em Montevidéu. É o quarto título continental do Palmeiras, que iguala o Flamengo como maior campeão brasileiro da competição.",
+      "texto": [
+        "O Palmeiras é tetracampeão da Copa Libertadores. Neste sábado (28), no Estádio Centenário, em Montevidéu, o time de Abel Ferreira venceu o Estudiantes, da Argentina, por 1 a 0.",
+        "O gol saiu aos 7 minutos do segundo tempo: Jhon Arias ajeitou de cabeça e Ramón Sosa marcou.",
+        "Com a conquista, o Palmeiras chega a quatro títulos da Libertadores e iguala o Flamengo como o clube brasileiro com mais taças da competição."
+      ],
+      "fonte": "Jovem Pan e A Gazeta",
+      "link": "https://jovempan.com.br/esportes/futebol/campeao-palmeiras-vence-o-estudiantes-e-leva-a-libertadores-28-11-2026/",
+      "imagem": "",
+      "foto": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/Estadio_Centenario_%28vista_a%C3%A9rea%29.jpg/1280px-Estadio_Centenario_%28vista_a%C3%A9rea%29.jpg",
+      "credito_foto": "Estádio Centenário, em Montevidéu, palco da final: Marcelo Campi / Wikimedia Commons, CC BY-SA 2.0"
+    },
+    {
+      "id": "2026-11-28-rio-preto-sera-sede-da-copinha-2027",
+      "data": "2026-11-28",
+      "editoria": "ESPORTE",
+      "titulo": "Copinha 2027: Teixeirão recebe o grupo do América a partir de 2 de janeiro",
+      "resumo": "Rio Preto é uma das 28 sedes da 57ª Copa São Paulo de Futebol Júnior. O Grupo 3 joga no Teixeirão, com América, Grêmio, Araucária-PR e Athletic-MG, em seis partidas da primeira fase.",
+      "texto": [
+        "Rio Preto vai receber jogos da 57ª Copa São Paulo de Futebol Júnior, a Copinha, que será disputada de 2 a 25 de janeiro de 2027 em 28 cidades paulistas.",
+        "A cidade é sede do Grupo 3, formado por América, Grêmio, Araucária (PR) e Athletic (MG). Serão seis partidas da primeira fase, todas no Estádio Benedito Teixeira, o Teixeirão.",
+        "A Secretaria Municipal de Esportes e Lazer coordena a estrutura local, com ônibus para as delegações, água e gelo para as equipes. A comissão da sede foi formalizada por portaria assinada em 24 de novembro.",
+        "As datas e horários de cada jogo ainda dependem da tabela oficial da Federação Paulista de Futebol."
+      ],
+      "fonte": "Prefeitura de São José do Rio Preto",
+      "link": "https://www.riopreto.sp.gov.br/noticias/rio-preto-tera-sede-da-copinha-com-apoio-da-secretaria-de-esportes",
+      "imagem": "",
+      "foto": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0f/Patinhas_esteve_aqui_-_Estadio_Texeir%C3%A3o_7_-_panoramio.jpg/1280px-Patinhas_esteve_aqui_-_Estadio_Texeir%C3%A3o_7_-_panoramio.jpg",
+      "credito_foto": "Estádio Benedito Teixeira, o Teixeirão. Renato Patinhas / Wikimedia Commons, CC BY 3.0"
+    },
+    {
+      "id": "2026-11-28-procon-acha-diferenca-de-41-no-preco-de-sanduicheira",
+      "data": "2026-11-28",
+      "editoria": "SERVIÇO",
+      "titulo": "Black Friday: Procon de Rio Preto acha até 41% de diferença no preço do mesmo produto",
+      "resumo": "Pesquisa em cinco grandes lojas encontrou sanduicheira de R$ 99,90 a R$ 169,90 e air fryer de R$ 229 a R$ 369. O ar-condicionado teve R$ 700 de diferença.",
+      "texto": [
+        "O Procon Municipal de Rio Preto pesquisou o preço de 11 produtos em cinco grandes redes desde 11 de setembro, com a última coleta feita na própria Black Friday, nesta sexta-feira (27).",
+        "A maior diferença percentual foi numa sanduicheira elétrica: de R$ 99,90 a R$ 169,90, ou 41,2%. Uma air fryer de 4 litros variou 37,9%, de R$ 229 a R$ 369.",
+        "Em valor, o destaque foi um ar-condicionado de 12 mil BTUs, encontrado de R$ 2.199 a R$ 2.899, R$ 700 de diferença.",
+        "Os números são prévios. O Procon vai publicar um balanço para verificar se houve a prática da \"metade do dobro\", quando o preço sobe antes da data para depois aparecer com desconto. A dica é comparar antes de fechar a compra."
+      ],
+      "fonte": "Procon / Prefeitura de São José do Rio Preto",
+      "link": "https://www.riopreto.sp.gov.br/noticias/procon-encontra-diferenca-de-ate-41-no-preco-de-sanduicheira",
+      "imagem": "",
+      "foto": "https://upload.wikimedia.org/wikipedia/commons/6/64/200_Brazil_real_Second_Obverse.jpg",
+      "credito_foto": "Imagem ilustrativa: cédula de R$ 200, Banco Central do Brasil / Wikimedia Commons, domínio público"
+    },
+    {
+      "id": "2026-11-28-novo-olhar-fecha-2026-com-728-oculos-doados",
+      "data": "2026-11-28",
+      "editoria": "CIDADE",
+      "titulo": "Campanha Novo Olhar fecha 2026 com 728 óculos de grau doados em Rio Preto",
+      "resumo": "Fundo Social entregou mais 100 óculos gratuitos nesta sexta (27) a pacientes encaminhados pela rede municipal de saúde.",
+      "texto": [
+        "O Fundo Social de Solidariedade de Rio Preto fez nesta sexta-feira (27) a sexta e última entrega do ano da Campanha Novo Olhar: 100 óculos de grau gratuitos.",
+        "Com isso, a campanha chegou a 728 óculos entregues em 2026. Os beneficiados são pessoas encaminhadas pela rede municipal de saúde, que passam pela triagem, escolhem a armação e retiram os óculos no próprio programa."
+      ],
+      "fonte": "Fundo Social / Prefeitura de São José do Rio Preto",
+      "link": "https://www.riopreto.sp.gov.br/noticias/novo-olhar-encerra-2026-com-728-oculos-doados",
+      "imagem": "",
+      "foto": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/RicardoBoni_Represa_S.J._do_Rio_Preto_SP_%2840869213511%29.jpg/960px-RicardoBoni_Represa_S.J._do_Rio_Preto_SP_%2840869213511%29.jpg",
+      "credito_foto": "Imagem ilustrativa: Parque da Represa, Rio Preto. Ricardo Boni / MTur, via Wikimedia Commons"
+    },
+    {
+      "id": "2026-11-28-defesa-civil-plano-de-contingencia-chuvas",
+      "data": "2026-11-28",
+      "editoria": "CIDADE",
+      "destaque": true,
+      "titulo": "Com alerta de chuva forte, Rio Preto apresenta novo plano contra enchentes no dia 3",
+      "resumo": "A Defesa Civil terminou a nova versão do Plano Municipal de Contingência, que organiza a resposta a chuvas intensas e estiagem. O texto será apresentado em audiência pública na Câmara, na quinta-feira (3), às 9h. Neste domingo (29), a cidade está em alerta laranja do Inmet para até 100 mm de chuva.",
+      "texto": [
+        "A Prefeitura de Rio Preto, pela Coordenadoria Municipal de Proteção e Defesa Civil (Compdec), preparou uma nova versão do Plano Municipal de Contingência (Plancon), o documento que diz o que cada órgão faz antes, durante e depois de um desastre.",
+        "O plano trata de prevenção, preparação, resposta e recuperação, e prevê ações conjuntas entre secretarias, órgãos estaduais e federais, concessionárias e moradores. Segundo a Prefeitura, a cidade tem vulnerabilidade altíssima a chuvas intensas entre novembro e março e enfrenta estiagem entre junho e outubro.",
+        "A minuta será apresentada em audiência pública na quinta-feira, 3 de dezembro, às 9h, na Câmara Municipal. Depois ainda recebe contribuições e passa por validação antes de ser aprovada. A audiência é aberta: é a hora de o morador de bairro que sofre com alagamento levar o problema.",
+        "O assunto chega em semana de alerta: o Inmet colocou Rio Preto e região em alerta laranja para domingo (29), com previsão de 50 a 100 mm de chuva em um dia. Em emergência, ligue 199 (Defesa Civil) ou 193 (Bombeiros)."
+      ],
+      "fonte": "Prefeitura de Rio Preto",
+      "link": "https://www.riopreto.sp.gov.br/noticias/defesa-civil-prepara-rio-preto-para-enfrentar-eventos-extremos",
+      "imagem": "",
+      "foto": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/41/Ponte_do_Parque_da_Represa_de_S%C3%A3o_Jos%C3%A9_do_Rio_Preto_-_panoramio.jpg/960px-Ponte_do_Parque_da_Represa_de_S%C3%A3o_Jos%C3%A9_do_Rio_Preto_-_panoramio.jpg",
+      "credito_foto": "Imagem ilustrativa: Represa Municipal e o Centro de Rio Preto. xuito / Wikimedia Commons, CC BY-SA 3.0"
+    },
+    {
+      "id": "2026-11-28-philadelpho-interditada-corrida",
+      "data": "2026-11-28",
+      "editoria": "TRÂNSITO",
+      "titulo": "Avenida Philadelpho fica fechada das 15h deste sábado até as 11h de domingo para corrida",
+      "resumo": "Trecho da Avenida Philadelpho Manoel Gouveia Neto, entre as ruas Bela Vista e Francisco Larosa Sobrinho, fica interditado para a montagem de uma corrida de rua. A prova, de 3, 5 e 10 km, larga às 7h de domingo (29).",
+      "texto": [
+        "A Avenida Philadelpho Manoel Gouveia Neto fica totalmente interditada entre as ruas Bela Vista e Francisco Larosa Sobrinho das 15h deste sábado (28) até as 11h de domingo (29), para a montagem e a desmontagem de uma corrida de rua.",
+        "Quem segue no sentido bairro deve desviar pelas ruas Bela Vista, Totó Duarte e Francisco Larosa Sobrinho.",
+        "A prova tem percursos de 3, 5 e 10 km, com largada às 7h de domingo e chegada na própria Philadelpho. Durante a corrida há bloqueios rápidos: das 7h às 7h10 (Philadelpho, entre a Rua Francisco Larosa Sobrinho e a Av. Solon da Silva Varginha), das 7h às 7h50 (Av. Maria da Silva Doria, entre a Av. Danilo Galeazzi e a Philadelpho), das 7h às 8h20 (Philadelpho, entre a Maria da Silva Doria e a Av. Dr. Antônio Marques dos Santos), das 7h às 8h40 (Philadelpho, entre as ruas Dr. José Bignardi e General Glicério) e das 7h às 9h (Philadelpho, entre a General Glicério e a Bela Vista).",
+        "Atenção: domingo também tem alerta laranja de chuva forte do Inmet."
+      ],
+      "fonte": "Prefeitura de Rio Preto",
+      "link": "https://www.riopreto.sp.gov.br/noticias/avenida-philadelpho-tem-interdicao-para-corrida-no-sabado-e-no-domingo",
+      "imagem": "",
+      "foto": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d3/RicardoBoni_Represa_S.J._do_Rio_Preto_SP_%2840827964152%29.jpg/960px-RicardoBoni_Represa_S.J._do_Rio_Preto_SP_%2840827964152%29.jpg",
+      "credito_foto": "Imagem ilustrativa: Represa Municipal de Rio Preto. Ricardo Boni / MTur, via Wikimedia Commons"
+    },
+    {
+      "id": "2026-11-28-engenheiro-schmitt-99-anos",
+      "data": "2026-11-28",
+      "editoria": "LAZER",
+      "evento": {
+        "data": "2026-11-28",
+        "hora": "18h30",
+        "local": "Engenheiro Schmitt"
+      },
+      "titulo": "Engenheiro Schmitt faz 99 anos hoje com bolo, missa e baile dos anos 80",
+      "resumo": "O distrito de Engenheiro Schmitt comemora 99 anos neste sábado (28), com corte de bolo às 18h30, missa às 19h30 e o Baile dos Anos 80 das 19h às 23h, no Salão Comunitário.",
+      "texto": [
+        "O distrito de Engenheiro Schmitt completa 99 anos neste sábado (28) e abre a contagem para o centenário, em 2027.",
+        "A programação começa às 18h30, com o corte do bolo. Às 19h30 tem missa na Igreja Santa Apolônia, e das 19h às 23h acontece o Baile dos Anos 80 no Salão Comunitário (Rua Voluntários da Pátria, 341).",
+        "O distrito tem cerca de 31 mil moradores, segundo o Censo 2022, e nasceu em torno da estação ferroviária inaugurada em 1912."
+      ],
+      "fonte": "Prefeitura de Rio Preto",
+      "link": "https://www.riopreto.sp.gov.br/noticias/engenheiro-schmitt-celebra-99-anos-neste-sabado",
+      "imagem": "",
+      "foto": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/RicardoBoni_Represa_S.J._do_Rio_Preto_SP_%2840869213511%29.jpg/960px-RicardoBoni_Represa_S.J._do_Rio_Preto_SP_%2840869213511%29.jpg",
+      "credito_foto": "Imagem ilustrativa: Parque da Represa, Rio Preto. Ricardo Boni / MTur, via Wikimedia Commons"
+    },
+    {
+      "id": "2026-11-27-inmet-alerta-laranja-chuva-rio-preto-domingo",
+      "data": "2026-11-27",
+      "editoria": "TEMPO",
+      "titulo": "Inmet põe Rio Preto em alerta laranja: domingo pode ter até 100 mm de chuva",
+      "resumo": "O Instituto Nacional de Meteorologia emitiu alerta laranja (perigo) de chuva acumulada para São José do Rio Preto e região, válido durante todo o domingo (29). A previsão é de 50 a 100 milímetros em um dia, com risco de alagamentos.",
+      "texto": [
+        "O Instituto Nacional de Meteorologia (Inmet) colocou São José do Rio Preto e cidades da região em alerta laranja, de perigo, para chuva acumulada. O aviso vale para o domingo (29), da 0h às 23h59.",
+        "A previsão é de 50 a 100 milímetros de chuva em um único dia. Segundo o Inmet, há risco de alagamentos, de deslizamentos de encostas e de transbordamento de córregos e rios, principalmente nas áreas urbanas mais baixas.",
+        "Nesta sexta-feira (27), a cidade já estava sob alertas amarelos do Inmet para chuva de até 50 mm por dia e ventos de até 60 km/h, com possibilidade de granizo.",
+        "Dicas: evite atravessar ruas alagadas, não se abrigue debaixo de árvores e tire os aparelhos da tomada durante raios. Em emergência, ligue para a Defesa Civil (199) ou para o Corpo de Bombeiros (193)."
+      ],
+      "fonte": "Inmet (via O Tempo)",
+      "link": "https://www.otempo.com.br/tempo/2026/11/27/ate-100-mm-de-chuva-em-um-dia-alerta-laranja-do-inmet-para-alagamentos-em-sao-jose-do-rio-preto-e-regiao",
+      "imagem": "",
+      "foto": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/41/Ponte_do_Parque_da_Represa_de_S%C3%A3o_Jos%C3%A9_do_Rio_Preto_-_panoramio.jpg/960px-Ponte_do_Parque_da_Represa_de_S%C3%A3o_Jos%C3%A9_do_Rio_Preto_-_panoramio.jpg",
+      "credito_foto": "Imagem ilustrativa: Represa Municipal e o Centro de Rio Preto. xuito / Wikimedia Commons, CC BY-SA 3.0"
+    },
+    {
+      "id": "2026-11-26-rio-preto-tem-835-vagas-de-emprego",
+      "data": "2026-11-26",
+      "editoria": "EMPREGO",
+      "titulo": "Rio Preto tem 835 vagas de emprego abertas; atendente lidera a lista",
+      "resumo": "O serviço gratuito de intermediação de mão de obra da Prefeitura tinha 835 vagas abertas em São José do Rio Preto nesta quinta-feira (26). A candidatura é gratuita, pela internet ou em quatro postos de atendimento.",
+      "texto": [
+        "São José do Rio Preto tinha 835 vagas de emprego abertas nesta quinta-feira (26), segundo o serviço gratuito de intermediação de mão de obra da Prefeitura.",
+        "As funções com mais vagas são atendente (54), auxiliar de produção (49), auxiliar de loja (45), jovem aprendiz (41), auxiliar de limpeza (36), auxiliar de logística (30), operador de caixa (30), vendedor (28), auxiliar agropecuário (24) e auxiliar de expedição (15).",
+        "A candidatura é gratuita e pode ser feita pela internet. O atendimento presencial é no Poupatempo (Rua Antônio de Godoy, 3033, Centro, das 9h às 17h), no Ganha Tempo Cidadão (Av. Alfredo Antônio de Oliveira, 2077, Jardim Planalto, das 10h às 19h), na Secretaria do Trabalho e Emprego (Rua Pedro Amaral, 1282, Parque Industrial, das 8h às 17h) e na Subprefeitura de Engenheiro Schmitt (Rua Voluntários da Pátria, 350, das 9h às 15h).",
+        "Informações pelo telefone (17) 3211-4950 ou pelo WhatsApp (17) 99739-8710."
+      ],
+      "fonte": "Prefeitura de Rio Preto (via RBTV)",
+      "link": "https://rbtv.com.br/noticia/35855/vagas-de-emprego-em-rio-preto-nesta-quinta-feira-26-de-novembro",
+      "imagem": "",
+      "foto": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/99/Carteiradetrabalho.jpg/1280px-Carteiradetrabalho.jpg",
+      "credito_foto": "Imagem ilustrativa: carteira de trabalho, Marcello Casal Jr. / Agência Brasil, CC BY 3.0 BR"
+    },
+    {
+      "id": "2026-11-27-mirassol-volta-ao-z4-a-duas-rodadas-do-fim",
+      "data": "2026-11-27",
+      "editoria": "FUTEBOL",
+      "titulo": "Mirassol perde para o Fluminense e volta ao Z4 a duas rodadas do fim",
+      "resumo": "O vizinho Mirassol perdeu por 1 a 0 para o Fluminense e voltou à zona de rebaixamento do Brasileirão. Faltam duas rodadas, e o time ainda enfrenta o Grêmio, fora de casa.",
+      "texto": [
+        "O Mirassol, time da cidade vizinha e o mais forte da região, perdeu por 1 a 0 para o Fluminense e voltou à zona de rebaixamento do Campeonato Brasileiro.",
+        "Faltam duas rodadas para o fim da competição. Segundo o cálculo de probabilidades do ge, o risco de queda do Mirassol é de 43,27%.",
+        "Um dos jogos que restam é contra o Grêmio, em Porto Alegre, adversário que também luta para escapar do rebaixamento."
+      ],
+      "fonte": "TV Sim Brasil, com dados do ge",
+      "link": "https://tvsimbrasil.com.br/brasil/esportes/noticia/2026/11/27/cinco-times-fuga-rebaixamento-reta-final-brasileirao",
+      "imagem": "",
+      "foto": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/Maracan%C3%A3_stadium.jpg/1280px-Maracan%C3%A3_stadium.jpg",
+      "credito_foto": "Imagem ilustrativa: estádio de futebol, Leandro Neumann Ciuffo / Wikimedia Commons, CC BY 2.0"
+    },
+    {
+      "id": "2026-11-27-expectativa-de-vida-do-brasileiro-sobe-para-76-9-anos-diz-ib",
+      "data": "2026-11-27",
+      "editoria": "BRASIL",
+      "titulo": "Expectativa de vida do brasileiro sobe para 76,9 anos, diz IBGE",
+      "resumo": "A expectativa de vida ao nascer no Brasil chegou a 76,9 anos em 2025, segundo o IBGE, acima dos 76,6 anos registrados em 2024. A tabela completa, com a expectativa para todas as idades, foi publicada no Diário Oficial da União nesta sexta-feira (27).",
+      "texto": [
+        "A expectativa de vida ao nascer no Brasil chegou a 76,9 anos em 2025, segundo o IBGE, acima dos 76,6 anos registrados em 2024. A tabela completa, com a expectativa para todas as idades, foi publicada no Diário Oficial da União nesta sexta-feira (27).",
+        "Pelos dados, quem tem 18 anos pode viver, em média, mais 60,3 anos, chegando aos 78,3. Já quem tem 65 anos pode viver mais 18,9 anos, até os 83,9."
+      ],
+      "fonte": "IBGE, via Tribuna Rio Preto",
+      "link": "https://www.tribunaribeirao.com.br/expectativa-de-vida-no-brasil-sobe-para-769-anos-diz-ibge/",
+      "imagem": "",
+      "foto": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/41/Ponte_do_Parque_da_Represa_de_S%C3%A3o_Jos%C3%A9_do_Rio_Preto_-_panoramio.jpg/960px-Ponte_do_Parque_da_Represa_de_S%C3%A3o_Jos%C3%A9_do_Rio_Preto_-_panoramio.jpg",
+      "credito_foto": "Imagem ilustrativa: Represa Municipal e o Centro de Rio Preto. xuito / Wikimedia Commons, CC BY-SA 3.0"
+    },
+    {
+      "id": "2026-11-27-palmeiras-corre-para-ter-murilo-e-piquerez-na-final-da-liber",
+      "data": "2026-11-27",
+      "editoria": "FUTEBOL-BRASIL",
+      "titulo": "Palmeiras corre para ter Murilo e Piquerez na final da Libertadores",
+      "resumo": "Já em Montevidéu, o Palmeiras trata o zagueiro Murilo e o lateral Piquerez como dúvidas para a final da Libertadores contra o Estudiantes, neste sábado (28), às 17h, no Estádio Centenário. Os dois se recuperam de lesões musculares e estão na fase de transição física; Murilo, que começou o tratamento antes, tem mais chance de jogar.",
+      "texto": [
+        "Já em Montevidéu, o Palmeiras trata o zagueiro Murilo e o lateral Piquerez como dúvidas para a final da Libertadores contra o Estudiantes, neste sábado (28), às 17h, no Estádio Centenário. Os dois se recuperam de lesões musculares e estão na fase de transição física; Murilo, que começou o tratamento antes, tem mais chance de jogar.",
+        "Se Piquerez não tiver condições, Arthur deve assumir a lateral esquerda. No meio e no ataque, Marlon Freitas, Evangelista e Andreas Pereira disputam duas vagas, e Vitor Roque e Mauricio brigam por outra. O jogo tem transmissão da Globo e da ESPN."
+      ],
+      "fonte": "Tribuna Rio Preto",
+      "link": "https://www.tribunaribeirao.com.br/ja-no-uruguai-palmeiras-corre-contra-o-tempo-para-ter-murilo-e-piquerez-na-final/",
+      "imagem": "",
+      "foto": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/Estadio_Centenario_%28vista_a%C3%A9rea%29.jpg/1280px-Estadio_Centenario_%28vista_a%C3%A9rea%29.jpg",
+      "credito_foto": "Estádio Centenário: Marcelo Campi / Wikimedia Commons, CC BY-SA 2.0"
+    },
+    {
+      "id": "2026-11-27-rompimento-de-cabos-deixa-sistemas-do-estado-instaveis-deleg",
+      "data": "2026-11-27",
+      "editoria": "ESTADO",
+      "titulo": "Rompimento de cabos deixa sistemas do Estado instáveis; delegacias e Poupatempo podem ser afetados",
+      "resumo": "Dois cabos de fibra óptica foram rompidos durante uma obra em Taboão da Serra, na Grande São Paulo, na manhã desta sexta-feira (27), e deixaram instáveis os sistemas da Prodesp, a empresa de processamento de dados do governo paulista. A falha atingiu serviços de segurança pública em todo o Estado, e delegacias tiveram dificuldade para registrar boletins de ocorrência.",
+      "texto": [
+        "Dois cabos de fibra óptica foram rompidos durante uma obra em Taboão da Serra, na Grande São Paulo, na manhã desta sexta-feira (27), e deixaram instáveis os sistemas da Prodesp, a empresa de processamento de dados do governo paulista. A falha atingiu serviços de segurança pública em todo o Estado, e delegacias tiveram dificuldade para registrar boletins de ocorrência.",
+        "A Polícia Civil acionou planos de contingência. A instabilidade também pode afetar sistemas de saúde e educação, portais do governo, o Detran-SP e o Poupatempo. A Prodesp informou que trabalha com a empresa fornecedora para restabelecer a conexão. Quem precisa desses serviços hoje pode encontrar lentidão."
+      ],
+      "fonte": "Tribuna Rio Preto",
+      "link": "https://www.tribunaribeirao.com.br/rompimento-de-cabos-afeta-servicos-de-seguranca/",
+      "imagem": "",
+      "foto": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/Pal%C3%A1cio_dos_Bandeirantes_2018_052.jpg/1280px-Pal%C3%A1cio_dos_Bandeirantes_2018_052.jpg",
+      "credito_foto": "Imagem ilustrativa: Palácio dos Bandeirantes / Wikimedia Commons"
+    },
+    {
+      "id": "2026-11-27-palmeiras-decide-a-libertadores-neste-sabado-as-17h-contra-o",
+      "data": "2026-11-27",
+      "editoria": "FUTEBOL-BRASIL",
+      "titulo": "Palmeiras decide a Libertadores neste sábado, às 17h, contra o Estudiantes",
+      "resumo": "O Palmeiras enfrenta o Estudiantes, da Argentina, na final da Copa Libertadores neste sábado (28), às 17h (horário de Brasília), no Estádio Centenário, em Montevidéu, no Uruguai. A decisão é em jogo único.",
+      "texto": [
+        "O Palmeiras enfrenta o Estudiantes, da Argentina, na final da Copa Libertadores neste sábado (28), às 17h (horário de Brasília), no Estádio Centenário, em Montevidéu, no Uruguai. A decisão é em jogo único.",
+        "A final tem transmissão da TV Globo, na TV aberta, e da ESPN, na TV fechada, além do Disney+ e do Paramount+."
+      ],
+      "fonte": "Conmebol, via Trivela e DGABC",
+      "link": "https://trivela.com.br/onde-assistir/palpite-escalacoes-palmeiras-x-estudiantes-28-11-2026/",
+      "imagem": "",
+      "foto": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/Estadio_Centenario_%28vista_a%C3%A9rea%29.jpg/1280px-Estadio_Centenario_%28vista_a%C3%A9rea%29.jpg",
+      "credito_foto": "Estádio Centenário, em Montevidéu: Marcelo Campi / Wikimedia Commons, CC BY-SA 2.0"
+    },
+    {
+      "id": "2026-11-26-anvisa-manda-apreender-tirzepatida-e-retatrutida-sem-registr",
+      "data": "2026-11-26",
+      "editoria": "BRASIL",
+      "titulo": "Anvisa manda apreender tirzepatida e retatrutida sem registro",
+      "resumo": "A Anvisa determinou a apreensão dos produtos TZ Gold (tirzepatida 20 mg/0,6 mL), Retatrutide (Ayus Genetics, 20 mg/1 mL) e GHK-CU (Ayus Genetics, 100 mg). A resolução saiu no Diário Oficial da União na quinta-feira (26). Segundo a agência, eles não têm registro, são feitos por empresa não identificada e não podem ser importados, vendidos, distribuídos, divulgados nem usados.",
+      "texto": [
+        "A Anvisa determinou a apreensão dos produtos TZ Gold (tirzepatida 20 mg/0,6 mL), Retatrutide (Ayus Genetics, 20 mg/1 mL) e GHK-CU (Ayus Genetics, 100 mg). A resolução saiu no Diário Oficial da União na quinta-feira (26). Segundo a agência, eles não têm registro, são feitos por empresa não identificada e não podem ser importados, vendidos, distribuídos, divulgados nem usados.",
+        "A tirzepatida é o princípio ativo do Mounjaro, uma das canetas usadas para emagrecer. A retatrutida ainda é experimental e não teve registro pedido em nenhuma agência reguladora. A fiscalização vale para pessoas, empresas e veículos que vendam ou divulguem esses produtos."
+      ],
+      "fonte": "Revide",
+      "link": "https://www.revide.com.br/noticias/brasil/anvisa-proibe-tirzepatida-e-retatrutida-sem-registro/",
+      "imagem": "",
+      "foto": "https://upload.wikimedia.org/wikipedia/commons/c/c2/Logotipo_da_Anvisa.jpg",
+      "credito_foto": "Logotipo da Anvisa / Wikimedia Commons"
+    },
+    {
+      "id": "2026-11-26-ccj-do-senado-aprova-fim-da-fianca-para-quem-mata-no-transit",
+      "data": "2026-11-26",
+      "editoria": "BRASIL",
+      "titulo": "CCJ do Senado aprova fim da fiança para quem mata no trânsito embriagado",
+      "resumo": "A Comissão de Constituição e Justiça do Senado aprovou na quarta-feira (25) o projeto que acaba com a fiança para motoristas que cometerem homicídio culposo no trânsito sob efeito de álcool. O texto também prevê prisão em flagrante para condutores envolvidos em acidentes com morte, mesmo quando prestarem socorro, e exame toxicológico.",
+      "texto": [
+        "A Comissão de Constituição e Justiça do Senado aprovou na quarta-feira (25) o projeto que acaba com a fiança para motoristas que cometerem homicídio culposo no trânsito sob efeito de álcool. O texto também prevê prisão em flagrante para condutores envolvidos em acidentes com morte, mesmo quando prestarem socorro, e exame toxicológico.",
+        "O PL 1.229/2024, do senador Fabiano Contarato (PT-ES), foi aprovado em caráter terminativo e segue para a Câmara se não houver recurso para o plenário. As mudanças ainda não valem: dependem da Câmara e da sanção presidencial."
+      ],
+      "fonte": "ACidade ON",
+      "link": "https://www.acidadeon.com/ribeiraopreto/politica/senado-aprova-fim-da-fianca-para-casos-de-morte-no-transito-por-embriaguez-entenda/",
+      "imagem": "",
+      "foto": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/94/Imagens_de_Bras%C3%ADlia_-_Fachada_do_Pal%C3%A1cio_do_Congresso_Nacional_%2853457492293%29.jpg/1280px-Imagens_de_Bras%C3%ADlia_-_Fachada_do_Pal%C3%A1cio_do_Congresso_Nacional_%2853457492293%29.jpg",
+      "credito_foto": "Congresso Nacional: Agência Senado / Wikimedia Commons, CC BY 2.0"
+    },
+    {
+      "id": "2026-11-26-bolsa-dispara-6-e-dolar-cai-a-r-5-74-com-trabuco-a-caminho-d",
+      "data": "2026-11-26",
+      "editoria": "BRASIL",
+      "titulo": "Bolsa dispara 6% e dólar cai a R$ 5,74 com Trabuco a caminho da Fazenda",
+      "resumo": "O Ibovespa fechou esta quinta-feira (26) aos 176.799 pontos, alta de 6,07%, a maior em um dia desde o primeiro turno das eleições, em 5 de outubro. O dólar comercial caiu 1,25% e terminou cotado a R$ 5,744, o menor valor desde 13 de novembro e a quarta queda seguida.",
+      "texto": [
+        "O Ibovespa fechou esta quinta-feira (26) aos 176.799 pontos, alta de 6,07%, a maior em um dia desde o primeiro turno das eleições, em 5 de outubro. O dólar comercial caiu 1,25% e terminou cotado a R$ 5,744, o menor valor desde 13 de novembro e a quarta queda seguida.",
+        "O mercado reagiu à expectativa de Luiz Carlos Trabuco no Ministério da Fazenda e à prévia da inflação de novembro (IPCA-15), que subiu 0,22%, abaixo do esperado. No ano, a Bolsa acumula alta de 9,73%."
+      ],
+      "fonte": "Agência Brasil",
+      "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/bolsa-sobe-6-e-tem-maior-alta-desde-o-1o-turno-dolar-cai-r-574",
+      "imagem": "",
+      "foto": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b8/Sao_Paulo_Stock_Exchange.jpg/1280px-Sao_Paulo_Stock_Exchange.jpg",
+      "credito_foto": "Imagem ilustrativa: antigo pregão da Bovespa, Rafael Matsunaga / Wikimedia Commons, CC BY 2.0"
+    },
+    {
+      "id": "2026-11-26-trabuco-aceita-convite-de-lula-e-vai-comandar-a-fazenda-no-p",
+      "data": "2026-11-26",
+      "editoria": "BRASIL",
+      "titulo": "Trabuco aceita convite de Lula e vai comandar a Fazenda no próximo mandato",
+      "resumo": "O Palácio do Planalto confirmou que o banqueiro Luiz Carlos Trabuco Cappi, de 75 anos, aceitou o convite do presidente Lula para ser ministro da Fazenda no próximo mandato. O acerto saiu numa reunião nesta quinta-feira (26), no Palácio da Alvorada, com a presença do atual ministro da Fazenda, Dario Durigan, e do ministro do Planejamento, Bruno Moretti.",
+      "texto": [
+        "O Palácio do Planalto confirmou que o banqueiro Luiz Carlos Trabuco Cappi, de 75 anos, aceitou o convite do presidente Lula para ser ministro da Fazenda no próximo mandato. O acerto saiu numa reunião nesta quinta-feira (26), no Palácio da Alvorada, com a presença do atual ministro da Fazenda, Dario Durigan, e do ministro do Planejamento, Bruno Moretti.",
+        "Trabuco preside o Conselho de Administração do Bradesco e integra o Conselhão do governo. Em 2014 ele já tinha sido convidado para a Fazenda, no governo Dilma, mas recusou o cargo."
+      ],
+      "fonte": "Agência Brasil",
+      "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/trabuco-aceita-convite-de-lula-para-comandar-fazenda-diz-planalto",
+      "imagem": "",
+      "foto": "https://upload.wikimedia.org/wikipedia/commons/5/54/Luiz_Carlos_Trabuco_Cappi.jpg",
+      "credito_foto": "Foto de arquivo: Luiz Carlos Trabuco, Bradesco / Wikimedia Commons, CC BY-SA 3.0"
+    },
+    {
+      "id": "2026-11-26-sp-paga-auxilio-aluguel-de-r-500-a-mulheres-vitimas-de-viole",
+      "data": "2026-11-26",
+      "editoria": "ESTADO",
+      "titulo": "SP paga auxílio-aluguel de R$ 500 a mulheres vítimas de violência doméstica",
+      "resumo": "O Governo de São Paulo informou que o auxílio-aluguel para mulheres vítimas de violência doméstica, lançado em fevereiro de 2025, já atendeu 11,3 mil mulheres, com R$ 39,5 milhões investidos. O benefício é de R$ 500 por mês, por seis meses, prorrogáveis por mais seis após avaliação da assistência social. Para ter direito, é preciso ter medida protetiva expedida pela Justiça, morar no Estado, comprovar vulnerabilidade social e ter renda familiar de até dois salários mínimos. O cadastro é feito pela assistência social do município que aderiu ao programa; quem mora em cidade que não aderiu pode procurar a SEDS pelo e-mail auxiliomulher.seds@sp.gov.br.",
+      "texto": [
+        "O Governo de São Paulo informou que o auxílio-aluguel para mulheres vítimas de violência doméstica, lançado em fevereiro de 2025, já atendeu 11,3 mil mulheres, com R$ 39,5 milhões investidos. O benefício é de R$ 500 por mês, por seis meses, prorrogáveis por mais seis após avaliação da assistência social. Para ter direito, é preciso ter medida protetiva expedida pela Justiça, morar no Estado, comprovar vulnerabilidade social e ter renda familiar de até dois salários mínimos. O cadastro é feito pela assistência social do município que aderiu ao programa; quem mora em cidade que não aderiu pode procurar a SEDS pelo e-mail auxiliomulher.seds@sp.gov.br.",
+        "O Estado também cofinancia 47 serviços de acolhimento institucional em 92 municípios, com 1.296 vagas. O acolhimento é voluntário, dura até seis meses (prorrogáveis), oferece moradia protegida e sigilosa, alimentação e acompanhamento psicossocial, e recebe também os filhos menores de 18 anos. Em caso de violência, ligue 190 (Polícia Militar) ou 180 (Central de Atendimento à Mulher)."
+      ],
+      "fonte": "Agência SP",
+      "link": "https://www.agenciasp.sp.gov.br/politicas-para-mulheres/sp-amplia-auxilio/",
+      "imagem": "",
+      "foto": "https://upload.wikimedia.org/wikipedia/commons/1/1d/200_Brazil_real_Second_Reverse.jpg",
+      "credito_foto": "Imagem ilustrativa: Banco Central do Brasil / Wikimedia Commons, domínio público"
+    },
+    {
+      "id": "2026-11-26-pix-tera-novas-regras-de-seguranca-e-melhorias-a-partir-de-2",
+      "data": "2026-11-26",
+      "editoria": "BRASIL",
+      "titulo": "Pix terá novas regras de segurança e melhorias a partir de 2027",
+      "resumo": "O Banco Central anunciou nesta quinta-feira (26), na reunião plenária do Fórum Pix, mudanças previstas para 2027. Entre elas estão regras para as mensagens enviadas junto com as transferências, com ferramenta para mascarar textos inapropriados, e um indicador de probabilidade de fraude calculado em tempo real para cada transação e compartilhado com os bancos.",
+      "texto": [
+        "O Banco Central anunciou nesta quinta-feira (26), na reunião plenária do Fórum Pix, mudanças previstas para 2027. Entre elas estão regras para as mensagens enviadas junto com as transferências, com ferramenta para mascarar textos inapropriados, e um indicador de probabilidade de fraude calculado em tempo real para cada transação e compartilhado com os bancos.",
+        "O Pix Automático também será aprimorado, e há uma ferramenta prevista para facilitar a devolução de Pix enviado por engano, ainda sem detalhes nem data. Segundo o BC, as medidas dependem de implementação e não estarão necessariamente disponíveis no início de 2027."
+      ],
+      "fonte": "Agência Brasil",
+      "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/pix-tera-novas-regras-de-seguranca-e-melhorias-em-2027",
+      "imagem": "",
+      "foto": "https://upload.wikimedia.org/wikipedia/commons/1/1d/200_Brazil_real_Second_Reverse.jpg",
+      "credito_foto": "Imagem ilustrativa: cédula de R$ 200 / Banco Central do Brasil, Wikimedia Commons, domínio público"
+    },
+    {
+      "id": "2026-11-26-governo-de-sp-abre-inscricoes-para-concurso-com-5-mil-vagas",
+      "data": "2026-11-26",
+      "editoria": "ESTADO",
+      "titulo": "Governo de SP abre inscrições para concurso com 5 mil vagas de professor",
+      "resumo": "A Secretaria da Educação do Estado de São Paulo abriu nesta quinta-feira (26), a partir das 16h, as inscrições do concurso para 5.000 professores efetivos de Ensino Fundamental e Médio. As inscrições vão até as 16h de 15 de fevereiro de 2027, só pelo site da FGV (conhecimento.fgv.br/concursos/concursoseducsp27), com taxa de R$ 64.",
+      "texto": [
+        "A Secretaria da Educação do Estado de São Paulo abriu nesta quinta-feira (26), a partir das 16h, as inscrições do concurso para 5.000 professores efetivos de Ensino Fundamental e Médio. As inscrições vão até as 16h de 15 de fevereiro de 2027, só pelo site da FGV (conhecimento.fgv.br/concursos/concursoseducsp27), com taxa de R$ 64.",
+        "São 3.000 vagas de 40 horas semanais, com salário inicial de R$ 5.565, e 2.000 vagas de 25 horas, com R$ 3.478,13; 5% das vagas são reservadas a pessoas com deficiência. A prova objetiva presencial está prevista para 25 de abril de 2027."
+      ],
+      "fonte": "Agência SP (Governo do Estado)",
+      "link": "https://www.agenciasp.sp.gov.br/educacao/concurso-5-000-professores/",
+      "imagem": "",
+      "foto": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5c/Escola_Estadual_Rom%C3%A3o_Puiggari_2.jpg/1280px-Escola_Estadual_Rom%C3%A3o_Puiggari_2.jpg",
+      "credito_foto": "Imagem ilustrativa: sala de aula de escola estadual paulista, Camila Del Manto Bomtempo / Wikimedia Commons, CC BY-SA 4.0"
+    },
+    {
+      "id": "2026-11-26-brasileirao-flamengo-ja-e-campeao-e-briga-contra-a-queda-esq",
+      "data": "2026-11-26",
+      "editoria": "FUTEBOL-BRASIL",
+      "titulo": "Brasileirão: Flamengo já é campeão e briga contra a queda esquenta",
+      "resumo": "Com 80 pontos, o Flamengo garantiu o título do Brasileirão 2026 com antecedência, depois do empate em 1 a 1 com o vice-líder Palmeiras. Cruzeiro (66) e Fluminense (63) disputam a última vaga direta na Libertadores.\nChapecoense e Remo já estão rebaixados. Internacional (38) e Mirassol (41) ocupam a zona, colados em Grêmio e Corinthians, também com 41.\nA 37ª rodada segue até domingo (29), com São Paulo x Remo hoje, Fluminense x Cruzeiro na sexta e Corinthians x Grêmio no domingo. A última rodada será na quarta, 2 de dezembro, às 21h30, com os dez jogos ao mesmo tempo.",
+      "texto": [
+        "Com 80 pontos, o Flamengo garantiu o título do Brasileirão 2026 com antecedência, depois do empate em 1 a 1 com o vice-líder Palmeiras. Cruzeiro (66) e Fluminense (63) disputam a última vaga direta na Libertadores.\nChapecoense e Remo já estão rebaixados. Internacional (38) e Mirassol (41) ocupam a zona, colados em Grêmio e Corinthians, também com 41.\nA 37ª rodada segue até domingo (29), com São Paulo x Remo hoje, Fluminense x Cruzeiro na sexta e Corinthians x Grêmio no domingo. A última rodada será na quarta, 2 de dezembro, às 21h30, com os dez jogos ao mesmo tempo."
+      ],
+      "fonte": "O Tempo",
+      "link": "https://www.otempo.com.br/sports/futebol-nacional/2026/11/26/classificacao-do-brasileirao-apos-a-36-rodada-veja-a-tabela-situacao-dos-times-e-proximos-jogos",
+      "imagem": "",
+      "foto": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/Maracan%C3%A3_stadium.jpg/1280px-Maracan%C3%A3_stadium.jpg",
+      "credito_foto": "Imagem ilustrativa: Maracanã, Leandro Neumann Ciuffo / Wikimedia Commons, CC BY 2.0"
+    },
+    {
+      "id": "2026-11-26-saresp-alunos-do-7o-e-8o-anos-fazem-a-prova-a-partir-de-hoje",
+      "data": "2026-11-26",
+      "editoria": "ESTADO",
+      "titulo": "Saresp: alunos do 7º e 8º anos fazem a prova a partir de hoje",
+      "resumo": "A rede estadual de São Paulo aplica o Saresp aos alunos do 7º ano nesta quinta (26) e sexta (27). O 8º ano faz a avaliação em 30 de novembro e 1º de dezembro. Ao todo, são 629,5 mil estudantes.\nA prova é digital, feita na própria escola e no horário normal de aula. No primeiro dia caem Linguagens e Ciências da Natureza; no segundo, Matemática e Ciências Humanas.\nO 6º ano já fez a prova em 18 e 19 de novembro, e o 9º ano no fim de outubro. O Saresp também serve para avaliar as redes municipais.",
+      "texto": [
+        "A rede estadual de São Paulo aplica o Saresp aos alunos do 7º ano nesta quinta (26) e sexta (27). O 8º ano faz a avaliação em 30 de novembro e 1º de dezembro. Ao todo, são 629,5 mil estudantes.\nA prova é digital, feita na própria escola e no horário normal de aula. No primeiro dia caem Linguagens e Ciências da Natureza; no segundo, Matemática e Ciências Humanas.\nO 6º ano já fez a prova em 18 e 19 de novembro, e o 9º ano no fim de outubro. O Saresp também serve para avaliar as redes municipais."
+      ],
+      "fonte": "Agência SP (Governo do Estado de São Paulo)",
+      "link": "https://www.agenciasp.sp.gov.br/educacao/saresp-2026-7o-e-8o-anos/",
+      "imagem": "",
+      "foto": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/Escola_Estadual_Rom%C3%A3o_Puiggari_4.jpg/1280px-Escola_Estadual_Rom%C3%A3o_Puiggari_4.jpg",
+      "credito_foto": "Imagem ilustrativa: sala de aula de escola estadual paulista, Camila Del Manto Bomtempo / Wikimedia Commons, CC BY-SA 4.0"
+    },
+    {
+      "id": "2026-11-26-concurso-do-estado-tem-5-mil-vagas-para-professor-inscricoes",
+      "data": "2026-11-26",
+      "editoria": "ESTADO",
+      "titulo": "Concurso do Estado tem 5 mil vagas para professor; inscrições abrem hoje",
+      "resumo": "A Secretaria da Educação de São Paulo abre nesta quinta-feira (26), às 16h, as inscrições para o concurso com 5.000 vagas efetivas de professor. Elas vão até as 16h de 15 de fevereiro de 2027, só pelo site da FGV, que organiza a seleção. A taxa é de R$ 64.\nSão 3.000 vagas para jornada de 40 horas, com salário inicial de R$ 5.565, e 2.000 para 25 horas, com R$ 3.478,13. Em todas, 5% das vagas são reservadas a pessoas com deficiência. Matemática (1.262) e língua portuguesa (1.197) têm mais vagas; também há física, ciências, inglês e educação física.\nA seleção terá prova objetiva, discursiva, uma aula gravada em vídeo e avaliação de títulos. As provas presenciais estão previstas para 25 de abril de 2027.",
+      "texto": [
+        "A Secretaria da Educação de São Paulo abre nesta quinta-feira (26), às 16h, as inscrições para o concurso com 5.000 vagas efetivas de professor. Elas vão até as 16h de 15 de fevereiro de 2027, só pelo site da FGV, que organiza a seleção. A taxa é de R$ 64.\nSão 3.000 vagas para jornada de 40 horas, com salário inicial de R$ 5.565, e 2.000 para 25 horas, com R$ 3.478,13. Em todas, 5% das vagas são reservadas a pessoas com deficiência. Matemática (1.262) e língua portuguesa (1.197) têm mais vagas; também há física, ciências, inglês e educação física.\nA seleção terá prova objetiva, discursiva, uma aula gravada em vídeo e avaliação de títulos. As provas presenciais estão previstas para 25 de abril de 2027."
+      ],
+      "fonte": "Agência SP (Governo do Estado de São Paulo)",
+      "link": "https://www.agenciasp.sp.gov.br/educacao/concurso-5-000-professores/",
+      "imagem": "",
+      "foto": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/Pal%C3%A1cio_dos_Bandeirantes_2018_052.jpg/1280px-Pal%C3%A1cio_dos_Bandeirantes_2018_052.jpg",
+      "credito_foto": "Palácio dos Bandeirantes: Mike Peel / Wikimedia Commons, CC BY-SA 4.0"
+    },
+    {
+      "id": "2026-11-25-black-friday-governo-federal-lanca-guia-para-nao-cair-em-gol",
+      "data": "2026-11-25",
+      "editoria": "BRASIL",
+      "titulo": "Black Friday: governo federal lança guia para não cair em golpe",
+      "resumo": "A Senacon, do Ministério da Justiça, lançou a cartilha \"Black Friday nas compras on-line\", com dicas para comprar com segurança nesta sexta (27).\nA orientação é pesquisar preços antes, comparar o valor final com frete e juros e desconfiar de descontos exagerados. Confira o endereço oficial da loja e as avaliações, e consulte o consumidor.gov.br.\nNo Pix ou boleto, confira o nome e o CPF ou CNPJ de quem vai receber. Nunca passe senha ou código para supostos atendentes. Em compra pela internet, você pode desistir em até 7 dias depois de receber o produto, sem justificar.",
+      "texto": [
+        "A Senacon, do Ministério da Justiça, lançou a cartilha \"Black Friday nas compras on-line\", com dicas para comprar com segurança nesta sexta (27).\nA orientação é pesquisar preços antes, comparar o valor final com frete e juros e desconfiar de descontos exagerados. Confira o endereço oficial da loja e as avaliações, e consulte o consumidor.gov.br.\nNo Pix ou boleto, confira o nome e o CPF ou CNPJ de quem vai receber. Nunca passe senha ou código para supostos atendentes. Em compra pela internet, você pode desistir em até 7 dias depois de receber o produto, sem justificar."
+      ],
+      "fonte": "Agência Gov (Governo Federal)",
+      "link": "https://agenciagov.ebc.com.br/noticias/202611/senacon-lanca-cartilha-com-orientacoes-para-compras-seguras-na-black-friday",
+      "imagem": "",
+      "foto": "https://upload.wikimedia.org/wikipedia/commons/6/64/200_Brazil_real_Second_Obverse.jpg",
+      "credito_foto": "Imagem ilustrativa: cédula de R$ 200, Banco Central do Brasil / Wikimedia Commons, domínio público"
+    },
+    {
+      "id": "2026-11-25-voto-valeu-como-prova-de-vida-para-22-4-milhoes-de-aposentad",
+      "data": "2026-11-25",
+      "editoria": "BRASIL",
+      "titulo": "Voto valeu como prova de vida para 22,4 milhões de aposentados do INSS",
+      "resumo": "Mais de 22,4 milhões de benefícios do INSS tiveram a prova de vida renovada automaticamente quando o aposentado ou pensionista votou nas eleições de 2026. Isso equivale a 72% dos 31,2 milhões de benefícios com a prova de vida em dia.\nO estado de São Paulo liderou, com mais de 4,1 milhões de renovações. Quem votou não precisa fazer nada: o próprio governo cruza os dados.\nA maioria dos beneficiados tem entre 60 e 69 anos (42,3%). Aposentadorias por idade foram o tipo de benefício mais renovado.",
+      "texto": [
+        "Mais de 22,4 milhões de benefícios do INSS tiveram a prova de vida renovada automaticamente quando o aposentado ou pensionista votou nas eleições de 2026. Isso equivale a 72% dos 31,2 milhões de benefícios com a prova de vida em dia.\nO estado de São Paulo liderou, com mais de 4,1 milhões de renovações. Quem votou não precisa fazer nada: o próprio governo cruza os dados.\nA maioria dos beneficiados tem entre 60 e 69 anos (42,3%). Aposentadorias por idade foram o tipo de benefício mais renovado."
+      ],
+      "fonte": "Agência Gov (Governo Federal)",
+      "link": "https://agenciagov.ebc.com.br/noticias/202611/aposentadorias-representaram-a-maior-parte-dos-beneficios-do-inss-que-comprovaram-vida-durante-as-eleicoes-de-2026",
+      "imagem": "",
+      "foto": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/19/Fachada_do_Instituto_Nacional_do_Seguro_Social_%28INSS%29_%2847095608621%29.jpg/1280px-Fachada_do_Instituto_Nacional_do_Seguro_Social_%28INSS%29_%2847095608621%29.jpg",
+      "credito_foto": "Imagem ilustrativa: agência do INSS, Senado Federal / Wikimedia Commons, CC BY 2.0"
+    },
+    {
+      "id": "2026-11-24-primeira-parcela-do-13o-salario-deve-ser-paga-ate-segunda-30",
+      "data": "2026-11-24",
+      "editoria": "BRASIL",
+      "titulo": "Primeira parcela do 13º salário deve ser paga até segunda (30)",
+      "resumo": "Empresas e órgãos públicos têm até segunda-feira, 30 de novembro, para pagar a primeira parcela do 13º salário de 2026. Em regra, ela corresponde a 50% do valor, sem descontos de INSS ou Imposto de Renda. A segunda parcela vence em 20 de dezembro, mas como cai num domingo deve ser antecipada para sexta, dia 18, já com os descontos.",
+      "texto": [
+        "Empresas e órgãos públicos têm até segunda-feira, 30 de novembro, para pagar a primeira parcela do 13º salário de 2026. Em regra, ela corresponde a 50% do valor, sem descontos de INSS ou Imposto de Renda. A segunda parcela vence em 20 de dezembro, mas como cai num domingo deve ser antecipada para sexta, dia 18, já com os descontos.",
+        "Têm direito trabalhadores com carteira assinada, domésticos registrados, servidores, avulsos, intermitentes (proporcional) e aposentados e pensionistas. Autônomos, informais, estagiários e beneficiários do Bolsa Família e do BPC não recebem. Se o pagamento atrasar, o trabalhador pode procurar o RH, o sindicato, o Ministério do Trabalho ou a Justiça do Trabalho."
+      ],
+      "fonte": "Agência Brasil",
+      "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/empresas-tem-ate-30-de-novembro-para-pagar-primeira-parcela-do-13o",
+      "imagem": "",
+      "foto": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/99/Carteiradetrabalho.jpg/1280px-Carteiradetrabalho.jpg",
+      "credito_foto": "Imagem ilustrativa: carteira de trabalho, Marcello Casal Jr. / Agência Brasil, CC BY 3.0 BR"
+    }
+  ]
 }

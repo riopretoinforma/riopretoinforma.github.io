@@ -1,6 +1,41 @@
 {
   "noticias": [
     {
+      "id": "2026-12-02-escola-civico-militar-800-mil",
+      "data": "2026-12-02",
+      "editoria": "CIDADE",
+      "titulo": "Prefeitura vai pagar R$ 800 mil a entidade para implantar escola cívico-militar no Redentora; edital deixa perguntas sem resposta",
+      "resumo": "O chamamento público prevê R$ 66,7 mil por mês, em contrato de 12 meses, para atender cerca de 250 alunos do 1º ao 5º ano na Escola Municipal Maria Dalva Silva Pagotto, que será inaugurada em 2027.",
+      "texto": [
+        "A Prefeitura de Rio Preto, por meio da Secretaria de Educação, publicou nesta quarta-feira (2) um chamamento público para escolher uma Organização da Sociedade Civil (OSC) que vai ajudar a implantar o modelo cívico-militar na Escola Municipal Maria Dalva Silva Pagotto, no bairro Redentora, segundo o Diário da Região.",
+        "O Município prevê repassar R$ 800 mil à entidade, pagos com recursos próprios, o equivalente a R$ 66,7 mil por mês em um contrato de 12 meses. A escola deve atender cerca de 250 alunos do 1º ao 5º ano e só será inaugurada em 2027. Na capacidade máxima, o valor corresponde a R$ 3,2 mil por estudante ao ano.",
+        "O edital não informa quantos profissionais a organização vai contratar, quais serão as funções e os salários, quais tarefas caberão a militares nem como será dividida a rotina escolar entre a entidade e os professores da rede municipal. O Rio Preto Informa vai cobrar essas respostas da Secretaria de Educação.",
+        "As propostas podem ser entregues até 4 de janeiro de 2027. O resultado preliminar está previsto para 9 de janeiro e a homologação para 20 de janeiro."
+      ],
+      "fonte": "Diário da Região",
+      "link": "https://www.diariodaregiao.com.br/cidades/educacao-vai-pagar-rdollar-800-mil-para-osc-implantar-modelo-civico-militar-em-rio-preto.1796220956609",
+      "imagem": "",
+      "foto": "https://riopretoinforma.github.io/midia/fotos/2026-12-01/paco-municipal.jpg",
+      "credito_foto": "Paço Municipal de Rio Preto, foto de arquivo. Wikimedia Commons (Panoramio), CC BY 3.0"
+    },
+    {
+      "id": "2026-12-02-basilica-orgao-de-tubos-recital",
+      "data": "2026-12-02",
+      "editoria": "CULTURA",
+      "titulo": "Basílica lota para recital que celebra a reforma do órgão de tubos",
+      "resumo": "O organista José Luís de Aquino e o Coral Paulista Ensemble apresentaram obras de Bach e Mozart na noite desta terça-feira (1º).",
+      "texto": [
+        "A Basílica Menor de Nossa Senhora Aparecida, em Rio Preto, ficou lotada na noite desta terça-feira (1º) para o recital que celebrou a reforma do órgão de tubos da igreja, segundo o Diário da Região.",
+        "A apresentação foi conduzida pelo organista e professor José Luís de Aquino, com o Coral Paulista Ensemble sob a regência do maestro Paulo de Tarso. O repertório teve música sacra de Johann Sebastian Bach e Wolfgang Amadeus Mozart, além de obras tradicionais como Panis Angelicus.",
+        "Com a recuperação, o instrumento volta a ter lugar de destaque na programação musical da Basílica."
+      ],
+      "fonte": "Diário da Região",
+      "link": "https://www.diariodaregiao.com.br/cidades/igreja-lotada-marca-concerto-em-celebracao-a-reforma-do-orgao-de-tubos-da-basilica.1796219001171",
+      "imagem": "",
+      "foto": "https://riopretoinforma.github.io/midia/fotos/2026-12-02/basilica.jpg",
+      "credito_foto": "Interior da Basílica de Nossa Senhora Aparecida, foto de arquivo. Ricardo Boni/MTur Destinos, Wikimedia Commons, domínio público"
+    },
+    {
       "id": "2026-12-02-emprestimo-49-milhoes-custo-juros",
       "data": "2026-12-02",
       "editoria": "CIDADE",

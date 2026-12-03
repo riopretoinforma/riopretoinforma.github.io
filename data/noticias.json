@@ -1,6 +1,42 @@
 {
   "noticias": [
     {
+      "id": "2026-12-03-defesa-civil-formulario-plano-contingencia",
+      "data": "2026-12-03",
+      "editoria": "CIDADE",
+      "titulo": "Sua rua alaga? Defesa Civil abre formulário online e apresenta plano contra enchentes hoje, às 9h",
+      "resumo": "O morador pode apontar áreas de risco de alagamento, enxurrada e queimada pela internet. A audiência pública sobre o novo Plano Municipal de Contingência é nesta quinta (3), na Câmara.",
+      "texto": [
+        "A Defesa Civil de Rio Preto abriu uma consulta pública pela internet para que os moradores ajudem a montar o novo Plano Municipal de Contingência (Plancon). No formulário, é possível apontar situações de risco no bairro e mandar sugestões, segundo a Prefeitura.",
+        "O plano trata de chuvas intensas, alagamentos, inundações, enxurradas, estiagem, ondas de calor e queimadas, e considera os efeitos do El Niño, que pode aumentar a ocorrência de eventos extremos.",
+        "A audiência pública para apresentar e discutir a proposta é nesta quinta-feira (3), às 9h, na Câmara Municipal, e é aberta à população. O documento ainda está em fase de discussão e validação.",
+        "Quem mora em rua que alaga a cada temporal tem agora dois caminhos para registrar o problema: ir à audiência ou preencher o formulário. O Rio Preto Informa vai acompanhar o que o plano final prevê para os pontos que mais sofrem com a chuva.",
+        "Formulário da consulta pública: https://docs.google.com/forms/d/e/1FAIpQLSeDWtqSWX50uBvwsHwBVgU6kZij41LDW-XkFXLDT-xoirq2rA/viewform"
+      ],
+      "fonte": "Prefeitura de Rio Preto",
+      "link": "https://www.riopreto.sp.gov.br/noticias/defesa-civil-abre-consulta-publica-de-plano-de-contingencia",
+      "imagem": "",
+      "foto": "https://riopretoinforma.github.io/midia/fotos/2026-12-01/camara.jpg",
+      "credito_foto": "Câmara Municipal de Rio Preto. Jesiel / Wikimedia Commons, CC BY-SA 4.0"
+    },
+    {
+      "id": "2026-12-03-mutirao-dengue-maria-lucia-centro",
+      "data": "2026-12-03",
+      "editoria": "SAÚDE",
+      "titulo": "Mutirão contra a dengue passa pelo Maria Lúcia e pelo Centro neste sábado",
+      "resumo": "Agentes de saúde visitam as casas no sábado (5), das 8h às 14h, à procura de criadouros do Aedes aegypti.",
+      "texto": [
+        "O primeiro mutirão de dezembro contra o mosquito da dengue será neste sábado (5), das 8h às 14h, nas áreas do Maria Lúcia e da região Central, segundo a Prefeitura.",
+        "Os agentes de saúde vão visitar as casas em busca de criadouros do Aedes aegypti, transmissor da dengue, zika e chikungunya, e orientar os moradores a limpar ou descartar o que pode acumular água.",
+        "Os agentes trabalham uniformizados e com crachá de identificação. Os mutirões de sábado servem para alcançar os imóveis que ficam fechados durante a semana."
+      ],
+      "fonte": "Prefeitura de Rio Preto",
+      "link": "https://www.riopreto.sp.gov.br/noticias/maria-lucia-e-area-central-recebem-primeiro-mutirao-de-dezembro",
+      "imagem": "",
+      "foto": "https://riopretoinforma.github.io/midia/fotos/2026-12-03/aedes.jpg",
+      "credito_foto": "Imagem ilustrativa: mosquito Aedes aegypti. James Gathany / CDC, domínio público"
+    },
+    {
       "id": "2026-12-02-mirassol-perde-gremio-fica-serie-a",
       "data": "2026-12-02",
       "editoria": "ESPORTE",

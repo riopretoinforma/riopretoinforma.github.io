@@ -1,6 +1,23 @@
 {
   "noticias": [
     {
+      "id": "2026-12-03-muffato-compra-tonin-vila-aeroporto",
+      "data": "2026-12-03",
+      "editoria": "ECONOMIA",
+      "titulo": "Muffato compra loja do Tonin na Vila Aeroporto, que vai virar Super Muffato",
+      "resumo": "A compra, aprovada pelo Cade, inclui também uma unidade em Catanduva. O grupo passa a ter sete lojas em Rio Preto. Valor e data de inauguração não foram divulgados.",
+      "texto": [
+        "O Grupo Muffato anunciou nesta quinta-feira (3) a compra de duas lojas da Rede Tonin, uma em Rio Preto e outra em Catanduva, segundo o Diário da Região. A operação foi aprovada pelo Cade e o valor não foi divulgado.",
+        "Em Rio Preto, a unidade da Avenida Engenheiro Rui Seixas, 1.650, na Vila Aeroporto, será convertida em Super Muffato. Com ela, o grupo, presente na cidade desde 2015, chega a sete operações no município: quatro supermercados e três Max Atacadista.",
+        "Em Catanduva, a loja da Avenida Jales, 120, no Jardim Soto, vira Max Atacadista. As duas unidades passarão por reforma, e a empresa não informou quanto vai investir nem quando as lojas reabrem com a nova bandeira."
+      ],
+      "fonte": "Diário da Região",
+      "link": "https://www.diariodaregiao.com.br/cidades/muffato-adquire-duas-lojas-da-rede-tonin-em-rio-preto-e-catanduva.1796265040615",
+      "imagem": "",
+      "foto": "https://riopretoinforma.github.io/midia/fotos/2026-12-03/supermercado.jpg",
+      "credito_foto": "Imagem ilustrativa: corredor de supermercado. Mateus S. Figueiredo / Wikimedia Commons, CC BY 4.0"
+    },
+    {
       "id": "2026-12-03-hb-famerp-mutirao-exame-pele",
       "data": "2026-12-03",
       "editoria": "SAÚDE",

@@ -1,6 +1,24 @@
 {
   "noticias": [
     {
+      "id": "2026-12-02-mirassol-perde-gremio-fica-serie-a",
+      "data": "2026-12-02",
+      "editoria": "ESPORTE",
+      "titulo": "Mirassol perde para o Grêmio por 1 a 0, mas fica na Série A; Botafogo e Internacional caem",
+      "resumo": "O Leão terminou o Brasileirão em 15º, com 44 pontos. A derrota em Porto Alegre não pesou porque os rivais diretos também perderam.",
+      "texto": [
+        "O Mirassol perdeu para o Grêmio por 1 a 0 na noite desta quarta-feira (2), em Porto Alegre, na última rodada do Campeonato Brasileiro, mas continua na Série A em 2027. Os tropeços do Botafogo e do Internacional garantiram a permanência do time da região, segundo o Diário da Região. O resultado também foi confirmado pelo Diário do Nordeste e pelo O Povo.",
+        "O gol do Grêmio saiu aos 23 minutos do segundo tempo, com Gustavo Martins. Os gaúchos chegaram a 44 pontos, em 16º, e também escaparam. O Mirassol terminou com os mesmos 44 pontos, na 15ª posição.",
+        "Na Vila Belmiro, o Santos goleou o Botafogo por 4 a 0, com três gols de Everton Cebolinha. Botafogo e Internacional foram rebaixados para a Série B.",
+        "Antes do jogo, a delegação do Mirassol teve a madrugada interrompida por fogos soltos por torcedores gremistas em frente ao hotel, à 1h, às 2h e às 4h25."
+      ],
+      "fonte": "Diário da Região, Diário do Nordeste e O Povo",
+      "link": "https://www.diariodaregiao.com.br/esportes/mirassol-perde-do-gremio-mas-conta-com-tropecos-dos-rivais-e-se-mantem-na-serie-a.1796265040576",
+      "imagem": "",
+      "foto": "https://riopretoinforma.github.io/midia/fotos/2026-12-02/torcida-mirassol.jpg",
+      "credito_foto": "Torcida do Mirassol no Estádio Maião, foto de arquivo (2024). Itinhosilva, Wikimedia Commons, CC BY-SA 4.0"
+    },
+    {
       "id": "2026-12-02-chuva-plano-contingencia-audiencia-camara",
       "data": "2026-12-02",
       "editoria": "CIDADE",

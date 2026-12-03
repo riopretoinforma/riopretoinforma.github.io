@@ -1,6 +1,43 @@
 {
   "noticias": [
     {
+      "id": "2026-12-03-prefeitura-financiamentos-644-milhoes",
+      "data": "2026-12-03",
+      "editoria": "CIDADE",
+      "destaque": true,
+      "titulo": "Prefeitura de Rio Preto contratou R$ 644 milhões em empréstimos em 2026; balanço não informa juros, prazo nem cronograma das obras",
+      "resumo": "Foram duas operações com a Caixa. Cerca de R$ 273 milhões quitaram contratos antigos e R$ 371 milhões ficam para recapeamento, escolas, pontos de ônibus e o cemitério São João Batista.",
+      "texto": [
+        "A Secretaria da Fazenda de Rio Preto fechou 2026 com R$ 644 milhões captados em financiamentos, segundo balanço divulgado pela Prefeitura nesta quinta-feira (3). São duas operações de crédito com a Caixa Econômica Federal, pelo programa Finisa: uma de R$ 471 milhões, com garantia da União, e outra de R$ 173 milhões, com garantia do Fundo de Participação dos Municípios (FPM).",
+        "Segundo a Prefeitura, cerca de R$ 273 milhões foram usados para quitar contratos anteriores, o que reduziria em R$ 60 milhões os pagamentos de amortização da dívida em 12 meses. Os outros R$ 371 milhões ficam para investimentos, e os primeiros repasses já começaram a ser aplicados em recapeamento, pontos de ônibus, construção de escolas e obras no cemitério São João Batista.",
+        "O prefeito Coronel Fábio Candido (PL) afirmou que os financiamentos foram estruturados com base em estudos técnicos: \"Nosso foco não é acumular promessas, mas apresentar projetos devidamente estudados, planejados e com condições reais de sair do papel\".",
+        "O que o balanço não explica: a taxa de juros e o prazo de pagamento das duas operações, quanto a cidade vai pagar no total, quais ruas serão recapeadas, quantas escolas e pontos de ônibus serão feitos e em que prazo. A troca de dívidas antigas por novas também não tem os números comparados (juros e prazo antes e depois). Esses valores se somam ao empréstimo de R$ 49,9 milhões para a Saúde, aprovado pela Câmara em 1º de dezembro.",
+        "O Rio Preto Informa vai acompanhar a execução das obras e publica a resposta da Prefeitura assim que ela detalhar esses pontos."
+      ],
+      "fonte": "Prefeitura de Rio Preto",
+      "link": "https://www.riopreto.sp.gov.br/noticias/fazenda-capta-r-644-milhoes-reduz-conta-de-energia-e-amplia-servicos",
+      "imagem": "",
+      "foto": "https://riopretoinforma.github.io/midia/fotos/2026-12-01/paco-municipal.jpg",
+      "credito_foto": "Paço Municipal de Rio Preto, foto de arquivo. Wikimedia Commons (Panoramio), CC BY 3.0"
+    },
+    {
+      "id": "2026-12-03-vagas-emprego-910",
+      "data": "2026-12-03",
+      "editoria": "SERVIÇO",
+      "titulo": "Rio Preto tem 910 vagas de emprego abertas nesta quinta; veja as principais",
+      "resumo": "Auxiliar de logística (90), auxiliar de produção (85), monitor (70), atendente (64) e vendedor (52) lideram a lista do serviço gratuito da Prefeitura.",
+      "texto": [
+        "O serviço gratuito de intermediação de mão de obra da Prefeitura tem 910 vagas abertas nesta quinta-feira (3), para vários níveis de escolaridade.",
+        "As principais: auxiliar de logística (90), auxiliar de produção (85), monitor (70), atendente (64), vendedor (52), jovem aprendiz (42), auxiliar de limpeza (41), auxiliar de loja (36), auxiliar de expedição (27) e operador de caixa (27).",
+        "Dá para ver as vagas, cadastrar o currículo e se candidatar pela internet, no Balcão de Empregos da Prefeitura. O atendimento presencial é no Poupatempo (Rua Antônio de Godoy, 3033, Centro, das 9h às 17h), no Ganha Tempo Cidadão (Av. Alfredo Antônio de Oliveira, 2077, Jardim Planalto, das 10h às 19h) e na Secretaria do Trabalho e Emprego (Rua Pedro Amaral, 1282, Parque Industrial, das 8h às 17h)."
+      ],
+      "fonte": "Prefeitura de Rio Preto",
+      "link": "https://www.riopreto.sp.gov.br/noticias/vagas-de-emprego-em-rio-preto-nesta-quinta-feira-03-de-dezembro",
+      "imagem": "",
+      "foto": "https://riopretoinforma.github.io/midia/fotos/2026-12-02/calcadao.jpg",
+      "credito_foto": "Imagem ilustrativa: Calçadão de Rio Preto, foto de arquivo (Panoramio). Wikimedia Commons, CC BY 3.0"
+    },
+    {
       "id": "2026-12-03-trem-de-natal-rumo-rio-preto-regiao",
       "data": "2026-12-03",
       "editoria": "LAZER",

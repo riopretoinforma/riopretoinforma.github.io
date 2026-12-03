@@ -1,6 +1,25 @@
 {
   "noticias": [
     {
+      "id": "2026-12-03-trem-de-natal-rumo-rio-preto-regiao",
+      "data": "2026-12-03",
+      "editoria": "LAZER",
+      "titulo": "Trem de Natal com Papai Noel passa por Rio Preto e região de 4 a 6 de dezembro; veja os horários",
+      "resumo": "A locomotiva iluminada da Rumo percorre a região por três noites. No sábado (5), tem festa na Estação Engenheiro Schmitt, com Orquestra de Viola Caipira; no domingo (6), o trem sai de Rio Preto às 19h.",
+      "texto": [
+        "O Trem de Natal da Rumo, com locomotiva decorada com luzes e a presença do Papai Noel, passa por São José do Rio Preto e cidades da região entre sexta-feira (4) e domingo (6), segundo o site Aqui é Rio Preto, com base no cronograma divulgado pela empresa.",
+        "Sexta (4): partida de Votuporanga às 19h, passando por Simonsen (19h25), Roseira (19h45), Cosmorama (20h10), Ecatu (20h40), Engenheiro Balduíno (21h10) e Bálsamo (21h45), com encerramento em Mirassol, às 22h15.",
+        "Sábado (5): programação especial na Estação Engenheiro Schmitt, em Rio Preto, com apresentação da Orquestra de Viola Caipira às 18h30 e chegada prevista do trem às 19h30.",
+        "Domingo (6): saída de Rio Preto às 19h, passando por Engenheiro Schmitt (19h45), Cedral (20h10), Uchoa (20h40), Catiguá (21h15), Catanduva (21h50) e Pindorama (22h10), até Santa Adélia, às 22h45.",
+        "A Rumo avisa que os horários são estimados e podem mudar por causa da operação da ferrovia e do tempo. Para acompanhar com segurança, fique a pelo menos 15 metros da linha férrea, não entre nos trilhos e respeite as áreas delimitadas."
+      ],
+      "fonte": "Aqui é Rio Preto (cronograma da Rumo)",
+      "link": "https://aquieriopreto.com.br/trem-de-natal-com-papai-noel-passara-por-rio-preto-e-regiao-de-4-a-6-de-dezembro-confira-a-programacao-completa/",
+      "imagem": "",
+      "foto": "https://riopretoinforma.github.io/midia/fotos/2026-12-01/estacao.jpg",
+      "credito_foto": "Antiga Estação Ferroviária de Rio Preto, foto de arquivo. Jesielt / Wikimedia Commons, domínio público"
+    },
+    {
       "id": "2026-12-03-defesa-civil-formulario-plano-contingencia",
       "data": "2026-12-03",
       "editoria": "CIDADE",

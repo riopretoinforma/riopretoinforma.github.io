@@ -1,6 +1,24 @@
 {
   "noticias": [
     {
+      "id": "2026-12-03-hb-famerp-mutirao-exame-pele",
+      "data": "2026-12-03",
+      "editoria": "SAÚDE",
+      "titulo": "Hospital de Base faz mutirão gratuito de exame de pele nesta sexta, sem agendamento",
+      "resumo": "Dermatologistas atendem das 9h às 15h, no Shopping do Hospital de Base, na campanha Dezembro Laranja contra o câncer de pele.",
+      "texto": [
+        "O Hospital de Base de Rio Preto e a Famerp fazem nesta sexta-feira (4) um mutirão gratuito de exames dermatológicos, das 9h às 15h, no Shopping do Hospital de Base, segundo o Diário da Região. Não é preciso agendar.",
+        "A ação faz parte do Dezembro Laranja, campanha da Sociedade Brasileira de Dermatologia contra o câncer de pele. Médicos especialistas, residentes e estudantes de Medicina vão avaliar a pele, tirar dúvidas e orientar sobre prevenção.",
+        "Sinais que merecem atenção: pintas que mudam de cor ou formato, feridas que não cicatrizam e manchas que aumentam de tamanho.",
+        "O câncer de pele é o mais frequente no Brasil. O Inca estima 272.640 novos casos por ano, cerca de 35% de todos os diagnósticos de câncer no país. O principal fator de risco é a exposição excessiva ao sol."
+      ],
+      "fonte": "Diário da Região",
+      "link": "https://www.diariodaregiao.com.br/cidades/hospital-de-base-e-famerp-promovem-mutirao-gratuito-de-exames-dermatologicos.1796265040594",
+      "imagem": "",
+      "foto": "https://riopretoinforma.github.io/midia/fotos/2026-12-01/hb.jpg",
+      "credito_foto": "Hospital de Base de Rio Preto (2023). Marcos Morelli / Prefeitura de Rio Preto, CC BY 2.0"
+    },
+    {
       "id": "2026-12-03-prefeitura-financiamentos-644-milhoes",
       "data": "2026-12-03",
       "editoria": "CIDADE",

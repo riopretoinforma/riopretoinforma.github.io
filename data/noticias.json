@@ -1,6 +1,24 @@
 {
   "noticias": [
     {
+      "id": "2026-12-02-chuva-plano-contingencia-audiencia-camara",
+      "data": "2026-12-02",
+      "editoria": "CIDADE",
+      "titulo": "Depois da chuva desta quarta, plano de Rio Preto contra enchentes vai à Câmara nesta quinta, às 9h",
+      "resumo": "A chuva chegou no começo da noite, com alerta de tempestade do Inmet para a região. Nesta quinta (3), a Prefeitura apresenta em audiência pública o novo Plano Municipal de Contingência, que diz o que cada órgão faz antes, durante e depois de um desastre.",
+      "texto": [
+        "A chuva atingiu São José do Rio Preto no início da noite desta quarta-feira (2), depois de um dia de calor e abafamento, segundo o Diário da Região. O Climatempo previa 87% de chance de chuva, com 7,6 milímetros acumulados, e o Inmet havia emitido alerta de tempestade para a região, com risco de ventos fortes, granizo, alagamentos, queda de árvores e falta de energia.",
+        "Nesta quinta-feira (3), às 9h, a Câmara Municipal recebe a audiência pública em que a Defesa Civil apresenta a nova versão do Plano Municipal de Contingência (Plancon), segundo a Prefeitura. O documento organiza a resposta a chuvas intensas e à estiagem. A própria Prefeitura afirma que a cidade tem vulnerabilidade altíssima a chuvas fortes entre novembro e março.",
+        "A audiência é aberta. É a oportunidade para quem mora em rua ou bairro que alaga cobrar o que o plano prevê para o seu ponto da cidade, quais obras estão programadas e em quanto tempo. Depois da audiência, o texto ainda recebe contribuições antes de ser aprovado.",
+        "Em emergência, ligue 199 (Defesa Civil) ou 193 (Bombeiros)."
+      ],
+      "fonte": "Diário da Região e Prefeitura de Rio Preto",
+      "link": "https://www.diariodaregiao.com.br/cidades/rio-preto-registra-anoitecer-chuvoso.1796256740734",
+      "imagem": "",
+      "foto": "https://riopretoinforma.github.io/midia/fotos/2026-12-01/camara.jpg",
+      "credito_foto": "Câmara Municipal de Rio Preto. Jesiel / Wikimedia Commons, CC BY-SA 4.0"
+    },
+    {
       "id": "2026-12-02-mirassol-gremio-decisao-rebaixamento",
       "data": "2026-12-02",
       "editoria": "ESPORTE",

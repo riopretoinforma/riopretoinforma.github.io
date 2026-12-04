@@ -1,6 +1,42 @@
 {
   "noticias": [
     {
+      "id": "2026-12-03-rafael-guanaes-deixa-mirassol",
+      "data": "2026-12-03",
+      "editoria": "ESPORTE",
+      "titulo": "Rafael Guanaes não é mais técnico do Mirassol",
+      "resumo": "O clube anunciou a saída na noite desta quinta-feira (3), ao fim do contrato. Foram 93 jogos, a vaga inédita na Libertadores e a permanência na Série A. O substituto ainda não foi confirmado.",
+      "texto": [
+        "O Mirassol anunciou na noite desta quinta-feira (3) a saída do técnico Rafael Guanaes, segundo o Diário da Região. Em nota, o clube informou que o treinador encerra o ciclo ao fim do contrato, em dezembro de 2026.",
+        "Contratado em março de 2025, Guanaes comandou o Leão em 93 partidas, com 36 vitórias, 30 empates e 27 derrotas, 49,5% de aproveitamento. Sob o comando dele, o Mirassol terminou o Brasileirão de 2025 em 4º lugar e conquistou a vaga inédita na Libertadores, além de chegar às oitavas da Copa do Brasil.",
+        "O último jogo foi contra o Grêmio, na rodada final do Brasileirão de 2026, quando o time escapou do rebaixamento. Os auxiliares Marcelo Mendes e Rainer Oliveira também deixam o clube.",
+        "O Mirassol agradeceu ao treinador e à comissão técnica. O nome do substituto ainda não foi confirmado."
+      ],
+      "fonte": "Diário da Região (nota oficial do Mirassol)",
+      "link": "https://www.diariodaregiao.com.br/cidades/rafael-guanaes-nao-e-mais-tecnico-do-mirassol.1796265040618",
+      "imagem": "",
+      "foto": "https://riopretoinforma.github.io/midia/fotos/2026-12-02/torcida-mirassol.jpg",
+      "credito_foto": "Torcida do Mirassol no Estádio Maião, foto de arquivo (2024). Itinhosilva, Wikimedia Commons, CC BY-SA 4.0"
+    },
+    {
+      "id": "2026-12-03-semae-negociacao-dividas-ate-10-dezembro",
+      "data": "2026-12-03",
+      "editoria": "SERVIÇO",
+      "titulo": "Conta de água atrasada: prazo para negociar com o Semae vai até 10 de dezembro",
+      "resumo": "À vista, o desconto é de 100% nos juros e multas. Parcelado em até 24 vezes, 85%. Vale para dívidas vencidas até 31 de dezembro de 2025.",
+      "texto": [
+        "Quem tem conta de água e esgoto atrasada em Rio Preto tem até 10 de dezembro para aderir ao Programa de Pagamento Incentivado (PPI) do Semae, segundo o Diário da Região.",
+        "Pagando à vista, o desconto é de 100% sobre juros e multas de mora. No parcelamento, o desconto é de 85% em até 24 parcelas, 60% em até 36, 50% em até 48 e 40% em até 60 parcelas.",
+        "O programa, criado pela Lei Municipal nº 14.942, vale para débitos vencidos até 31 de dezembro de 2025, inscritos ou não em dívida ativa, inclusive os que estão na Justiça.",
+        "O Semae mandou cartas com boleto para as casas com débito desde 29 de outubro. Quem vai pagar à vista pode usar esse boleto, sem ir a um posto. Para parcelar, é preciso procurar um posto de atendimento do Semae."
+      ],
+      "fonte": "Diário da Região",
+      "link": "https://www.diariodaregiao.com.br/cidades/prazo-para-negociar-dividas-com-o-semae-vai-ate-10-de-dezembro.1796232888520",
+      "imagem": "",
+      "foto": "https://riopretoinforma.github.io/midia/fotos/2026-12-02/torneira.jpg",
+      "credito_foto": "Imagem ilustrativa. Vien Hoang, Wikimedia Commons, CC0"
+    },
+    {
       "id": "2026-12-03-muffato-compra-tonin-vila-aeroporto",
       "data": "2026-12-03",
       "editoria": "ECONOMIA",

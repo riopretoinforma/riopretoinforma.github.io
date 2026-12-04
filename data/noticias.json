@@ -1,6 +1,26 @@
 {
   "noticias": [
     {
+      "id": "2026-12-04-escola-civico-militar-800-mil-osc",
+      "data": "2026-12-04",
+      "editoria": "CIDADE",
+      "destaque": true,
+      "titulo": "Escola cívico-militar: Prefeitura vai pagar R$ 800 mil a entidade, mas não diz quantos vão trabalhar nem quanto vão ganhar",
+      "resumo": "O chamamento para a escola Maria Dalva Silva Pagotto, na Redentora, prevê R$ 66,7 mil por mês, cerca de R$ 3,2 mil por aluno ao ano. O edital não detalha número de profissionais, funções, salários nem o papel dos militares.",
+      "texto": [
+        "A Prefeitura de Rio Preto, pela Secretaria de Educação, publicou na quarta-feira (2) um chamamento público para escolher uma Organização da Sociedade Civil (OSC) que vai ajudar a implantar o modelo cívico-militar na Escola Municipal Maria Dalva Silva Pagotto, no bairro Redentora, segundo o Diário da Região.",
+        "O município prevê pagar R$ 800 mil, com dinheiro do Tesouro municipal, em um contrato de 12 meses. Isso dá R$ 66,7 mil por mês. A escola deve atender cerca de 250 alunos do 1º ao 5º ano, o que corresponde a uns R$ 3,2 mil por estudante ao ano.",
+        "O que não foi explicado: a publicação não diz quantos profissionais a entidade vai contratar, quais serão as funções e os salários deles, quais tarefas caberão a militares e como a rotina da escola será dividida entre a entidade e os professores da rede municipal.",
+        "Em texto publicado no portal da Prefeitura em setembro, o município afirma que a equipe cívico-disciplinar poderá apoiar a entrada e a saída, os intervalos, atividades cívicas e a prevenção de conflitos. Segundo a Prefeitura, esses profissionais não terão hierarquia sobre os professores, não poderão interferir no conteúdo pedagógico, não terão poder de polícia e não haverá treinamento operacional.",
+        "O Rio Preto Informa vai acompanhar o resultado do chamamento e a entidade escolhida. As perguntas que seguem abertas: quantas pessoas serão contratadas, com qual salário, e quem responde pela disciplina dos alunos."
+      ],
+      "fonte": "Diário da Região; Prefeitura de Rio Preto",
+      "link": "https://www.diariodaregiao.com.br/m/prefeitura-vai-destinar-r-800-mil-para-finalizar-equipe-da-escola-civico-militar.1796257320122",
+      "imagem": "",
+      "foto": "https://riopretoinforma.github.io/midia/fotos/2026-12-01/paco-municipal.jpg",
+      "credito_foto": "Paço Municipal de Rio Preto, foto de arquivo. Wikimedia Commons, CC BY 3.0"
+    },
+    {
       "id": "2026-12-03-rafael-guanaes-deixa-mirassol",
       "data": "2026-12-03",
       "editoria": "ESPORTE",

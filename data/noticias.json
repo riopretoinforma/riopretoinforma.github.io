@@ -1,6 +1,43 @@
 {
   "noticias": [
     {
+      "id": "2026-12-04-feriado-imaculada-conceicao-abre-fecha",
+      "data": "2026-12-04",
+      "editoria": "SERVIÇO",
+      "destaque": true,
+      "titulo": "Feriado de 8 de dezembro: veja o que abre e fecha em Rio Preto",
+      "resumo": "Na terça (8), Dia da Imaculada Conceição, as UBSs fecham e as UPAs ficam abertas 24 horas. Ônibus rodam com tabela de sábado e o estacionamento rotativo não cobra.",
+      "texto": [
+        "A Prefeitura de Rio Preto divulgou o funcionamento dos serviços no feriado do Dia da Imaculada Conceição, na terça-feira (8). Alguns locais também mudam de horário entre sábado (5) e segunda (7).",
+        "Saúde: as UBSs fecham. As UPAs Jaguaré, Tangará, Santo Antônio e Norte ficam abertas 24 horas para urgência e emergência. A Farmácia Municipal Centro abre das 8h às 14h. A Farmácia Municipal Norte abre no sábado (5) das 10h às 15h e na segunda (7) das 10h às 19h, e fecha no domingo (6) e no feriado. A telemedicina gratuita (0800 77 22 123) funciona de 5 a 8/12, com agendamento das 7h às 17h e consultas das 7h às 19h.",
+        "Transporte e trânsito: na segunda (7), os ônibus rodam com tabela de dia útil; na terça (8), com tabela de sábado. O estacionamento rotativo funciona normalmente na segunda, das 8h às 17h, e não cobra no feriado.",
+        "Compras: o Shopping Azul (Waldemar Alves dos Santos) abre das 8h às 18h no sábado, das 8h às 15h no domingo e no feriado, e das 8h às 22h na segunda. O Shopping HB abre só na segunda, das 5h às 17h. As feiras livres funcionam normalmente. No Mercadão, no dia 8, as bancas fecham às 12h e bares e restaurantes às 16h.",
+        "Lazer e cultura: o Zoobotânico e a Cidade da Criança fecham na segunda e abrem no feriado, das 9h às 17h. Os Parques Ecológicos Norte e Sul abrem das 9h às 17h no sábado, no domingo e no feriado, e fecham na segunda. O Júpiter Olímpico abre das 8h às 22h na segunda e no feriado. As piscinas públicas do Pinheirinho e do Schmitt abrem na segunda e no feriado, das 8h às 11h e das 14h às 17h. Museu Municipal e Biblioteca Pública fecham no feriado."
+      ],
+      "fonte": "Prefeitura de Rio Preto",
+      "link": "https://www.riopreto.sp.gov.br/noticias/confira-o-que-abre-e-fecha-no-feriado-da-imaculada-conceicao",
+      "imagem": "",
+      "foto": "https://riopretoinforma.github.io/midia/fotos/2026-11-30/upa-jaguare.jpg",
+      "credito_foto": "UPA Jaguaré, em Rio Preto (foto de 2020). Ivan Feitosa / Prefeitura de Rio Preto, CC BY-NC 2.0"
+    },
+    {
+      "id": "2026-12-04-semae-limpeza-reservatorios-9-a-11-dezembro",
+      "data": "2026-12-04",
+      "editoria": "SERVIÇO",
+      "titulo": "Limpeza de reservatórios pode deixar Solo Sagrado II, Residencial das Américas e Maria Clara sem água",
+      "resumo": "O Semae limpa reservatórios entre 9 e 11 de dezembro. Nos três bairros, a água é cortada às 22h da véspera e deve voltar até as 20h do dia seguinte.",
+      "texto": [
+        "O Semae divulgou o cronograma de limpeza de reservatórios de 9 a 12 de dezembro, segundo a Prefeitura de Rio Preto. Durante o serviço pode haver interrupção no abastecimento em alguns bairros.",
+        "Dia 9/12, Penha: sem interrupção. Dia 10/12, Solo Sagrado II e Residencial das Américas: a água é cortada a partir das 22h do dia 9 e deve voltar a partir das 18h do dia 10, com normalização até as 20h. Dia 11/12, Dignidade III (José Bernardes Coelho): sem interrupção. Dia 11/12, Maria Clara: corte a partir das 22h do dia 10, com volta prevista a partir das 18h e normalização até as 20h do dia 11.",
+        "Os moradores serão avisados por carro de som, redes sociais e SMS. A dica é encher a caixa d'água e separar água para o dia."
+      ],
+      "fonte": "Prefeitura de Rio Preto / Semae",
+      "link": "https://www.riopreto.sp.gov.br/noticias/cronograma-de-limpeza-de-reservatorios-de-9-a-12-de-dezembro",
+      "imagem": "",
+      "foto": "https://riopretoinforma.github.io/midia/fotos/2026-12-02/torneira.jpg",
+      "credito_foto": "Imagem ilustrativa. Vien Hoang, Wikimedia Commons, CC0"
+    },
+    {
       "id": "2026-12-04-escola-civico-militar-800-mil-osc",
       "data": "2026-12-04",
       "editoria": "CIDADE",

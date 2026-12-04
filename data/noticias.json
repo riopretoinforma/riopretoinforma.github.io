@@ -1,6 +1,23 @@
 {
   "noticias": [
     {
+      "id": "2026-12-04-vagas-emprego-885",
+      "data": "2026-12-04",
+      "editoria": "SERVIÇO",
+      "titulo": "Rio Preto tem 885 vagas de emprego abertas nesta sexta-feira",
+      "resumo": "Os destaques são auxiliar de logística (90), auxiliar de produção (85), monitor (70) e atendente (62). Dá para se candidatar pela internet ou nos postos de atendimento.",
+      "texto": [
+        "O serviço gratuito de intermediação de mão de obra da Prefeitura de Rio Preto está com 885 vagas de emprego abertas nesta sexta-feira (4), para vários níveis de escolaridade.",
+        "Os destaques são: auxiliar de logística (90 vagas), auxiliar de produção (85), monitor (70), atendente (62), vendedor (45), jovem aprendiz (37), auxiliar de loja (36), auxiliar de limpeza (35), auxiliar de expedição (26) e operador de caixa (21).",
+        "Para consultar as vagas, cadastrar o currículo e se candidatar, basta acessar o Balcão de Empregos pelo portal da Prefeitura. Também há atendimento presencial nos postos do serviço."
+      ],
+      "fonte": "Prefeitura de Rio Preto",
+      "link": "https://www.riopreto.sp.gov.br/noticias/vagas-de-emprego-em-rio-preto-nesta-sexta-feira-04-de-dezembro",
+      "imagem": "",
+      "foto": "https://riopretoinforma.github.io/midia/fotos/2026-12-02/calcadao.jpg",
+      "credito_foto": "Imagem ilustrativa: Calçadão de Rio Preto, foto de arquivo (Panoramio). Wikimedia Commons, CC BY 3.0"
+    },
+    {
       "id": "2026-12-04-feriado-imaculada-conceicao-abre-fecha",
       "data": "2026-12-04",
       "editoria": "SERVIÇO",

@@ -1,6 +1,23 @@
 {
   "noticias": [
     {
+      "id": "2026-12-04-funfarme-almocos-leiloes-domingo",
+      "data": "2026-12-04",
+      "editoria": "SAÚDE",
+      "titulo": "Mirassol, Poloni, José Bonifácio e Parisi fazem almoços e leilões no domingo para ajudar o HB",
+      "resumo": "Os eventos começam às 10h e às 11h e o dinheiro vai para o Complexo Funfarme, que mantém o Hospital de Base e o Hospital da Criança e Maternidade.",
+      "texto": [
+        "Quatro cidades da região fazem neste domingo (6) almoços e leilões de gado em favor do Complexo Funfarme, segundo o Diário da Região. O dinheiro ajuda a manter o Hospital de Base (HB), o Hospital da Criança e Maternidade (HCM) e as outras unidades, que atendem Rio Preto e centenas de cidades.",
+        "Mirassol: 1º Almoço Beneficente e Paella Caipira, a partir das 10h, no Campo do Regissol. Poloni: 11º Leilão de Gado, às 11h, no Salão Paroquial da Praça da Matriz. José Bonifácio: 10º Almoço e Leilão de Gado de José Bonifácio e Ubarana, às 11h, na Igreja Monte Alegre. Parisi: 5º Leilão de Gado, às 11h, no Salão Paroquial da Praça Nossa Senhora Aparecida.",
+        "Segundo a Funfarme, só os moradores de Mirassol somaram em 2025 mais de 50 mil atendimentos ambulatoriais e de urgência, 3.260 internações, 2.716 cirurgias e 8.446 atendimentos de câncer no complexo."
+      ],
+      "fonte": "Diário da Região",
+      "link": "https://www.diariodaregiao.com.br/m/quatro-cidades-realizam-eventos-beneficentes-em-prol-da-funfarme.1796265040638",
+      "imagem": "",
+      "foto": "https://riopretoinforma.github.io/midia/fotos/2026-12-01/hb.jpg",
+      "credito_foto": "Hospital de Base de Rio Preto. Marcos Morelli/Prefeitura de Rio Preto, CC BY 2.0"
+    },
+    {
       "id": "2026-12-04-vagas-emprego-885",
       "data": "2026-12-04",
       "editoria": "SERVIÇO",

@@ -1,6 +1,23 @@
 {
   "noticias": [
     {
+      "id": "2026-12-05-alerta-tempestade-inmet-segunda",
+      "data": "2026-12-05",
+      "editoria": "SERVIÇO",
+      "titulo": "Inmet põe Rio Preto em alerta de tempestade para segunda-feira (7)",
+      "resumo": "O alerta amarelo vale o dia todo e prevê chuva de até 50 mm, ventos de até 60 km/h e granizo. Em emergência, ligue para a Defesa Civil (199) ou os Bombeiros (193).",
+      "texto": [
+        "O Instituto Nacional de Meteorologia (Inmet) emitiu alerta amarelo de tempestade para São José do Rio Preto e cidades da região na segunda-feira (7), das 0h01 às 23h59, segundo O Tempo.",
+        "A previsão é de chuva de até 50 milímetros no dia, ventos de até 60 km/h e possibilidade de granizo. O Inmet classifica como baixo o risco de queda de energia, queda de árvores, estragos em plantações e alagamentos.",
+        "A orientação é evitar ficar embaixo de árvores e perto de placas e postes durante o temporal, e não atravessar ruas alagadas. Em emergência, ligue para a Defesa Civil (199) ou para os Bombeiros (193). Terça-feira (8) é feriado na cidade."
+      ],
+      "fonte": "O Tempo, com dados do Inmet",
+      "link": "https://www.otempo.com.br/tempo/2026/12/4/granizo-e-ventos-de-ate-60-km-h-sao-jose-do-rio-preto-entra-em-alerta-amarelo-de-tempestade-pelo-inmet",
+      "imagem": "",
+      "foto": "https://riopretoinforma.github.io/midia/fotos/2026-12-02/represa.jpg",
+      "credito_foto": "Represa Municipal de Rio Preto, foto de arquivo. Jesiel, Wikimedia Commons, CC BY-SA 4.0"
+    },
+    {
       "id": "2026-12-04-funfarme-almocos-leiloes-domingo",
       "data": "2026-12-04",
       "editoria": "SAÚDE",

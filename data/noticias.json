@@ -1,6 +1,25 @@
 {
   "noticias": [
     {
+      "id": "2026-12-05-santa-casa-casa-branca-38-milhoes",
+      "data": "2026-12-05",
+      "editoria": "CIDADE",
+      "destaque": true,
+      "titulo": "Seis meses depois da anulação, R$ 3,8 milhões da Santa Casa de Casa Branca ainda não voltaram a Rio Preto",
+      "resumo": "A Prefeitura adiantou R$ 4,7 milhões de um convênio de R$ 11,9 milhões antes de qualquer exame. O contrato foi anulado em maio, só R$ 950 mil foram devolvidos e o hospital voltou a pedir acordo nesta semana.",
+      "texto": [
+        "O caso do convênio com a Santa Casa de Casa Branca voltou ao noticiário nesta semana. Segundo o Diário da Região, o hospital pediu um acordo à Prefeitura de Rio Preto para devolver o dinheiro, e a cidade deve cobrar os R$ 3,8 milhões que ainda faltam.",
+        "Relembre: a Prefeitura assinou um convênio de R$ 11,9 milhões com a Santa Casa para exames e adiantou R$ 4,7 milhões em abril, antes de qualquer atendimento. Em maio, o prefeito Fábio Candido (PL) anulou o contrato após parecer da Procuradoria. Até setembro, segundo o Portal da Cidade de Casa Branca, o hospital tinha devolvido R$ 950 mil e propunha parcelar o restante. O ex-secretário Rubem Bottas deixou o cargo.",
+        "Em junho, a Procuradoria do Município aceitou negociar a devolução, mas exigiu que o hospital reconheça a nulidade do convênio e que haja punição. A Prefeitura também entrou com ação de improbidade contra Bottas, uma assessora e a Santa Casa. O caso é investigado por uma CEI da Câmara, pelo Ministério Público e pelo Tribunal de Contas, e qualquer acordo depende do Ministério Público e da Justiça (Gazeta de Rio Preto e Região Noroeste).",
+        "O que segue sem resposta pública: quando o dinheiro volta ao caixa da Saúde, se haverá correção e quem autorizou pagar adiantado. O Rio Preto Informa vai acompanhar."
+      ],
+      "fonte": "Diário da Região; Portal da Cidade Casa Branca; Gazeta de Rio Preto; Região Noroeste",
+      "link": "https://www.gazetaderiopreto.com.br/prefeitura-aceita-negociar-devolucao-de-r-38-milhoes-mas-faz-exigencias/",
+      "imagem": "",
+      "foto": "https://riopretoinforma.github.io/midia/fotos/2026-12-01/paco-municipal.jpg",
+      "credito_foto": "Paço Municipal de Rio Preto, foto de arquivo. Wikimedia Commons, CC BY 3.0"
+    },
+    {
       "id": "2026-12-05-alerta-tempestade-inmet-segunda",
       "data": "2026-12-05",
       "editoria": "SERVIÇO",

@@ -1,6 +1,26 @@
 {
   "noticias": [
     {
+      "id": "2026-12-06-vacina-covid-idosos-19-por-cento",
+      "data": "2026-12-06",
+      "editoria": "SAÚDE",
+      "destaque": false,
+      "titulo": "Só 19% dos idosos de Rio Preto tomaram a vacina da Covid no 1º semestre",
+      "resumo": "Secretaria de Saúde leva as doses a 18 casas de repouso em dezembro. Nos postos, a vacina está disponível de segunda a sexta, e cinco UBSs atendem até 19h30.",
+      "texto": [
+        "A Secretaria de Saúde de Rio Preto vai intensificar em dezembro a vacinação contra a Covid nas Instituições de Longa Permanência de Idosos (ILPIs) e casas de repouso. Na primeira semana, quatro instituições receberam as equipes, e outras 14 estão programadas.",
+        "O motivo é a procura baixa. Segundo a Prefeitura, no primeiro semestre de 2026 foram aplicadas 17.096 doses em pessoas com 60 anos ou mais, o equivalente a só 19% da população estimada dessa faixa etária na cidade.",
+        "Para idosos e pessoas com imunidade baixa, o esquema prevê duas doses por ano, com seis meses de intervalo. Gestantes, crianças e os demais grupos prioritários tomam uma dose anual.",
+        "Onde tomar: em todas as unidades básicas de saúde, de segunda a sexta, das 7h30 às 16h30. Em horário estendido, até 19h30, nas UBSs João Paulo II/Jaguaré, Parque Industrial, Solo Sagrado, São Deocleciano e Vetorazzo.",
+        "A Prefeitura não informou a cobertura do segundo semestre nem a meta para dezembro."
+      ],
+      "fonte": "Prefeitura de São José do Rio Preto (Secretaria de Saúde)",
+      "link": "https://www.riopreto.sp.gov.br/noticias/saude-intensifica-vacinacao-contra-covid-em-casas-de-repouso",
+      "imagem": "",
+      "foto": "https://riopretoinforma.github.io/midia/fotos/2026-12-06/vacina-covid-frasco.jpg",
+      "credito_foto": "Imagem ilustrativa. US Census Bureau (domínio público), via Wikimedia Commons"
+    },
+    {
       "id": "2026-12-06-painel-arboviroses-dengue-usp",
       "data": "2026-12-06",
       "editoria": "SAÚDE",

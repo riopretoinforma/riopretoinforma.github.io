@@ -1,6 +1,25 @@
 {
   "noticias": [
     {
+      "id": "2026-12-06-gcm-operacao-natal-seguro",
+      "data": "2026-12-06",
+      "editoria": "CIDADE",
+      "destaque": false,
+      "titulo": "GCM começa a Operação Natal Seguro, com 100 guardas por dia e base móvel 24h no Calçadão",
+      "resumo": "O reforço vai até 31 de dezembro. No Calçadão, o patrulhamento é das 9h às 23h, e a Represa Municipal também terá mais guardas à noite e nos fins de semana.",
+      "texto": [
+        "A Guarda Civil Municipal (GCM) de Rio Preto começou neste sábado (5) a Operação Natal Seguro 2026, que vai até 31 de dezembro, segundo a Prefeitura. A ideia é reforçar a segurança no período de compras e festas de fim de ano.",
+        "No Calçadão, o policiamento será reforçado todos os dias, das 9h às 23h, com viaturas nos principais cruzamentos e uma base móvel 24 horas na Praça Dom José Marcondes. A Central de Videomonitoramento terá guardas acompanhando a área central em tempo real. Segundo a Prefeitura, cerca de 100 guardas por dia vão atuar no reforço.",
+        "A Represa Municipal, que recebe mais gente em dezembro, também terá mais policiamento, principalmente à noite e nos fins de semana, além de câmeras 24 horas e apoio de viaturas.",
+        "O anúncio não fala das UPAs. Em 29 de novembro, a Prefeitura prometeu reforço da GCM nas unidades de pronto atendimento; o Rio Preto Informa vai perguntar se esse reforço continua durante a operação."
+      ],
+      "fonte": "Prefeitura de Rio Preto",
+      "link": "https://www.riopreto.sp.gov.br/noticias/gcm-inicia-operacao-natal-seguro-para-reforcar-policiamento-no-centro",
+      "imagem": "",
+      "foto": "https://riopretoinforma.github.io/midia/fotos/2026-12-01/gcm-centro.jpg",
+      "credito_foto": "Viatura e base móvel da GCM no Centro de Rio Preto (foto de arquivo, 2024). Marcos Morelli / Prefeitura de Rio Preto, CC BY 2.0"
+    },
+    {
       "id": "2026-12-06-emprestimos-693-milhoes-perguntas",
       "data": "2026-12-06",
       "editoria": "CIDADE",

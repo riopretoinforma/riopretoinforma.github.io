@@ -1,6 +1,26 @@
 {
   "noticias": [
     {
+      "id": "2026-12-06-emprestimos-693-milhoes-perguntas",
+      "data": "2026-12-06",
+      "editoria": "CIDADE",
+      "destaque": true,
+      "titulo": "Rio Preto soma R$ 693,9 milhões em empréstimos em 2026, e a Prefeitura ainda não divulgou juros e prazo da maior parte",
+      "resumo": "São R$ 644 milhões com a Caixa pelo Finisa, sem taxa nem prazo publicados no balanço, e mais R$ 49,9 milhões para a Saúde, que vão custar mais de R$ 100 milhões até a quitação.",
+      "texto": [
+        "Somando os números divulgados pela própria Prefeitura nesta semana, Rio Preto contratou ou autorizou R$ 693,9 milhões em empréstimos em 2026.",
+        "A maior parte, R$ 644 milhões, veio de duas operações com a Caixa Econômica Federal pelo programa Finisa: uma de R$ 471 milhões, com garantia da União, e outra de R$ 173 milhões, com garantia do Fundo de Participação dos Municípios. Segundo a Secretaria da Fazenda, cerca de R$ 273 milhões quitaram contratos antigos e R$ 371 milhões vão para recapeamento, escolas, pontos de ônibus e obras no cemitério São João Batista.",
+        "O segundo, de R$ 49,9 milhões para a Saúde, foi aprovado pela Câmara em 1º de dezembro. Neste caso a Prefeitura informou as condições: juros de 11,59% ao ano, carência de 24 meses e 20 anos para pagar, o que leva o custo total a pouco mais de R$ 100 milhões, segundo o Diário da Região.",
+        "O que segue sem resposta pública: a taxa de juros e o prazo das duas operações do Finisa, quanto a cidade vai pagar no total por elas, a comparação entre as dívidas antigas quitadas e as novas, e quais ruas, escolas e pontos de ônibus serão feitos e em que prazo. Também não houve explicação pública sobre a tentativa de remanejar R$ 32 milhões da Saúde em setembro, rejeitada pela Câmara.",
+        "O Rio Preto Informa vai continuar cobrando esses números da Prefeitura e publica a resposta assim que ela vier."
+      ],
+      "fonte": "Prefeitura de Rio Preto; Diário da Região",
+      "link": "https://www.riopreto.sp.gov.br/noticias/fazenda-capta-r-644-milhoes-reduz-conta-de-energia-e-amplia-servicos",
+      "imagem": "",
+      "foto": "https://riopretoinforma.github.io/midia/fotos/2026-12-01/paco-municipal.jpg",
+      "credito_foto": "Paço Municipal de Rio Preto, foto de arquivo. Wikimedia Commons, CC BY 3.0"
+    },
+    {
       "id": "2026-12-05-santa-casa-casa-branca-38-milhoes",
       "data": "2026-12-05",
       "editoria": "CIDADE",

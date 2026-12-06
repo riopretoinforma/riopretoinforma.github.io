@@ -1,6 +1,25 @@
 {
   "noticias": [
     {
+      "id": "2026-12-06-painel-arboviroses-dengue-usp",
+      "data": "2026-12-06",
+      "editoria": "SAÚDE",
+      "destaque": false,
+      "titulo": "Rio Preto ganha painel em tempo real para monitorar dengue, zika e chikungunya",
+      "resumo": "Ferramenta feita com USP, Fatec e Empro junta dados de casos, do mosquito e do clima para apontar bairros com mais risco. Próxima etapa prevê 10 estações meteorológicas na cidade.",
+      "texto": [
+        "A Secretaria de Saúde de Rio Preto apresentou na sexta-feira (4) o primeiro Painel de Monitoramento de Arboviroses em tempo real da cidade, feito em parceria com a USP, a Fatec de Rio Preto e a Empro, empresa municipal de tecnologia, segundo a Prefeitura.",
+        "O painel reúne em um só lugar os dados de casos, do mosquito Aedes aegypti e do ambiente, que hoje as equipes de vigilância usam separadamente. A ideia é cruzar essas informações para identificar as áreas com mais risco de transmissão de dengue, zika e chikungunya e agir antes.",
+        "Uma das próximas etapas prevê a instalação de estações meteorológicas em dez áreas da cidade, para entender como o clima influencia a proliferação do mosquito. O projeto é coordenado pelo professor Francisco Chiaravalloti Neto, da Faculdade de Saúde Pública da USP.",
+        "A Prefeitura não informou se o painel será aberto para consulta da população nem quando as estações meteorológicas serão instaladas. A prevenção continua a mesma: eliminar água parada em casa toda semana."
+      ],
+      "fonte": "Prefeitura de Rio Preto",
+      "link": "https://www.riopreto.sp.gov.br/noticias/rio-preto-apresenta-painel-de-monitoramento-de-arbovirores",
+      "imagem": "",
+      "foto": "https://riopretoinforma.github.io/midia/fotos/2026-12-03/aedes.jpg",
+      "credito_foto": "Imagem ilustrativa: mosquito Aedes aegypti. James Gathany / CDC, domínio público"
+    },
+    {
       "id": "2026-12-06-gcm-operacao-natal-seguro",
       "data": "2026-12-06",
       "editoria": "CIDADE",

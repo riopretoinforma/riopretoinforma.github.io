@@ -1,6 +1,25 @@
 {
   "noticias": [
     {
+      "id": "2026-12-07-doadores-da-alegria-312-criancas",
+      "data": "2026-12-07",
+      "editoria": "CIDADE",
+      "destaque": false,
+      "titulo": "Campanha quer garantir presente de Natal para 312 crianças em Rio Preto",
+      "resumo": "Na campanha Doadores da Alegria, quem quiser ajudar escolhe um pedido na árvore do Plaza Shopping, compra o presente sugerido e entrega no local até 20 de dezembro.",
+      "texto": [
+        "Uma campanha de Natal em Rio Preto quer garantir presente para 312 crianças, de bebês a jovens de 16 anos. Na ação Doadores da Alegria, organizada pelo Plaza Shopping, o participante \"adota\" o pedido de uma criança.",
+        "Como participar: vá até a árvore de Natal no piso Romeu Strazzi (2º andar), perto da praça de alimentação. Cada voucher traz a idade da criança e sugestões de presente. Depois de escolher um pedido, compre um dos presentes sugeridos e entregue no balcão da campanha, que funciona em todo o horário do shopping.",
+        "A campanha vai até 20 de dezembro. A cada pedido adotado, um laço é colocado na árvore no lugar do voucher.",
+        "A reportagem original não informou quais instituições ou famílias vão receber os presentes."
+      ],
+      "fonte": "Diário da Região",
+      "link": "https://www.diariodaregiao.com.br/m/campanha-doadores-da-alegria-incentiva-pessoas-a-mudar-o-natal-de-312-criancas.1796265040727",
+      "imagem": "",
+      "foto": "https://riopretoinforma.github.io/midia/fotos/2026-12-06/presentes-ilustracao.jpg",
+      "credito_foto": "Ilustração: Rio Preto Informa"
+    },
+    {
       "id": "2026-12-07-carnaval-2027-26-propostas",
       "data": "2026-12-07",
       "editoria": "CULTURA",

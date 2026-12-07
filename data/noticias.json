@@ -1,6 +1,25 @@
 {
   "noticias": [
     {
+      "id": "2026-12-07-chuva-dezembro-38-por-cento-represa",
+      "data": "2026-12-07",
+      "editoria": "CIDADE",
+      "destaque": false,
+      "titulo": "Em sete dias, dezembro já tem 38,6% da chuva esperada para o mês em Rio Preto",
+      "resumo": "Foram 102,6 mm até esta segunda (7), sendo 63,2 mm em 24 horas. A Represa Municipal subiu 30,4 cm e está 60,7 cm acima do vertedouro.",
+      "texto": [
+        "Rio Preto registrou 102,6 milímetros de chuva nos primeiros sete dias de dezembro, o equivalente a 38,6% da média histórica do mês inteiro (265,6 mm). Só nas últimas 24 horas foram 63,2 mm, segundo dados do Semae.",
+        "Em novembro, a chuva ficou abaixo da média: 117,3 mm, 29,5% a menos que os 166,4 mm esperados.",
+        "Com a chuva, o Lago 1 da Represa Municipal subiu 30,4 centímetros entre as duas últimas medições e chegou nesta segunda a 60,7 centímetros acima do vertedouro.",
+        "No ano, o acumulado chegou a 1.481,6 mm, mais do que em todo o ano de 2024 (1.461,5 mm) e de 2025 (1.132 mm). Segundo o Semae, o volume ajuda a captação de água no curto prazo, mas a segurança do abastecimento nos próximos meses depende da regularidade das chuvas e do consumo."
+      ],
+      "fonte": "Diário da Região, com dados do Semae",
+      "link": "https://www.diariodaregiao.com.br/m/chuva-em-dezembro-ja-representa-38-6-da-media-historica-do-mes-em-rio-preto.1796265040737",
+      "imagem": "",
+      "foto": "https://riopretoinforma.github.io/midia/fotos/2026-12-02/represa.jpg",
+      "credito_foto": "Represa Municipal de Rio Preto, foto de arquivo. Jesiel, Wikimedia Commons, CC BY-SA 4.0"
+    },
+    {
       "id": "2026-12-07-procissao-imaculada-conceicao-estoril",
       "data": "2026-12-07",
       "editoria": "CIDADE",

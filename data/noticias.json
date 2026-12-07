@@ -1,6 +1,25 @@
 {
   "noticias": [
     {
+      "id": "2026-12-07-procissao-imaculada-conceicao-estoril",
+      "data": "2026-12-07",
+      "editoria": "CIDADE",
+      "destaque": false,
+      "titulo": "Feriado de terça (8): procissão da Imaculada Conceição deve reunir mil pessoas no Estoril",
+      "resumo": "Paróquia Imaculada Conceição tem programação o dia todo, com missa às 8h, terço ao meio-dia e missa solene às 19h, seguida de procissão pelas ruas do entorno da igreja.",
+      "texto": [
+        "Rio Preto tem feriado municipal nesta terça-feira (8), dia da Imaculada Conceição. A paróquia que leva o nome da santa, no bairro Estoril, preparou programação especial e espera de 800 a mil pessoas na procissão, segundo o pároco, padre Luciano Lídio da Silva.",
+        "Programação: às 8h, missa com consagração a Nossa Senhora (mais de 80 fiéis devem se consagrar). Ao meio-dia, oração do terço. Às 19h, missa solene seguida da procissão com a imagem iluminada da Imaculada Conceição pelas ruas ao redor da igreja.",
+        "Segundo o padre, o arcebispo não vai participar das celebrações. Para os católicos, a missa do dia é de preceito.",
+        "Quem for de carro deve esperar movimento maior nas ruas do entorno da igreja durante a procissão, à noite."
+      ],
+      "fonte": "Diário da Região",
+      "link": "https://www.diariodaregiao.com.br/m/mil-pessoas-sao-esperadas-na-procissao-da-paroquia-imaculada-conceicao-em-rio-preto.1796265040735",
+      "imagem": "",
+      "foto": "https://riopretoinforma.github.io/midia/fotos/2026-12-06/velas-ilustracao.jpg",
+      "credito_foto": "Ilustração: Rio Preto Informa"
+    },
+    {
       "id": "2026-12-07-doadores-da-alegria-312-criancas",
       "data": "2026-12-07",
       "editoria": "CIDADE",

@@ -1,6 +1,25 @@
 {
   "noticias": [
     {
+      "id": "2026-12-07-upas-gcm-reforco-sem-detalhes",
+      "data": "2026-12-07",
+      "editoria": "COBRANÇA",
+      "destaque": false,
+      "titulo": "Oito dias depois, Prefeitura ainda não detalhou o reforço da GCM nas UPAs",
+      "resumo": "Após agressões a profissionais de saúde na UPA Norte e na UPA Jaguaré na madrugada de 29/11, a Prefeitura prometeu reforçar o policiamento. Até esta segunda (7), não divulgou quantos guardas, em que horário nem desde quando.",
+      "texto": [
+        "Na madrugada de domingo, 29 de novembro, dois episódios de violência atingiram profissionais de saúde de Rio Preto: um médico na UPA Norte, no Jardim Antunes, e uma técnica de enfermagem na UPA Jaguaré. Segundo a própria administração informou ao Diário da Região, nas duas ocorrências não havia guarda da GCM dentro das unidades. De madrugada, em situações pontuais, a segurança é feita por rondas de viaturas nas redondezas.",
+        "Em nota, a Prefeitura afirmou na época que \"o policiamento nas UPAs será reforçado\". Não informou quantos guardas seriam destacados, se haveria presença fixa durante a madrugada nem a partir de quando o reforço começaria.",
+        "Oito dias depois, o Rio Preto Informa não encontrou nos canais oficiais da Prefeitura nenhuma informação nova sobre o reforço nas UPAs. No sábado (6), a GCM lançou a Operação Natal Seguro, com 100 guardas por dia no Centro e reforço na Represa, mas o anúncio não cita as unidades de saúde.",
+        "O que falta a Prefeitura explicar: quantos guardas estão hoje nas UPAs à noite, se a presença é fixa ou por ronda, desde quando vale o reforço e se a Operação Natal Seguro tira efetivo de outras áreas. O espaço segue aberto para a resposta da Prefeitura e da GCM."
+      ],
+      "fonte": "Diário da Região e Prefeitura de São José do Rio Preto",
+      "link": "https://www.riopreto.sp.gov.br/noticias",
+      "imagem": "",
+      "foto": "https://riopretoinforma.github.io/midia/fotos/2026-11-30/upa-jaguare.jpg",
+      "credito_foto": "UPA Jaguaré, em Rio Preto (foto de 2020). Ivan Feitosa / Prefeitura de Rio Preto, CC BY-NC 2.0"
+    },
+    {
       "id": "2026-12-06-vacina-covid-idosos-19-por-cento",
       "data": "2026-12-06",
       "editoria": "SAÚDE",

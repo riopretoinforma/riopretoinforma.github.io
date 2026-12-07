@@ -1,6 +1,25 @@
 {
   "noticias": [
     {
+      "id": "2026-12-07-carnaval-2027-26-propostas",
+      "data": "2026-12-07",
+      "editoria": "CULTURA",
+      "destaque": false,
+      "titulo": "Carnaval 2027: 26 blocos e escolas de samba disputam R$ 570 mil da Prefeitura",
+      "resumo": "Inscrições do chamamento terminaram na sexta (4). Até 15 projetos serão escolhidos, com valores de R$ 10 mil a R$ 90 mil. A festa está prevista para janeiro e fevereiro.",
+      "texto": [
+        "A Prefeitura de Rio Preto encerrou na sexta-feira (4) as inscrições para o Carnaval 2027, com 26 propostas de blocos carnavalescos e escolas de samba. O chamamento público da Secretaria de Cultura prevê R$ 570 mil para apoiar até 15 projetos.",
+        "Cada projeto escolhido vai receber de R$ 10 mil a R$ 90 mil, conforme o formato e o tamanho da apresentação. A novidade é a volta das escolas de samba, pela modalidade Ala Show, que teve quatro inscrições. Outras oito vieram de grupos estreantes.",
+        "Em 2026, o edital teve 24 inscrições e selecionou 12 blocos. As apresentações de 2027 estão previstas para janeiro e fevereiro.",
+        "Segundo o secretário de Cultura, Erick Soares, o número de propostas mostra o interesse dos grupos culturais em participar. A Prefeitura ainda não divulgou a data do resultado da seleção nem a programação."
+      ],
+      "fonte": "Prefeitura de São José do Rio Preto (Secretaria de Cultura)",
+      "link": "https://www.riopreto.sp.gov.br/noticias/chamamento-para-o-carnaval-2027-encerra-inscricoes-com-xxx-propostas",
+      "imagem": "",
+      "foto": "https://riopretoinforma.github.io/midia/fotos/2026-12-06/carnaval-ilustracao.jpg",
+      "credito_foto": "Ilustração: Rio Preto Informa"
+    },
+    {
       "id": "2026-12-07-upas-gcm-reforco-sem-detalhes",
       "data": "2026-12-07",
       "editoria": "COBRANÇA",

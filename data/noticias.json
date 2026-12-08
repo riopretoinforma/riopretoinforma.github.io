@@ -1,6 +1,25 @@
 {
   "noticias": [
     {
+      "id": "2026-12-08-emendas-vereadores-10-milhoes-barrados",
+      "data": "2026-12-08",
+      "editoria": "CIDADE",
+      "destaque": false,
+      "titulo": "R$ 10,3 milhões em emendas dos vereadores foram barrados; R$ 10,6 milhões dependem de nova análise",
+      "resumo": "Das 455 emendas impositivas para o Orçamento de 2027, só 200 passaram sem ressalvas. Novo parecer sobre as pendentes sai até quarta (9), antes da votação do Orçamento.",
+      "texto": [
+        "A análise técnica da Câmara de Rio Preto barrou R$ 10,3 milhões em emendas impositivas dos 23 vereadores para o Orçamento de 2027. Foram 89 emendas reprovadas (R$ 9,29 milhões) e quatro arquivadas por terem sido protocoladas fora do prazo (R$ 1,06 milhão).",
+        "Das 455 emendas apresentadas, 200 foram aprovadas sem ressalvas (R$ 20,6 milhões, para entidades sociais e de saúde) e 81 com ressalvas (R$ 7,3 milhões). Outras 81, que somam R$ 10,58 milhões, ficaram pendentes de documentação. A Procuradoria da Câmara deve dar novo parecer até esta quarta-feira (9), antes da votação do Orçamento de 2027, estimado em R$ 4,36 bilhões.",
+        "Cada vereador pôde destinar R$ 2,07 milhões, e metade tem de ir para a Saúde. Neste ano as regras ficaram mais rígidas, após determinações do STF e do Tribunal de Contas: cada emenda precisa de plano de trabalho com metas, público atendido, cronograma e custos.",
+        "O presidente da Câmara, Luciano Julião (PL), disse torcer para que as emendas pendentes sejam aprovadas, porque quem perde são as entidades e o público atendido. Segundo o parecer, a reprovação não tira o dinheiro do Orçamento: os valores podem ser redirecionados durante a votação ou negociados com a Prefeitura."
+      ],
+      "fonte": "Diário da Região",
+      "link": "https://www.diariodaregiao.com.br/m/emendas-que-somam-r-10-3-mi-sao-barradas-e-r-10-5-mi-estao-pendentes-em-rio-preto.1796265040708",
+      "imagem": "",
+      "foto": "https://riopretoinforma.github.io/midia/fotos/2026-12-01/camara.jpg",
+      "credito_foto": "Câmara Municipal de Rio Preto. Jesiel / Wikimedia Commons, CC BY-SA 4.0"
+    },
+    {
       "id": "2026-12-08-funfarme-quatro-convenios-442-milhoes",
       "data": "2026-12-08",
       "editoria": "SAÚDE",

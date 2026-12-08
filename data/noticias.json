@@ -1,6 +1,25 @@
 {
   "noticias": [
     {
+      "id": "2026-12-08-ponte-estancia-yvonne-sem-valor-prazo",
+      "data": "2026-12-08",
+      "editoria": "COBRANÇA",
+      "destaque": false,
+      "titulo": "Ponte da Estância Yvonne: convênio com o Estado foi anunciado, mas sem valor, prazo nem data de início",
+      "resumo": "A Prefeitura anunciou na sexta (4) um convênio com o Governo de SP para uma nova travessia sobre o Córrego Felicidade. Moradores de cinco bairros esperam há mais de 30 anos. O anúncio não diz quanto a obra custa nem quando começa.",
+      "texto": [
+        "A Prefeitura de Rio Preto anunciou na sexta-feira (4) um convênio com o Governo do Estado para construir uma nova travessia sobre o Córrego Felicidade, na Estrada Jornalista Roberto Marinho, na região da Estância Yvonne. A articulação foi feita pela Defesa Civil municipal com a Defesa Civil estadual.",
+        "Segundo a Prefeitura, a obra vai atender moradores de cinco bairros que esperam há mais de 30 anos por uma solução. Em dias de chuva, a travessia atual sofre com alagamentos e danos na estrutura. O prefeito Coronel Fábio Cândido disse que a parceria \"permite transformar uma antiga reivindicação em realidade\".",
+        "O que o anúncio não informa: o valor do convênio, quanto cabe ao Estado e quanto à Prefeitura, o prazo da obra, a data de início, se já existe projeto pronto e se haverá licitação. Também não diz quais são os cinco bairros atendidos.",
+        "Com dezembro chuvoso (102,6 mm em sete dias, segundo o Semae), a pergunta dos moradores é quando a obra sai do papel. O espaço segue aberto para a resposta da Prefeitura."
+      ],
+      "fonte": "Prefeitura de São José do Rio Preto",
+      "link": "https://www.riopreto.sp.gov.br/noticias/prefeitura-e-estado-firmam-parceria-para-ponte-na-estancia-yvonne",
+      "imagem": "",
+      "foto": "https://riopretoinforma.github.io/midia/fotos/2026-12-08/ponte-ilustracao.jpg",
+      "credito_foto": "Ilustração: Rio Preto Informa"
+    },
+    {
       "id": "2026-12-07-chuva-dezembro-38-por-cento-represa",
       "data": "2026-12-07",
       "editoria": "CIDADE",

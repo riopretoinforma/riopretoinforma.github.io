@@ -1,6 +1,24 @@
 {
   "noticias": [
     {
+      "id": "2026-12-08-rua-belmonte-obra-agua-interdicoes",
+      "data": "2026-12-08",
+      "editoria": "SERVIÇO",
+      "destaque": false,
+      "titulo": "Obra de água deixa Rua Belmonte com interdições parciais até quinta (11)",
+      "resumo": "Prefeitura instala registros e interliga redes para melhorar o abastecimento da Vila Gasbarro, Vila Ipiranga e Anchieta. Trechos da Rua Belmonte e da Rua Goiás têm bloqueio parcial.",
+      "texto": [
+        "A Prefeitura de Rio Preto está modernizando o sistema de abastecimento de água da Vila Gasbarro, da Vila Ipiranga e do Anchieta. A obra instala registros e interliga redes de distribuição, e a previsão é terminar até quinta-feira (11).",
+        "Durante o serviço, a Rua Belmonte tem interdições parciais em vários cruzamentos: com as ruas Feiez Gattaz, João Cândido Ferreira, Achiles Benfati, Prof. Antonio de Barros Serra e Santa Catarina; com a Avenida Castro Alves e a Rua Pará; e com a Avenida 25 de Janeiro, as ruas Iriritiba, Itanhaém, Ararigboia, Marcolino Barreto e Totó Duarte e a Avenida Philadelpho Manoel Gouveia Neto.",
+        "A Rua Goiás também tem bloqueio parcial nas esquinas com a Rua Companhia de Jesus e a Rua Nove de Junho. Segundo a Prefeitura, toda a área está sinalizada com cones e cavaletes. Quem passa pela região deve esperar trânsito mais lento até o fim da obra."
+      ],
+      "fonte": "Prefeitura de São José do Rio Preto",
+      "link": "https://www.riopreto.sp.gov.br/noticias/vila-gasbarro-vila-ipiranga-anchieta-recebem-modernizacao",
+      "imagem": "",
+      "foto": "https://riopretoinforma.github.io/midia/fotos/2026-12-08/obra-agua-ilustracao.jpg",
+      "credito_foto": "Ilustração Rio Preto Informa"
+    },
+    {
       "id": "2026-12-08-ponte-estancia-yvonne-sem-valor-prazo",
       "data": "2026-12-08",
       "editoria": "COBRANÇA",

@@ -1,6 +1,25 @@
 {
   "noticias": [
     {
+      "id": "2026-12-08-funfarme-quatro-convenios-442-milhoes",
+      "data": "2026-12-08",
+      "editoria": "SAÚDE",
+      "destaque": false,
+      "titulo": "Prefeitura assina 4 convênios de R$ 442,7 milhões com a Funfarme, válidos até 2028",
+      "resumo": "Acordos com a mantenedora do Hospital de Base cobrem UBSs, especialidades, urgência, SAMU e vigilância em saúde. O contrato anterior foi julgado irregular pelo Tribunal de Contas em 2024.",
+      "texto": [
+        "A Prefeitura de Rio Preto assinou quatro convênios com a Fundação Faculdade Regional de Medicina (Funfarme), mantenedora do Hospital de Base e do Hospital da Criança e Maternidade, que somam R$ 442,7 milhões. Os acordos foram assinados em 1º de dezembro, publicados no Diário Oficial de domingo (6) e valem até outubro de 2028.",
+        "O maior, de R$ 183,86 milhões, é para urgência, emergência e SAMU, com metas mensais de 65 mil atendimentos médicos e 5 mil atendimentos do SAMU. A atenção básica nas UBSs fica com R$ 144,47 milhões (100 mil consultas e procedimentos médicos por mês), as especialidades e exames com R$ 108,8 milhões e a vigilância em saúde com R$ 5,57 milhões.",
+        "A divisão em quatro convênios vem depois de questionamentos sobre contratos anteriores. Em julho de 2024, o Tribunal de Contas do Estado julgou irregular uma parceria de até R$ 193,7 milhões. No Conselho Municipal de Saúde, que aprovou os novos convênios com três abstenções e um voto contra, um conselheiro disse que levaria a documentação ao Ministério Público Federal.",
+        "A secretária de Saúde, Lígia Cavassani, disse ao Diário da Região que os convênios garantem a continuidade dos atendimentos, agora com metas de qualidade além das de quantidade, e que a Prefeitura pretende reduzir esse tipo de vínculo depois do concurso público. Segundo ela, os valores podem subir ou cair por aditivo durante a vigência. A Prefeitura não informou quando o concurso será homologado."
+      ],
+      "fonte": "Diário da Região",
+      "link": "https://www.diariodaregiao.com.br/m/saude-firma-4-convenios-de-r-442-7-mi-com-a-funfarme.1796265040761",
+      "imagem": "",
+      "foto": "https://riopretoinforma.github.io/midia/fotos/2026-12-01/hb.jpg",
+      "credito_foto": "Hospital de Base de Rio Preto. Marcos Morelli/Prefeitura de Rio Preto, CC BY 2.0"
+    },
+    {
       "id": "2026-12-08-oab-congresso-direitos-humanos",
       "data": "2026-12-08",
       "editoria": "CULTURA",

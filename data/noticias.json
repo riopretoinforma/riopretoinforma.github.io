@@ -1,6 +1,24 @@
 {
   "noticias": [
     {
+      "id": "2026-12-08-oab-congresso-direitos-humanos",
+      "data": "2026-12-08",
+      "editoria": "CULTURA",
+      "destaque": false,
+      "titulo": "OAB Rio Preto faz Congresso de Direitos Humanos na quinta (10), com entrada gratuita",
+      "resumo": "Evento no Dia Internacional dos Direitos Humanos debate cidadania, raça e democracia, a partir das 13h30, na sede da OAB. Vagas limitadas, com inscrição prévia.",
+      "texto": [
+        "A 22ª Subseção da OAB/SP, de Rio Preto, realiza nesta quinta-feira (10), a partir das 13h30, o Congresso de Direitos Humanos. A data marca o Dia Internacional dos Direitos Humanos, e a entrada é gratuita.",
+        "O tema é \"Cidadania, Raça e Democracia: Os Desafios das Garantias Fundamentais\". Entre os palestrantes estão o jurista Durval de Noronha Goyos Jr. e a embaixadora Dulce Maria Pereira, professora da Universidade Federal de Ouro Preto, além de advogados e professores da região.",
+        "O evento é na sede da OAB, na Avenida Brigadeiro Faria Lima, 5853, Vila São José. As vagas são limitadas e a inscrição é feita pelo site de eventos da OAB. Quem quiser pode doar 1 litro de óleo de cozinha."
+      ],
+      "fonte": "Diário da Região",
+      "link": "https://www.diariodaregiao.com.br/m/com-entrada-franca-oab-rio-preto-promove-congresso-de-direitos-humanos.1796265040772",
+      "imagem": "",
+      "foto": "https://riopretoinforma.github.io/midia/fotos/2026-12-08/justica-ilustracao.jpg",
+      "credito_foto": "Ilustração Rio Preto Informa"
+    },
+    {
       "id": "2026-12-08-rua-belmonte-obra-agua-interdicoes",
       "data": "2026-12-08",
       "editoria": "SERVIÇO",

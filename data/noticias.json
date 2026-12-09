@@ -1,6 +1,25 @@
 {
   "noticias": [
     {
+      "id": "2026-12-09-museu-municipal-nova-exposicao",
+      "data": "2026-12-09",
+      "editoria": "CULTURA",
+      "destaque": false,
+      "titulo": "Museu Municipal de Rio Preto ganha nova exposição na quinta (11), a primeira grande reforma em quase 40 anos",
+      "resumo": "O circuito foi renovado, com recursos de acessibilidade, obras novas e uma sala para mostras temporárias. A abertura é na quinta, às 10h.",
+      "texto": [
+        "O Museu Municipal de Rio Preto inaugura nesta quinta-feira (11), às 10h, uma nova exposição de longa duração. É a primeira requalificação ampla do espaço em quase quatro décadas, com novo percurso de visitação, comunicação visual atualizada e recursos de acessibilidade.",
+        "A mostra reúne nomes da arte moderna brasileira, como Willys de Castro, Aldo Bonadei e Mário Zanini, obras de Maria Auxiliadora e da britânica Sheila Brannigan, e artistas da região como José Antônio da Silva, Daniel Firmino, Jocelino Soares e Orlando Fuzinelli. Também ficam expostas as coleções sobre a fundação da cidade, objetos históricos, Folia de Reis e memória da música sertaneja.",
+        "A novidade é uma sala para exposições temporárias, que estreia com \"MAC-Silva na Pinacoteca\": obras da coleção que o pintor José Antônio da Silva reuniu a partir de 1950 para o antigo Museu de Arte Contemporânea de Rio Preto, em homenagem aos 30 anos de sua morte.",
+        "Segundo a Secretaria de Cultura, a reforma incluiu novos suportes expositivos, limpeza do piso, persianas e climatização. O valor investido não foi divulgado na reportagem."
+      ],
+      "fonte": "Diário da Região",
+      "link": "https://www.diariodaregiao.com.br/m/museu-municipal-de-rio-preto-passa-por-primeira-grande-requalificacao-em-quase-40-anos.1796265040810",
+      "imagem": "",
+      "foto": "https://riopretoinforma.github.io/midia/fotos/2026-12-09/museu-ilustracao.jpg",
+      "credito_foto": "Ilustração Rio Preto Informa"
+    },
+    {
       "id": "2026-12-09-vagas-emprego-865",
       "data": "2026-12-09",
       "editoria": "SERVIÇO",

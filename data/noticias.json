@@ -1,6 +1,26 @@
 {
   "noticias": [
     {
+      "id": "2026-12-09-sala-empreendedor-5646-servicos",
+      "data": "2026-12-09",
+      "editoria": "ECONOMIA",
+      "destaque": false,
+      "titulo": "Sala do Empreendedor fez 5.646 serviços em 2026; exportações de Rio Preto sobem 8,9%",
+      "resumo": "Balanço da Secretaria de Desenvolvimento Econômico conta 4.231 atendimentos e 561 empreendedores capacitados. Cidade exportou US$ 59,8 milhões de janeiro a outubro.",
+      "texto": [
+        "A Sala do Empreendedor de Rio Preto registrou 5.646 serviços prestados e 4.231 atendimentos em 2026, segundo balanço divulgado pela Prefeitura nesta quarta-feira (9). Os serviços incluem abertura, alteração e baixa de MEI, pedidos de alvará, parcelamento de débitos e orientação a quem tem pequeno negócio.",
+        "A cidade passou a ter três unidades da Sala do Empreendedor: Centro, Região Norte e, desde março, Engenheiro Schmitt. Segundo a Secretaria de Desenvolvimento Econômico e Turismo (Semdec), 561 empreendedores passaram por capacitação em parceria com Sebrae e Acirp.",
+        "No comércio exterior, Rio Preto exportou US$ 59,8 milhões de janeiro a outubro de 2026, alta de 8,9% sobre o mesmo período de 2025, de acordo com a Prefeitura.",
+        "O balanço cita ainda a linha Empreenda Cooperativa, do Banco do Povo, lançada em novembro, com financiamento de R$ 15 mil a R$ 180 mil para cooperativas e prazo de até 30 meses.",
+        "Os números são da própria Prefeitura. A secretária Cláudia Bassitt e o prefeito Coronel Fábio Candido afirmaram que o trabalho continua em 2027."
+      ],
+      "fonte": "Prefeitura de Rio Preto",
+      "link": "https://www.riopreto.sp.gov.br/noticias/rio-preto-contabiliza-mais-de-5-mil-servicos-a-empreendedores-em-2026",
+      "imagem": "",
+      "foto": "https://riopretoinforma.github.io/midia/fotos/2026-12-09/comercio-ilustracao.jpg",
+      "credito_foto": "Ilustração Rio Preto Informa"
+    },
+    {
       "id": "2026-12-09-fit-2027-rouanet",
       "data": "2026-12-09",
       "editoria": "CULTURA",

@@ -1,6 +1,25 @@
 {
   "noticias": [
     {
+      "id": "2026-12-09-fit-2027-rouanet",
+      "data": "2026-12-09",
+      "editoria": "CULTURA",
+      "destaque": false,
+      "titulo": "FIT 2027 tem aval para captar R$ 1,66 milhão pela Lei Rouanet",
+      "resumo": "Portaria do Ministério da Cultura autoriza a empresa contratada pela Prefeitura a buscar patrocínio até 31 de dezembro. O festival será de 15 a 24 de julho de 2027 e deve custar R$ 3 milhões.",
+      "texto": [
+        "Uma portaria do Ministério da Cultura, publicada no Diário Oficial da União na segunda-feira (7), autoriza a captação de até R$ 1,66 milhão pela Lei Rouanet para o Festival Internacional de Teatro (FIT) de Rio Preto de 2027, marcado para 15 a 24 de julho.",
+        "A proposta foi apresentada pela Marolo Produções Culturais e Artísticas, de São Paulo, escolhida em chamada pública da Secretaria de Cultura concluída em outubro para buscar recursos pela Lei Rouanet e pelo ProAC ICMS, do governo do Estado. O FIT deve custar R$ 3 milhões no ano que vem, e o Sesc, parceiro renovado para 2027 e 2028, vai investir R$ 1,5 milhão.",
+        "A autorização não significa dinheiro garantido: o governo federal não repassa o valor. A empresa precisa encontrar patrocinadores, empresas ou pessoas físicas, que podem abater parte do valor no Imposto de Renda (até 4% do imposto devido para empresas e 6% para pessoas físicas). O prazo de captação vai até 31 de dezembro.",
+        "Criado em 1969, o festival tem programação gratuita em teatros, praças e ruas. Segundo o secretário de Cultura, Erick Soares, a preparação das edições de 2027 e 2028 começou com antecedência para buscar novos parceiros."
+      ],
+      "fonte": "Diário da Região",
+      "link": "https://www.diariodaregiao.com.br/m/coronel-recebe-aval-para-captar-r-1-6-mi-via-lei-rouanet-para-o-fit.1796265040796",
+      "imagem": "",
+      "foto": "https://riopretoinforma.github.io/midia/fotos/2026-12-09/teatro-palco-ilustracao.jpg",
+      "credito_foto": "Ilustração Rio Preto Informa"
+    },
+    {
       "id": "2026-12-09-museu-municipal-nova-exposicao",
       "data": "2026-12-09",
       "editoria": "CULTURA",

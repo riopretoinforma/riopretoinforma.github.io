@@ -1,6 +1,24 @@
 {
   "noticias": [
     {
+      "id": "2026-12-09-vagas-emprego-865",
+      "data": "2026-12-09",
+      "editoria": "SERVIÇO",
+      "destaque": false,
+      "titulo": "Rio Preto tem 865 vagas de emprego abertas nesta quarta",
+      "resumo": "Auxiliar de logística (94), auxiliar de produção (79) e monitor (70) lideram a lista. A inscrição é gratuita, pela internet ou em quatro pontos de atendimento.",
+      "texto": [
+        "O serviço municipal de intermediação de mão de obra tem 865 vagas de emprego abertas em Rio Preto nesta quarta-feira (9), para vários níveis de escolaridade.",
+        "As que mais têm vagas são auxiliar de logística (94), auxiliar de produção (79), monitor (70), atendente (64), vendedor (47), jovem aprendiz (38), auxiliar de loja (35), auxiliar de limpeza (35), auxiliar de expedição (26) e operador de caixa (18).",
+        "Dá para consultar as vagas, cadastrar o currículo e se candidatar pelo Balcão de Empregos, no site da Prefeitura. O atendimento presencial é no Poupatempo (Rua Antônio de Godoy, 3033, Centro, das 9h às 17h), no Ganha Tempo Cidadão (Av. Alfredo Antônio de Oliveira, 2077, Jardim Planalto, das 10h às 19h), na Secretaria do Trabalho (Rua Pedro Amaral, 1282, Parque Industrial, das 8h às 17h) e na Subprefeitura de Engenheiro Schmitt (das 9h às 15h). Informações pelo (17) 3211-4950 ou pelo WhatsApp (17) 99739-8710."
+      ],
+      "fonte": "Prefeitura de São José do Rio Preto",
+      "link": "https://www.riopreto.sp.gov.br/noticias/vagas-de-emprego-em-rio-preto-nesta-quarta-feira-09-de-dezembro",
+      "imagem": "",
+      "foto": "https://riopretoinforma.github.io/midia/fotos/2026-12-02/calcadao.jpg",
+      "credito_foto": "Imagem ilustrativa: Calçadão de Rio Preto, foto de arquivo (Panoramio). Wikimedia Commons, CC BY 3.0"
+    },
+    {
       "id": "2026-12-09-ranking-ambiental-74-pontos",
       "data": "2026-12-09",
       "editoria": "CIDADE",

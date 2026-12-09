@@ -1,6 +1,25 @@
 {
   "noticias": [
     {
+      "id": "2026-12-09-ranking-ambiental-74-pontos",
+      "data": "2026-12-09",
+      "editoria": "CIDADE",
+      "destaque": false,
+      "titulo": "Rio Preto cai de 81,5 para 74,25 pontos e fica abaixo do mínimo do ranking ambiental do Estado",
+      "resumo": "A cidade, tricampeã do Município VerdeAzul entre 2018 e 2020, não alcançou os 75 pontos exigidos para o certificado. A Prefeitura contesta as notas de saneamento e resíduos sólidos.",
+      "texto": [
+        "Rio Preto fez 74,25 pontos no ciclo 2025/2026 do Ranking Ambiental Paulista, do programa Município VerdeAzul, do governo do Estado. A nota ficou abaixo dos 75 pontos exigidos para o certificado, e a cidade terminou em 7º lugar entre os municípios com mais de 500 mil habitantes, na categoria \"qualificado\".",
+        "No ciclo anterior, quando ainda estava no grupo de cidades entre 100 mil e 500 mil habitantes, Rio Preto tinha feito 81,5 pontos e recebido o certificado. Entre 2018 e 2020, a cidade liderou o ranking três vezes seguidas. Na região, Catanduva fez 96,75 pontos, Severínia 95,75 e Votuporanga 84,75, todas certificadas.",
+        "As notas que mais caíram foram as de Saneamento Básico (de 10 para 6) e Resíduos Sólidos (de 10 para 5,75). Para o ambientalista Paulo César de Jesus, da Associação dos Amigos dos Mananciais, a queda reflete pouco investimento ambiental, a expansão imobiliária perto de áreas verdes e a coleta seletiva insuficiente.",
+        "Em nota ao Diário da Região, a Prefeitura questionou os critérios do programa e disse ter avançado em cinco das dez diretrizes. Segundo ela, os planos de saneamento e de resíduos, de 2018, estão dentro do prazo legal de revisão, que vai até janeiro de 2028. A nota não diz quando os planos serão revistos nem o que deve mudar na coleta seletiva. A Prefeitura também anunciou o plantio de 3,5 mil árvores nativas na microbacia do Córrego São Pedro, com licitação aberta."
+      ],
+      "fonte": "Diário da Região",
+      "link": "https://www.diariodaregiao.com.br/m/rio-preto-desacelera-pontuacao-em-ranking-ambiental-paulista.1796265040803",
+      "imagem": "",
+      "foto": "https://riopretoinforma.github.io/midia/fotos/2026-12-02/represa.jpg",
+      "credito_foto": "Represa Municipal de Rio Preto, foto de arquivo. Jesiel, Wikimedia Commons, CC BY-SA 4.0"
+    },
+    {
       "id": "2026-12-08-cedral-chuva-150mm",
       "data": "2026-12-08",
       "editoria": "REGIÃO",

@@ -1,6 +1,24 @@
 {
   "noticias": [
     {
+      "id": "2026-12-08-cedral-chuva-150mm",
+      "data": "2026-12-08",
+      "editoria": "REGIÃO",
+      "destaque": false,
+      "titulo": "Chuva de 150 mm em Cedral alaga ruas, rompe represa e interdita casa",
+      "resumo": "Temporal da madrugada de segunda (7) danificou ruas e estradas rurais, atingiu lavouras e deixou a Avenida João Faquim parcialmente interditada.",
+      "texto": [
+        "Cedral, cidade vizinha de Rio Preto, registrou cerca de 150 milímetros de chuva na madrugada de segunda-feira (7). O temporal alagou vários pontos da cidade, atingiu casas e danificou ruas e estradas rurais.",
+        "A Avenida João Faquim, um dos principais acessos aos bairros Portal do Cedro e Gramado, está parcialmente interditada no cruzamento com a linha férrea. A Prefeitura de Cedral pede que os motoristas usem rotas alternativas e respeitem a sinalização.",
+        "Na zona rural, uma represa se rompeu e lavouras de milho e cana foram atingidas. Na Estância Trevo, a enxurrada levou parte da fresa asfáltica já aplicada nas ruas, e uma casa foi interditada de forma preventiva após desmoronamento parcial. A Defesa Civil avalia os danos, e máquinas da Prefeitura trabalham na recuperação das vias."
+      ],
+      "fonte": "Diário da Região e Prefeitura de Cedral",
+      "link": "https://www.diariodaregiao.com.br/m/chuva-de-150-milimetros-provoca-alagamentos-e-danos-em-cedral.1796265040776",
+      "imagem": "",
+      "foto": "https://riopretoinforma.github.io/midia/fotos/2026-12-08/chuva-alagamento-ilustracao.jpg",
+      "credito_foto": "Ilustração Rio Preto Informa"
+    },
+    {
       "id": "2026-12-08-emendas-vereadores-10-milhoes-barrados",
       "data": "2026-12-08",
       "editoria": "CIDADE",

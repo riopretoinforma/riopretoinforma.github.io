@@ -1,6 +1,26 @@
 {
   "noticias": [
     {
+      "id": "2026-12-09-casamentos-2879-ibge",
+      "data": "2026-12-09",
+      "editoria": "CIDADE",
+      "destaque": false,
+      "titulo": "Rio Preto tem 2.879 casamentos em 2025, o maior número desde 2018; divórcios caem",
+      "resumo": "Dados do IBGE divulgados nesta quarta mostram o segundo ano seguido de alta nas uniões e de queda nas separações. A cidade também teve 4.669 nascimentos.",
+      "texto": [
+        "Rio Preto registrou 2.879 casamentos em 2025, o maior número desde 2018, segundo as Estatísticas do Registro Civil divulgadas pelo IBGE nesta quarta-feira (9). É o segundo ano seguido de alta: foram 2.724 em 2023 e 2.872 em 2024.",
+        "Os divórcios caíram pelo segundo ano consecutivo, de 1.784 em 2024 para 1.647 em 2025, a menor quantidade desde 2021. Na última década, o ano com mais casamentos na cidade foi 2016, com 3.130.",
+        "Na contramão do país, os casamentos entre pessoas do mesmo sexo diminuíram em Rio Preto: foram 72 em 2025 (50 entre mulheres e 22 entre homens), contra 96 em 2024.",
+        "Os dados também mostram 4.669 nascimentos em 2025 (2.354 meninos e 2.315 meninas), acima dos 4.540 de 2024, e 3.889 óbitos, terceiro ano seguido de aumento.",
+        "No Brasil, foram 966.788 casamentos civis em 2025, alta de 1,9% sobre o ano anterior."
+      ],
+      "fonte": "IBGE, via Diário da Região",
+      "link": "https://www.diariodaregiao.com.br/m/rio-preto-tem-mais-casamento-e-menos-separacao.1796265040822",
+      "imagem": "",
+      "foto": "https://riopretoinforma.github.io/midia/fotos/2026-12-09/aliancas-ilustracao.jpg",
+      "credito_foto": "Ilustração Rio Preto Informa"
+    },
+    {
       "id": "2026-12-09-sala-empreendedor-5646-servicos",
       "data": "2026-12-09",
       "editoria": "ECONOMIA",

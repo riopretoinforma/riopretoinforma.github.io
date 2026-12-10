@@ -1,6 +1,26 @@
 {
   "noticias": [
     {
+      "id": "2026-12-10-pacote-68-obras-391-milhoes",
+      "data": "2026-12-10",
+      "editoria": "CIDADE",
+      "destaque": false,
+      "titulo": "Prefeito anuncia 68 obras de R$ 391 milhões; maior parte do dinheiro vem de empréstimo",
+      "resumo": "Segundo o prefeito, 18 obras estão em andamento e 21 foram autorizadas para licitação. A Prefeitura não informou bancos, juros nem cronograma de cada obra.",
+      "texto": [
+        "O prefeito Coronel Fábio Candido (PL) anunciou na quarta-feira (9), no Teatro Municipal Humberto Sinibaldi, um pacote de 68 obras nas dez regiões de Rio Preto, com investimento previsto de R$ 391 milhões até o fim do mandato, em 2028. Segundo o Diário da Região, a maior parte dos recursos vem de empréstimo bancário.",
+        "Pelos números apresentados pelo prefeito, 18 obras já estão em andamento, com R$ 157,7 milhões empenhados, e outras 21 foram autorizadas para licitação, somando R$ 171 milhões. A etapa das outras 29 obras não foi detalhada.",
+        "Entre as principais intervenções estão pavimentação e drenagem nas estâncias Alvorada, Bela Vista e Aparecidinha (mais de R$ 44 milhões), a duplicação de trechos da Avenida Ernani Pires Domingues (mais de R$ 27 milhões) e a reestruturação da Avenida Murchid Homsi (R$ 38 milhões, cerca de R$ 22 milhões do Estado). Na saúde, são R$ 53,6 milhões para duas UBSs, nos bairros São Tomás e Caetano, ampliação da UPA Norte, 273 equipamentos e 11 veículos. Na educação, mais de R$ 54 milhões, incluindo uma escola infantil no Residencial Caetano.",
+        "Questionado sobre uso eleitoral do pacote, o prefeito disse que as obras foram escolhidas por critério técnico, a partir de pedidos de associações de moradores e de vereadores da base. Sobre o endividamento, afirmou que a dívida de empréstimos caiu de cerca de R$ 680 milhões, em janeiro de 2025, para R$ 590 milhões, por revisão de contratos e renegociação com juros menores.",
+        "O que falta explicar: a Prefeitura não informou quais bancos vão financiar o pacote, com que juros e prazo, nem o cronograma de cada obra. O Rio Preto Informa vai acompanhar a execução."
+      ],
+      "fonte": "Diário da Região",
+      "link": "https://www.diariodaregiao.com.br/m/coronel-anuncia-68-obras-projetadas-em-r-391-milhoes.1796265040840",
+      "imagem": "",
+      "foto": "https://riopretoinforma.github.io/midia/fotos/2026-12-01/paco-municipal.jpg",
+      "credito_foto": "Paço Municipal de Rio Preto, foto de arquivo. Wikimedia Commons (Panoramio), CC BY 3.0"
+    },
+    {
       "id": "2026-12-09-casamentos-2879-ibge",
       "data": "2026-12-09",
       "editoria": "CIDADE",

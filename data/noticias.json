@@ -1,6 +1,25 @@
 {
   "noticias": [
     {
+      "id": "2026-12-10-feirinhas-adocao-17-caes",
+      "data": "2026-12-10",
+      "editoria": "CIDADE",
+      "destaque": false,
+      "titulo": "Feirinhas de adoção têm 17 cães resgatados à espera de uma família neste sábado",
+      "resumo": "Duas feirinhas da Secretaria de Bem-Estar Animal, das 9h às 12h, no Jardim Moyses Miguel Haddad e no Eldorado. Microchip e agendamento de castração são de graça.",
+      "texto": [
+        "A Prefeitura de Rio Preto faz neste sábado (12), das 9h às 12h, duas feirinhas de adoção com 17 cães resgatados pela Secretaria de Bem-Estar Animal.",
+        "No Jardim Moyses Miguel Haddad, na Avenida Presidente Juscelino K. de Oliveira, 3.530, nove cães esperam uma família: Cereja Rubi, Heleno, Sky, Charlie, Catu, Leonel, Edon, Berlin e Sibéria.",
+        "No Eldorado, a feirinha fica no Mercadão Agropet, dentro do Max Atacadista, na Avenida Alberto Olivieri, 2.200. Esta edição é só de pit bulls: Mandrake, Invictus, Safira, Vigário, Valquíria, Branco, Narizinho e Pantera.",
+        "Nas duas feirinhas também há microchipagem gratuita e agendamento de castração gratuita, feita em até 30 dias se o animal estiver apto depois da avaliação. A Prefeitura lembra que adotar é um compromisso para a vida toda."
+      ],
+      "fonte": "Prefeitura de Rio Preto",
+      "link": "https://www.riopreto.sp.gov.br/noticias/feirinha-de-adocao-tera-oito-caes-a-espera-de-um-novo-lar-neste-sabado",
+      "imagem": "",
+      "foto": "https://riopretoinforma.github.io/midia/fotos/2026-12-10/adocao-patas-ilustracao.jpg",
+      "credito_foto": "Ilustração Rio Preto Informa"
+    },
+    {
       "id": "2026-12-10-isencao-iptu-ruas-sem-asfalto",
       "data": "2026-12-10",
       "editoria": "CIDADE",

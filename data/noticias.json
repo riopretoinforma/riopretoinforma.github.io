@@ -1,6 +1,25 @@
 {
   "noticias": [
     {
+      "id": "2026-12-10-limpeza-reservatorios-14-a-18",
+      "data": "2026-12-10",
+      "editoria": "SERVIÇO",
+      "destaque": false,
+      "titulo": "Limpeza de reservatórios pode deixar 9 bairros sem água de 14 a 18 de dezembro",
+      "resumo": "O SeMAE vai limpar e desinfetar reservatórios na semana que vem. O corte começa às 22h da véspera e a água deve voltar até as 20h do dia marcado.",
+      "texto": [
+        "O SeMAE vai fazer a limpeza e a desinfecção de reservatórios de 14 a 18 de dezembro, e o abastecimento de água pode ser interrompido em nove localidades de Rio Preto, segundo a Prefeitura.",
+        "Em todos os casos, o corte começa às 22h da véspera. A previsão é que a água comece a voltar às 18h e o abastecimento esteja normalizado até as 20h do dia marcado.",
+        "Segunda (14): Doca Vetorasso e Gisete. Terça (15): Solo Pinheiro e Duas Vendas. Quarta (16): Higienópolis e Chácara Municipal. Quinta (17): João Paulo II. Sexta (18): Jorge Rodrigues e Vila Lobos.",
+        "O SeMAE diz que avisa os moradores com antecedência por carro de som, redes sociais, SMS e comunicado aos condomínios. A dica é encher a caixa d'água e separar água para beber e cozinhar na véspera."
+      ],
+      "fonte": "Prefeitura de Rio Preto / SeMAE",
+      "link": "https://www.riopreto.sp.gov.br/noticias/cronograma-de-limpeza-de-reservatorios-de-14-a-18-de-dezembro",
+      "imagem": "",
+      "foto": "https://riopretoinforma.github.io/midia/fotos/2026-12-02/torneira.jpg",
+      "credito_foto": "Imagem ilustrativa. Vien Hoang, Wikimedia Commons, CC0"
+    },
+    {
       "id": "2026-12-10-pacote-68-obras-391-milhoes",
       "data": "2026-12-10",
       "editoria": "CIDADE",

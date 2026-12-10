@@ -1,6 +1,26 @@
 {
   "noticias": [
     {
+      "id": "2026-12-10-isencao-iptu-ruas-sem-asfalto",
+      "data": "2026-12-10",
+      "editoria": "CIDADE",
+      "destaque": false,
+      "titulo": "Câmara vota isenção de IPTU para 7,9 mil imóveis em ruas sem asfalto; benefício só começa em 2028",
+      "resumo": "Projeto do prefeito isenta imóveis com frente para rua sem pavimento enquanto a obra não chegar. A Prefeitura estima deixar de arrecadar R$ 6,59 milhões em 2028.",
+      "texto": [
+        "A Câmara de Rio Preto tinha prevista para esta quinta-feira (10) a votação, já no mérito, de um projeto de lei complementar do prefeito Coronel Fábio Candido (PL) que dá isenção de IPTU a imóveis cuja frente principal fica em rua ou avenida sem pavimento, segundo o Diário da Região. O resultado ainda não havia sido divulgado até a publicação desta matéria.",
+        "A isenção vale enquanto a rua não tiver asfalto, paralelepípedo, bloquetes ou concreto articulado. Depois que a via for pavimentada, o benefício acaba no ano seguinte. Se aprovada, a regra só passa a valer em 2028.",
+        "Segundo o projeto, a Prefeitura vai conceder a isenção automaticamente, com dados das secretarias de Obras e da Fazenda, e o morador poderá pedir revisão e vistoria. O benefício não pode ser somado a outros descontos de IPTU. A estimativa é de 7,9 mil imóveis beneficiados: 7.348 com IPTU lançado em 2026 e 588 ainda sem cadastro.",
+        "O Executivo estima renúncia de R$ 6,59 milhões em 2028, R$ 6,85 milhões em 2029 e R$ 7,13 milhões em 2030, cerca de 0,3% da receita própria do município.",
+        "Na justificativa, o prefeito diz que imóveis em ruas sem pavimento não tiveram a mesma valorização de áreas com infraestrutura. O projeto não prevê diferença pelo tempo de espera pela obra nem entre bairros."
+      ],
+      "fonte": "Diário da Região",
+      "link": "https://www.diariodaregiao.com.br/m/camara-vota-isencao-de-iptu-que-faz-parte-da-ofensiva-politica-do-coronel.1796265040841",
+      "imagem": "",
+      "foto": "https://riopretoinforma.github.io/midia/fotos/2026-12-01/camara.jpg",
+      "credito_foto": "Câmara Municipal de Rio Preto. Jesiel / Wikimedia Commons, CC BY-SA 4.0"
+    },
+    {
       "id": "2026-12-10-limpeza-reservatorios-14-a-18",
       "data": "2026-12-10",
       "editoria": "SERVIÇO",

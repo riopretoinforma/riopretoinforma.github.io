@@ -1,6 +1,42 @@
 {
   "noticias": [
     {
+      "id": "2026-12-11-aguas-natalinas-palacio-das-aguas",
+      "data": "2026-12-11",
+      "editoria": "LAZER",
+      "destaque": false,
+      "titulo": "Palácio das Águas recebe espetáculo de Natal grátis nesta sexta e sábado, às 19h30",
+      "resumo": "\"Águas Natalinas – A Gota que Salvou o Natal\" usa a fachada da ETA, no Jardim dos Seixas, com luzes e efeitos. Vagas na área interna são limitadas.",
+      "texto": [
+        "O SeMAE apresenta nesta sexta (11) e sábado (12), às 19h30, o espetáculo \"Águas Natalinas – A Gota que Salvou o Natal\", no Palácio das Águas, sede da Estação de Tratamento de Água, no Jardim dos Seixas.",
+        "A entrada é gratuita. O número de pessoas na área interna da ETA é limitado, mas quem ficar do lado de fora também consegue acompanhar a apresentação.",
+        "Criado por Marcelo Zamora, o espetáculo usa a arquitetura do prédio como cenário, com luzes, cores e efeitos visuais, e fala sobre a preservação da água."
+      ],
+      "fonte": "Prefeitura de Rio Preto / SeMAE",
+      "link": "https://www.riopreto.sp.gov.br/noticias/palacio-das-aguas-sera-cenario-do-espetaculo-aguas-natalinas",
+      "imagem": "",
+      "foto": "https://riopretoinforma.github.io/midia/fotos/2026-12-11/aguas-natalinas-ilustracao.jpg",
+      "credito_foto": "Imagem ilustrativa. Ilustração Rio Preto Informa"
+    },
+    {
+      "id": "2026-12-11-bady-bassitt-interdicao-esgoto",
+      "data": "2026-12-11",
+      "editoria": "TRÂNSITO",
+      "destaque": false,
+      "titulo": "Av. Bady Bassitt terá interdição parcial no sábado e no domingo por obra de esgoto",
+      "resumo": "Serviço do SeMAE fica entre a Marginal Comendador Vicente Filizola e a Av. Arthur Nonato, nos dias 12 e 13, por causa da ampliação da Washington Luís.",
+      "texto": [
+        "O SeMAE vai interditar parcialmente a Avenida Bady Bassitt neste sábado (12) e domingo (13), no trecho entre a Marginal Comendador Vicente Filizola e a Avenida Arthur Nonato.",
+        "A obra é o remanejamento do interceptor de esgoto da avenida, necessário por causa da ampliação das faixas da Rodovia Washington Luís.",
+        "O órgão pede atenção dos motoristas à sinalização e às orientações no local."
+      ],
+      "fonte": "Prefeitura de Rio Preto / SeMAE",
+      "link": "https://www.riopreto.sp.gov.br/noticias/obras-de-esgoto-retornam-interdicoes-na-avenida-bady-bassitt-neste-final-de-semana",
+      "imagem": "",
+      "foto": "https://riopretoinforma.github.io/midia/fotos/2026-12-11/bady-bassitt-obras-arte.jpg",
+      "credito_foto": "Arte: Rio Preto Informa"
+    },
+    {
       "id": "2026-12-11-ponte-tiete-duplicada-sp333",
       "data": "2026-12-11",
       "editoria": "REGIÃO",

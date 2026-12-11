@@ -1,6 +1,25 @@
 {
   "noticias": [
     {
+      "id": "2026-12-10-shopee-700-atendimentos",
+      "data": "2026-12-10",
+      "editoria": "ECONOMIA",
+      "destaque": false,
+      "titulo": "Seleção da Shopee em Rio Preto tem mais de 700 atendimentos para mais de 500 vagas",
+      "resumo": "Processo seletivo para o centro de distribuição da empresa foi estendido até quinta para quem já tinha senha. O Balcão de Empregos da Prefeitura segue aberto pela internet.",
+      "texto": [
+        "O processo seletivo da Shopee feito pela Secretaria do Trabalho e Emprego de Rio Preto registrou mais de 700 atendimentos, segundo a Prefeitura. Foram oferecidas mais de 500 vagas para o centro de distribuição da empresa na cidade.",
+        "O atendimento foi estendido até as 17h de quarta-feira (9) e continuou na manhã desta quinta (10) para quem já tinha recebido senha. De acordo com o secretário Norival Marques de Barros, cerca de 500 entrevistas foram feitas no primeiro dia.",
+        "A seleção teve seis funções: auxiliar de logística, assistente de operações logísticas, analista de logística, líder de logística, fiscal de pátio e líder de pátio.",
+        "O secretário citou dados do Caged com saldo de cerca de 5 mil empregos com carteira assinada em Rio Preto neste ano. Quem procura vaga pode usar o Balcão de Empregos da Prefeitura, gratuito e pela internet, que também oferece cursos de qualificação."
+      ],
+      "fonte": "Prefeitura de Rio Preto",
+      "link": "https://www.riopreto.sp.gov.br/noticias/processo-seletivo-da-shopee-registra-mais-de-700-atendimentos",
+      "imagem": "",
+      "foto": "https://riopretoinforma.github.io/midia/fotos/2026-12-02/calcadao.jpg",
+      "credito_foto": "Imagem ilustrativa: Calçadão de Rio Preto, foto de arquivo (Panoramio). Wikimedia Commons, CC BY 3.0"
+    },
+    {
       "id": "2026-12-10-feirinhas-adocao-17-caes",
       "data": "2026-12-10",
       "editoria": "CIDADE",

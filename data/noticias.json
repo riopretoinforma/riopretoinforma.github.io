@@ -1,6 +1,44 @@
 {
   "noticias": [
     {
+      "id": "2026-12-11-ponte-tiete-duplicada-sp333",
+      "data": "2026-12-11",
+      "editoria": "REGIÃO",
+      "destaque": false,
+      "titulo": "Nova ponte sobre o Rio Tietê é liberada na SP-333, entre Novo Horizonte e Pongaí",
+      "resumo": "Com 2,4 km, a ponte duplicada custou R$ 389 milhões e liga a região de Rio Preto ao norte do Paraná pela Rodovia Mário Gentil. Inauguração oficial ainda não tem data.",
+      "texto": [
+        "O tráfego na nova ponte sobre o Rio Tietê, entre Novo Horizonte e Pongaí, foi liberado na quinta-feira (10), segundo o Diário da Região. A inauguração oficial ainda não tem data confirmada.",
+        "A ponte Engenheiro Gilberto Paim Pamplona tem 2,4 km, fica entre os km 229,9 e 232,4 da Rodovia Mário Gentil (SP-333) e é apontada como a maior do Estado de São Paulo e uma das 10 maiores do país. A obra, da concessionária Entrevias, começou em setembro de 2024 e custou R$ 389 milhões.",
+        "A estrutura nova tem duas faixas e será só para veículos. A ponte antiga, de 1975, vai passar por melhorias e ganhar passagem para pedestres com iluminação; as duas vão funcionar como binário. O vão central tem 15 metros de altura para não atrapalhar a Hidrovia Tietê-Paraná.",
+        "Junto com a ponte, foram duplicados 28 km da SP-333 entre Pongaí e Guarantã. A rodovia liga as regiões de Rio Preto e Ribeirão Preto ao norte do Paraná e é um corredor importante para o transporte da produção agrícola e industrial."
+      ],
+      "fonte": "Diário da Região (com Agência Estado)",
+      "link": "https://www.diariodaregiao.com.br/m/obra-de-duplicacao-de-ponte-sobre-o-tiete-e-liberada-na-regiao-de-rio-preto.1796265040865",
+      "imagem": "",
+      "foto": "https://riopretoinforma.github.io/midia/fotos/2026-12-11/ponte-tiete-ilustracao.jpg",
+      "credito_foto": "Imagem ilustrativa. Ilustração Rio Preto Informa"
+    },
+    {
+      "id": "2026-12-11-gcm-convoca-143-aprovados",
+      "data": "2026-12-11",
+      "editoria": "SERVIÇO",
+      "destaque": false,
+      "titulo": "Rio Preto convoca 143 aprovados no concurso da Guarda Civil Municipal",
+      "resumo": "Convocados têm 20 dias, a partir desta sexta, para entregar documentos. Data da posse ainda será definida.",
+      "texto": [
+        "A Prefeitura de Rio Preto convocou 143 candidatos aprovados no concurso público da Guarda Civil Municipal (GCM), segundo publicação no Diário Oficial do Município desta sexta-feira (11).",
+        "Os convocados devem apresentar a documentação exigida a partir de hoje, com prazo de 20 dias. A convocação veio depois do Curso Específico de Formação da GCM, feito ao longo de quatro meses de 2026 e homologado na quinta-feira (10).",
+        "Depois da análise dos documentos, a Prefeitura vai marcar a data da posse dos novos guardas. A lista de convocados está no Diário Oficial do Município.",
+        "A convocação acontece um dia depois de a Prefeitura criar uma comissão para estudar a transformação da GCM em Polícia Municipal."
+      ],
+      "fonte": "Diário da Região, com base no Diário Oficial do Município",
+      "link": "https://www.diariodaregiao.com.br/m/prefeitura-convoca-aprovados-em-concurso-da-guarda-civil-municipal.1796265040860",
+      "imagem": "",
+      "foto": "https://riopretoinforma.github.io/midia/fotos/2026-12-11/gcm-143-ilustracao.jpg",
+      "credito_foto": "Arte: Rio Preto Informa"
+    },
+    {
       "id": "2026-12-11-gcm-policia-municipal-comissao",
       "data": "2026-12-11",
       "editoria": "CIDADE",

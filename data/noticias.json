@@ -1,6 +1,44 @@
 {
   "noticias": [
     {
+      "id": "2026-12-11-gcm-policia-municipal-comissao",
+      "data": "2026-12-11",
+      "editoria": "CIDADE",
+      "destaque": true,
+      "titulo": "Rio Preto cria comissão para transformar a GCM em Polícia Municipal; prazo é de seis meses",
+      "resumo": "Decreto prevê anteprojeto de lei com diagnóstico e plano de transição. Custo da mudança e número de guardas ainda não foram informados.",
+      "texto": [
+        "A Prefeitura de Rio Preto anunciou na quinta-feira (10) um decreto que cria uma comissão técnica para estudar a transformação da Guarda Civil Municipal (GCM) em Polícia Municipal, apontada pela administração como uma de suas prioridades.",
+        "A comissão terá seis meses, a partir da publicação do decreto, para entregar ao prefeito um anteprojeto de lei, com diagnóstico e plano de transição. Serão avaliadas a estrutura da corporação, a formação dos guardas e a capacidade da cidade de bancar a nova polícia, seguindo as regras da Emenda Constitucional nº 142/2026, que veio da PEC da Segurança Pública.",
+        "Segundo a Prefeitura, a mudança vai além do nome: envolve formação continuada, policiamento ostensivo e comunitário, integração com as outras forças de segurança e uso das câmeras e tecnologias do programa Smart Rio Preto. Vereadores, guardas, especialistas, entidades e moradores poderão mandar sugestões.",
+        "O anúncio não traz estimativa de custo, número atual de guardas nem quantos novos agentes seriam necessários. O Rio Preto Informa também acompanha a promessa de reforço da GCM nas UPAs, feita no fim de novembro."
+      ],
+      "fonte": "Prefeitura de Rio Preto",
+      "link": "https://www.riopreto.sp.gov.br/noticias/prefeitura-institui-comissao-para-transformar-gcm-em-policia-municipal",
+      "imagem": "",
+      "foto": "https://riopretoinforma.github.io/midia/fotos/2026-12-01/gcm-centro.jpg",
+      "credito_foto": "Viatura e base móvel da GCM no Centro de Rio Preto (foto de arquivo, 2024). Marcos Morelli / Prefeitura de Rio Preto, CC BY 2.0"
+    },
+    {
+      "id": "2026-12-11-849-vagas-emprego",
+      "data": "2026-12-11",
+      "editoria": "EMPREGO",
+      "destaque": false,
+      "titulo": "Rio Preto tem 849 vagas de emprego abertas nesta sexta; logística e produção lideram",
+      "resumo": "São 94 vagas de auxiliar de logística, 79 de auxiliar de produção e 71 de monitor. Cadastro é gratuito pela internet ou presencialmente.",
+      "texto": [
+        "O serviço gratuito de intermediação de mão de obra da Prefeitura de Rio Preto tem 849 vagas abertas nesta sexta-feira (11), para vários níveis de escolaridade.",
+        "As funções com mais vagas são auxiliar de logística (94), auxiliar de produção (79), monitor (71), atendente (55), vendedor (50), auxiliar de limpeza (42), auxiliar de loja (31), auxiliar de expedição (28), auxiliar de estoque (26) e operador de caixa (18).",
+        "Para se candidatar, basta cadastrar o currículo no Balcão de Empregos pela internet. Também há atendimento presencial no Poupatempo (Rua Antônio de Godoy, 3033, das 9h às 17h), no Ganha Tempo Cidadão (Av. Alfredo Antônio de Oliveira, 2077, das 10h às 19h), na Secretaria do Trabalho (Rua Pedro Amaral, 1282, das 8h às 17h) e na Subprefeitura de Engenheiro Schmitt (Rua Voluntários da Pátria, 350, das 9h às 15h).",
+        "Informações pelo telefone (17) 3211-4950 ou WhatsApp (17) 99739-8710."
+      ],
+      "fonte": "Prefeitura de Rio Preto",
+      "link": "https://www.riopreto.sp.gov.br/noticias/vagas-de-emprego-em-rio-preto-nesta-sexta-feira-11-de-dezembro",
+      "imagem": "",
+      "foto": "https://riopretoinforma.github.io/midia/fotos/2026-12-02/calcadao.jpg",
+      "credito_foto": "Imagem ilustrativa: Calçadão de Rio Preto, foto de arquivo (Panoramio). Wikimedia Commons, CC BY 3.0"
+    },
+    {
       "id": "2026-12-11-fila-exames-saude",
       "data": "2026-12-11",
       "editoria": "COBRANÇA",

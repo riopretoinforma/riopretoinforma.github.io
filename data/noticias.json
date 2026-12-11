@@ -1,6 +1,64 @@
 {
   "noticias": [
     {
+      "id": "2026-12-11-zoo-filhote-macaco-aranha",
+      "data": "2026-12-11",
+      "editoria": "CIDADE",
+      "destaque": true,
+      "titulo": "Zoo de Rio Preto tem o primeiro filhote do casal de macacos-aranha-de-cara-branca, espécie ameaçada",
+      "resumo": "Filhote nasceu em 10 de novembro. Os pais chegaram em 2021 com sequelas: o macho foi baleado por caçadores e a fêmea, atropelada.",
+      "texto": [
+        "O Zoobotânico de Rio Preto anunciou o nascimento do primeiro filhote do casal de macacos-aranha-de-cara-branca (Ateles marginatus) que vive no zoo. O filhote nasceu em 10 de novembro.",
+        "A espécie só existe no Brasil, no Pará e no Mato Grosso, e é classificada como Em Perigo na avaliação de risco de extinção do ICMBio.",
+        "Os pais vieram de uma mantenedora de animais silvestres de Sinop (MT) e chegaram a Rio Preto em 2 de março de 2021. O macho foi resgatado ainda filhote pelos Bombeiros depois que caçadores atiraram na família dele: passou por várias cirurgias, teve seis fragmentos de bala retirados (um sétimo ficou no fêmur) e perdeu o movimento de uma perna e do pé esquerdo. A fêmea foi atropelada na saída de um parque florestal e também passou por cirurgias nas patas e em uma das mãos.",
+        "Os dois não podem voltar à natureza. Segundo a administradora do Zoobotânico, Camila Sparvoli, o nascimento mostra o papel do zoo como centro de conservação.",
+        "O Zoobotânico fica na Rua José Deguer, 400, no Jardim Nazaré. Telefone: (17) 3225-3930.",
+        "A foto que ilustra esta matéria é de um macaco-aranha-de-cara-branca na natureza, em Mato Grosso, e não do filhote de Rio Preto."
+      ],
+      "fonte": "Prefeitura de Rio Preto / Zoobotânico",
+      "link": "https://www.riopreto.sp.gov.br/noticias/macaco-aranha-de-cara-branca-nascimento-e-marco-para-o-zoo",
+      "imagem": "",
+      "foto": "https://riopretoinforma.github.io/midia/fotos/2026-12-11/macaco-aranha-cara-branca-sharp.jpg",
+      "credito_foto": "Foto da espécie (não é o filhote): Charles J. Sharp / Wikimedia Commons, CC BY-SA 4.0"
+    },
+    {
+      "id": "2026-12-11-mutirao-dengue-gabriela-deocleciano",
+      "data": "2026-12-11",
+      "editoria": "SAÚDE",
+      "destaque": false,
+      "titulo": "Mutirão contra a dengue passa pelo Jardim Gabriela e pelo São Deocleciano neste sábado",
+      "resumo": "Agentes de saúde visitam as casas das 8h às 14h atrás de criadouros do Aedes aegypti. Todos estão uniformizados e com crachá.",
+      "texto": [
+        "O mutirão dos agentes de saúde contra o Aedes aegypti passa neste sábado (12), das 8h às 14h, pelas áreas do Jardim Gabriela e do São Deocleciano.",
+        "Os agentes procuram criadouros do mosquito, que transmite dengue, zika e chikungunya, e orientam os moradores a fazer uma vistoria semanal na própria casa.",
+        "Os recipientes em que mais aparecem larvas são os móveis: baldes, regadores, garrafas, latas, tampinhas, bebedouros de animais e vasos e pratos de plantas.",
+        "Todos os agentes trabalham uniformizados e com crachá de identificação."
+      ],
+      "fonte": "Prefeitura de Rio Preto / Secretaria de Saúde",
+      "link": "https://www.riopreto.sp.gov.br/noticias/mutirao-contra-dengue-passa-pelo-jardim-gabriela-e-sao-deocleciano",
+      "imagem": "",
+      "foto": "https://riopretoinforma.github.io/midia/fotos/2026-12-11/dengue-quintal-arte.jpg",
+      "credito_foto": "Imagem ilustrativa. Arte Rio Preto Informa"
+    },
+    {
+      "id": "2026-12-11-ccz-comunidade-solidariedade",
+      "data": "2026-12-11",
+      "editoria": "SERVIÇO",
+      "destaque": false,
+      "titulo": "Sábado tem vacina antirrábica grátis para cães e gatos no Residencial Solidariedade",
+      "resumo": "CCZ na Comunidade atende das 9h às 12h na Av. Esmeraldo Carolino, 1.447. Leve documento e comprovante de residência.",
+      "texto": [
+        "A Unidade de Vigilância em Zoonoses (UVZ) leva o CCZ na Comunidade ao Parque Residencial Solidariedade neste sábado (12), das 9h às 12h, na Avenida Esmeraldo Carolino, 1.447, em frente à Drogaria do Japa.",
+        "Cães e gatos a partir de três meses podem tomar a vacina antirrábica, com reforço anual. A equipe também faz avaliação para identificar possíveis casos de leishmaniose em cães e de esporotricose em gatos.",
+        "O tutor precisa levar documento de identificação e comprovante de residência. O atendimento é gratuito e por ordem de chegada."
+      ],
+      "fonte": "Prefeitura de Rio Preto / UVZ",
+      "link": "https://www.riopreto.sp.gov.br/noticias/uvz-leva-servicos-gratuitos-ao-residencial-solidariedade-neste-sabado",
+      "imagem": "",
+      "foto": "https://riopretoinforma.github.io/midia/fotos/2026-12-11/ccz-comunidade-arte.jpg",
+      "credito_foto": "Imagem ilustrativa. Arte Rio Preto Informa"
+    },
+    {
       "id": "2026-12-11-aguas-natalinas-palacio-das-aguas",
       "data": "2026-12-11",
       "editoria": "LAZER",

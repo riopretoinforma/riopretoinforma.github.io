@@ -1,6 +1,45 @@
 {
   "noticias": [
     {
+      "id": "2026-12-11-fila-exames-saude",
+      "data": "2026-12-11",
+      "editoria": "COBRANÇA",
+      "destaque": true,
+      "titulo": "Fila de exames: Saúde admite demanda represada, mas não diz quantos esperam nem quando sai o credenciamento",
+      "resumo": "Na Câmara, a secretária Lígia Cavassani mostrou queda de 82,8% nos casos notificados de dengue e disse que a pasta ainda finaliza o termo para contratar mais exames. Número de pacientes na fila e prazo não foram informados.",
+      "texto": [
+        "A secretária municipal de Saúde de Rio Preto, Lígia Cavassani, participou na quinta-feira (10) de audiência pública na Câmara. Segundo o relato da própria Prefeitura, ela reconheceu a existência de demanda represada nas filas de exames e de consultas com especialistas.",
+        "A solução apresentada ainda está no papel: a Secretaria diz que está finalizando o termo de referência para abrir um credenciamento e contratar exames. O texto oficial não informa quantas pessoas estão na fila, qual o tempo de espera, quantos exames serão contratados nem quando o credenciamento será aberto.",
+        "A secretária também disse que houve redução temporária no fornecimento estadual de testes de Covid em setembro e outubro, já normalizada, e que a Prefeitura estuda alternativas de transporte para pacientes encaminhados ao Hospital Regional de Mirassol, sem prazo.",
+        "Do lado positivo, a pasta apresentou queda de 82,8% nas notificações de dengue entre janeiro e novembro: 11.782 em 2026, contra 69 mil em 2025, sem mortes neste ano. A liberação de mosquitos com Wolbachia está prevista para a segunda quinzena de janeiro de 2027.",
+        "O Rio Preto Informa vai acompanhar a abertura do credenciamento e pede à Secretaria de Saúde o tamanho da fila e o prazo. Em 1º de dezembro, a Câmara aprovou empréstimo de R$ 49,9 milhões para a Saúde; o jornal ainda não encontrou divulgação oficial do banco, dos juros e do uso detalhado do dinheiro."
+      ],
+      "fonte": "Prefeitura de Rio Preto (relato oficial da audiência na Câmara)",
+      "link": "https://www.riopreto.sp.gov.br/noticias/secretaria-de-saude-apresenta-resultados-e-reforca-acoes-de-prevencao",
+      "imagem": "",
+      "foto": "https://riopretoinforma.github.io/midia/fotos/2026-12-01/camara.jpg",
+      "credito_foto": "Câmara Municipal de Rio Preto. Foto: Jesiel, Wikimedia Commons, CC BY-SA 4.0"
+    },
+    {
+      "id": "2026-12-11-chacara-35-animais",
+      "data": "2026-12-11",
+      "editoria": "CIDADE",
+      "destaque": false,
+      "titulo": "Bem-Estar Animal encontra cerca de 35 animais deixados em chácara de Rio Preto",
+      "resumo": "Cães e gatos ficaram no imóvel depois que um casal de idosos saiu por problemas de saúde. Quatro cães debilitados e um filhote de gato foram recolhidos; um cachorro foi achado morto.",
+      "texto": [
+        "A Secretaria do Bem-Estar Animal de Rio Preto fez uma intervenção numa chácara onde cerca de 35 animais continuaram depois que o casal de idosos que morava lá, de 85 e 73 anos, deixou o imóvel. A idosa está internada há cerca de 20 dias, e o marido, também com problemas de saúde, foi levado pela família.",
+        "A denúncia veio de uma funcionária de uma casa de rações que fazia entregas no local. Desde a saída dos moradores, ela e uma protetora de animais da vizinhança vinham alimentando os bichos por conta própria.",
+        "Na vistoria, a equipe encontrou cerca de 15 cães, quatro deles debilitados, com sinais de sarna, e um cachorro morto. Os quatro cães e um gato filhote foram recolhidos. Num gatil fechado haveria cerca de 20 gatos sem castração. Também havia sujeira acumulada, escorpiões, baratas e pombos.",
+        "A Prefeitura diz que vai capturar e castrar as gatas e que os familiares serão notificados para dar destino adequado aos animais. O caso foi registrado na polícia e será encaminhado ao Ministério Público."
+      ],
+      "fonte": "Prefeitura de Rio Preto",
+      "link": "https://www.riopreto.sp.gov.br/noticias/bem-estar-animal-encontra-cerca-de-35-animais-em-chacara-em-rio-preto",
+      "imagem": "",
+      "foto": "https://riopretoinforma.github.io/midia/fotos/2026-12-10/adocao-patas-ilustracao.jpg",
+      "credito_foto": "Imagem ilustrativa. Ilustração Rio Preto Informa"
+    },
+    {
       "id": "2026-12-10-shopee-700-atendimentos",
       "data": "2026-12-10",
       "editoria": "ECONOMIA",

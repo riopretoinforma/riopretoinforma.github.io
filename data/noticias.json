@@ -1,6 +1,45 @@
 {
   "noticias": [
     {
+      "id": "2026-12-12-gcm-policia-municipal",
+      "data": "2026-12-12",
+      "editoria": "COBRANÇA",
+      "destaque": true,
+      "titulo": "Prefeitura cria comissão para transformar a GCM em Polícia Municipal; custo e efetivo ainda sem resposta",
+      "resumo": "Grupo terá seis meses para apresentar anteprojeto de lei. A Câmara já aprovou projeto próprio, que o prefeito deve vetar por vício de iniciativa.",
+      "texto": [
+        "A Prefeitura de Rio Preto criou uma comissão técnica para planejar a transformação da Guarda Civil Municipal em Polícia Municipal, segundo o Diário da Região. O grupo terá seis meses, a partir da publicação do decreto, para entregar um anteprojeto de lei com diagnóstico e plano de transição.",
+        "A mudança é possível depois da Emenda Constitucional nº 142/2026, que veio da PEC da Segurança Pública e define requisitos para que as guardas municipais passem a se chamar polícias municipais.",
+        "A Câmara já aprovou um projeto de lei do vereador Alexandre Montenegro (PL) criando a Polícia Municipal. O prefeito Fábio Cândido (PL) deve vetar a proposta por vício de iniciativa: a administração entende que a criação tem de partir do Executivo, depois dos estudos.",
+        "Segundo o secretário de Segurança Pública, Márcio Cortez, a comissão vai avaliar a estrutura da Guarda, a formação dos agentes, a capacidade de custeio do município, as exigências de acreditação e a integração com as outras forças. Ele afirma que, quando a gestão começou, cerca de dois terços dos guardas não tinham formação reconhecida pelo Ministério da Justiça. A Prefeitura diz que o tema também será debatido em audiências públicas na Câmara.",
+        "O que ainda não foi informado: quanto a mudança vai custar, quantos guardas a futura Polícia Municipal terá, qual o prazo para ela começar a funcionar depois do anteprojeto e quando serão as audiências públicas.",
+        "O Rio Preto Informa vai acompanhar o trabalho da comissão."
+      ],
+      "fonte": "Diário da Região (com informações da Prefeitura de Rio Preto)",
+      "link": "https://www.diariodaregiao.com.br/m/comissao-vai-ajudar-a-converter-a-gcm-em-policia-municipal.1796265040903",
+      "imagem": "",
+      "foto": "https://riopretoinforma.github.io/midia/fotos/2026-12-12/gcm-policia-municipal-arte.jpg",
+      "credito_foto": "Imagem ilustrativa. Ilustração Rio Preto Informa"
+    },
+    {
+      "id": "2026-12-12-marimbondo-comportas",
+      "data": "2026-12-12",
+      "editoria": "REGIÃO",
+      "destaque": false,
+      "titulo": "Usina de Marimbondo abre comportas e Rio Grande fica com correnteza mais forte",
+      "resumo": "Abertura começou na sexta (11), às 9h, para controlar o nível do reservatório depois das chuvas. Orientação é ficar longe das margens e da barragem.",
+      "texto": [
+        "As comportas da Usina Hidrelétrica de Marimbondo, no Rio Grande, entre Icém (SP) e Fronteira (MG), foram abertas na sexta-feira (11), a partir das 9h, segundo o Diário da Região. A operação serve para controlar o nível do reservatório, que subiu com as chuvas dos últimos dias na região.",
+        "Com a liberação de água, o volume do rio aumenta e a correnteza fica mais forte ao longo do curso. Moradores, pescadores e quem frequenta as margens precisam ter atenção redobrada.",
+        "A orientação é manter distância das margens e das áreas próximas à barragem, não entrar na água nem pescar em trechos de risco, respeitar a sinalização e seguir as recomendações das equipes da usina."
+      ],
+      "fonte": "Diário da Região",
+      "link": "https://www.diariodaregiao.com.br/m/usina-de-marimbondo-abre-comportas-apos-chuvas-elevarem-nivel-do-reservatorio.1796265040882",
+      "imagem": "",
+      "foto": "https://riopretoinforma.github.io/midia/fotos/2026-12-12/marimbondo-comportas-arte.jpg",
+      "credito_foto": "Imagem ilustrativa. Ilustração Rio Preto Informa"
+    },
+    {
       "id": "2026-12-12-casa-afro-oficina-historias",
       "data": "2026-12-12",
       "editoria": "CULTURA",

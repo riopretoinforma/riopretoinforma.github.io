@@ -1,6 +1,24 @@
 {
   "noticias": [
     {
+      "id": "2026-12-12-camara-homenagem-ligia-maura",
+      "data": "2026-12-12",
+      "editoria": "CIDADE",
+      "destaque": false,
+      "titulo": "Câmara de Rio Preto entrega Medalha do Brasão à professora da FGV Ligia Maura Costa",
+      "resumo": "Especialista em ética e combate à corrupção recebeu a medalha e o diploma de Comendador em sessão solene na sexta (11).",
+      "texto": [
+        "A Câmara de Rio Preto fez na noite de sexta-feira (11) uma sessão solene para homenagear a professora Ligia Maura Fernandes Garcia da Costa, segundo o Diário da Região. Ela recebeu a Medalha do Brasão do Município e o Diploma de Comendador da Ordem Municipal do Brasão. A homenagem foi proposta pelo vereador Renato Pupo (Avante) e aprovada pela Câmara.",
+        "Ligia Maura é professora titular da Escola de Administração de Empresas de São Paulo da Fundação Getulio Vargas (FGV) e dirige o centro de pesquisa FGVethics. Desde 2011 integra a lista de especialistas da iniciativa acadêmica anticorrupção do Escritório das Nações Unidas sobre Drogas e Crime (UNODC) e foi eleita para o Conselho de Administração da Rede Brasil do Pacto Global da ONU.",
+        "\"A ética não é um luxo, é uma condição necessária para o desenvolvimento. Sem integridade nada se sustenta\", afirmou ela na solenidade."
+      ],
+      "fonte": "Diário da Região",
+      "link": "https://www.diariodaregiao.com.br/m/camara-homenageia-ligia-maura-costa.1796265040965",
+      "imagem": "",
+      "foto": "https://riopretoinforma.github.io/midia/fotos/2026-12-12/homenagem-medalha-arte.jpg",
+      "credito_foto": "Imagem ilustrativa. Ilustração Rio Preto Informa"
+    },
+    {
       "id": "2026-12-12-iptu-loteamentos-sem-asfalto-aprovado",
       "data": "2026-12-12",
       "editoria": "CIDADE",

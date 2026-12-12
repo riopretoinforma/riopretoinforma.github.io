@@ -1,6 +1,45 @@
 {
   "noticias": [
     {
+      "id": "2026-12-11-vacina-covid-shopping-terminal",
+      "data": "2026-12-11",
+      "editoria": "SAÚDE",
+      "destaque": false,
+      "titulo": "Vacina da Covid tem posto no Riopreto Shopping neste sábado e no Terminal nos dias 15 e 17",
+      "resumo": "No shopping, das 13h às 17h, perto do Carrefour; no Terminal Urbano, das 8h às 11h. Vale para os grupos prioritários adultos.",
+      "texto": [
+        "A Secretaria de Saúde monta neste sábado (12) um posto volante de vacinação contra a Covid no Riopreto Shopping, das 13h às 17h, perto do hipermercado Carrefour.",
+        "Podem se vacinar os adultos dos grupos prioritários do Ministério da Saúde: gestantes, idosos, pessoas com comorbidades, com imunossupressão ou com deficiência, trabalhadores da saúde e trabalhadores dos Correios.",
+        "Idosos e pessoas com imunossupressão devem tomar duas doses por ano, com seis meses de intervalo. Os demais grupos tomam uma dose anual. Crianças de seis meses a menores de cinco anos têm esquema de três doses.",
+        "Nos dias 15 e 17 de dezembro, a vacinação dos grupos prioritários também acontece no Terminal Urbano, das 8h às 11h. A vacina segue disponível em todas as UBSs e no Centro de Atendimento Pediátrico da Região Norte.",
+        "É preciso levar documento de identificação e, para trabalhadores da saúde, dos Correios e pessoas com comorbidades, um comprovante da condição ou da função."
+      ],
+      "fonte": "Prefeitura de Rio Preto / Secretaria de Saúde",
+      "link": "https://www.riopreto.sp.gov.br/noticias/saude-tera-posto-volante-de-vacinacao-contra-a-covid-neste-sabado",
+      "imagem": "",
+      "foto": "https://riopretoinforma.github.io/midia/fotos/2026-12-11/vacinacao-shopping-arte.jpg",
+      "credito_foto": "Imagem ilustrativa. Arte Rio Preto Informa"
+    },
+    {
+      "id": "2026-12-11-novo-secretario-esportes",
+      "data": "2026-12-11",
+      "editoria": "ESPORTE",
+      "destaque": false,
+      "titulo": "Paulo Estevão Alves da Silva é o novo secretário de Esportes de Rio Preto",
+      "resumo": "Servidor municipal desde 2014 e professor de Educação Física, ele assume a pasta, que estava interinamente com o vice-prefeito Fábio Marcondes.",
+      "texto": [
+        "A Prefeitura anunciou Paulo Estevão Alves da Silva como novo secretário municipal de Esportes e Lazer. Ele assume a pasta, que vinha sendo comandada de forma interina pelo vice-prefeito e secretário de Obras, Fábio Marcondes.",
+        "Nascido em Rio Preto, ele é formado em Educação Física desde 2002 e servidor da Prefeitura desde 2014. Deu aula em núcleos esportivos municipais e trabalhou como professor de musculação em academias.",
+        "Segundo a Prefeitura, ele participou da organização de eventos como a Maratoninha da Caixa, a Corrida Bradesco, o Programa Segundo Tempo, os Jogos dos Idosos, os Jogos da Juventude, os Jogos Regionais e os Jogos Abertos do Interior.",
+        "O anúncio não informa a data da posse nem as prioridades do novo secretário para a pasta."
+      ],
+      "fonte": "Prefeitura de Rio Preto",
+      "link": "https://www.riopreto.sp.gov.br/noticias/paulo-estevao-e-o-novo-secretario-municipal-de-esportes",
+      "imagem": "",
+      "foto": "https://riopretoinforma.github.io/midia/fotos/2026-12-11/esportes-secretario-arte.jpg",
+      "credito_foto": "Imagem ilustrativa. Arte Rio Preto Informa"
+    },
+    {
       "id": "2026-12-11-zoo-filhote-macaco-aranha",
       "data": "2026-12-11",
       "editoria": "CIDADE",

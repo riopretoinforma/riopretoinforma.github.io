@@ -1,6 +1,45 @@
 {
   "noticias": [
     {
+      "id": "2026-12-12-iptu-loteamentos-sem-asfalto-aprovado",
+      "data": "2026-12-12",
+      "editoria": "CIDADE",
+      "destaque": true,
+      "titulo": "Câmara aprova isenção de IPTU para ruas sem asfalto; benefício só vale em 2028 e lista de locais não foi divulgada",
+      "resumo": "Projeto do prefeito passou com 22 votos e segue para sanção. São 7.936 imóveis e R$ 6,2 milhões a menos de IPTU em 2028. Emendas da oposição foram rejeitadas.",
+      "texto": [
+        "A Câmara de Rio Preto aprovou na quinta-feira (10) o projeto do prefeito Fábio Cândido (PL) que isenta de IPTU os imóveis em loteamentos sem ruas pavimentadas, segundo o Diário da Região. Foram 22 votos favoráveis, e o texto segue para sanção.",
+        "A isenção só começa a valer em 2028. Dados da Prefeitura anexados ao projeto apontam 7.936 imóveis beneficiados, com base no lançamento deste ano, e uma renúncia de R$ 6,2 milhões em IPTU em 2028, segundo a Secretaria da Fazenda. O benefício acaba quando a rua for asfaltada.",
+        "A Secretaria de Obras tem até 31 de julho do ano que vem para enviar à Fazenda a lista dos imóveis que terão a isenção, que será concedida de ofício, sem o morador precisar pedir.",
+        "O prefeito anunciou a isenção em março, falando em \"justiça fiscal\", mas o projeto só chegou à Câmara em novembro, depois que o vereador Jorge Menezes (PSD) apresentou proposta parecida e a retirou em acordo com o governo.",
+        "Sete emendas da oposição foram rejeitadas. Uma, de Alexandre Montenegro (PL), obrigava a Prefeitura a divulgar todo início de ano a lista dos locais isentos. Outra, de Renato Pupo (Avante), previa devolver o imposto cobrado neste ano e em 2027.",
+        "O que a Prefeitura ainda não informou: quais são os loteamentos beneficiados e por que a isenção, anunciada em março, só começa em 2028. Na mesma sessão, a Câmara adiou a votação do mérito de outro projeto do Executivo, que autoriza a Prefeitura a pavimentar ruas de condomínios fechados."
+      ],
+      "fonte": "Diário da Região (com dados da Prefeitura de Rio Preto)",
+      "link": "https://www.diariodaregiao.com.br/m/camara-aprova-isencao-de-iptu-em-loteamentos-sem-asfalto.1796265040927",
+      "imagem": "",
+      "foto": "https://riopretoinforma.github.io/midia/fotos/2026-12-12/iptu-rua-terra-arte.jpg",
+      "credito_foto": "Imagem ilustrativa. Ilustração Rio Preto Informa"
+    },
+    {
+      "id": "2026-12-12-chuva-forte-fim-de-semana",
+      "data": "2026-12-12",
+      "editoria": "SERVIÇO",
+      "destaque": false,
+      "titulo": "Inmet prevê chuva forte no fim de semana e tem alerta de tempestade para cidades de SP",
+      "resumo": "Sábado deve ter os momentos mais intensos. Em emergência, a Defesa Civil atende pelo 199.",
+      "texto": [
+        "O Instituto Nacional de Meteorologia (Inmet) prevê um fim de semana de chuvas fortes no Sul e no Sudeste, segundo o Diário da Região. Há alertas de perigo para tempestades em municípios de São Paulo, Mato Grosso do Sul, Paraná, Santa Catarina e Rio Grande do Sul.",
+        "Segundo o Inmet, o ar quente e úmido vindo da Amazônia favorece a formação de temporais, e os momentos de maior intensidade estão previstos para este sábado. O órgão diz que o comportamento pode estar ligado à influência do El Niño.",
+        "Durante temporais, evite atravessar ruas alagadas, não se abrigue debaixo de árvores e fique longe de fios caídos. Em emergência, ligue 199 (Defesa Civil) ou 193 (Bombeiros)."
+      ],
+      "fonte": "Diário da Região, com dados do Inmet",
+      "link": "https://www.diariodaregiao.com.br/m/fim-de-semana-tem-previsao-de-chuva-forte-para-sul-e-sudeste.1796265040935",
+      "imagem": "",
+      "foto": "https://riopretoinforma.github.io/midia/fotos/2026-12-12/chuva-forte-arte.jpg",
+      "credito_foto": "Imagem ilustrativa. Arte Rio Preto Informa"
+    },
+    {
       "id": "2026-12-12-gcm-policia-municipal",
       "data": "2026-12-12",
       "editoria": "COBRANÇA",

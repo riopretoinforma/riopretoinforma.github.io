@@ -1,6 +1,27 @@
 {
   "noticias": [
     {
+      "id": "2026-12-12-arvores-derrubadas-ana-celia",
+      "data": "2026-12-12",
+      "editoria": "COBRANÇA",
+      "destaque": true,
+      "titulo": "Obra de calçada derruba pomar cuidado há 4 anos no Ana Célia; Prefeitura promete replantar, sem dizer quando",
+      "resumo": "Moradora diz que cerca de 10 árvores frutíferas adultas foram arrancadas. A Prefeitura fala em retirada de \"algumas mudas\" e não informa quantas serão plantadas nem a data.",
+      "texto": [
+        "Uma obra de calçada da Secretaria de Obras derrubou árvores frutíferas no terreno da esquina das ruas Nelson Squirra e Zilda Nóbrega, no bairro Ana Célia, segundo reportagem do Diário da Região publicada na sexta (11).",
+        "A aposentada Mirian Lopes Ramos Marim conta que, em junho de 2022, um evento plantou 130 mudas de árvores nativas e frutíferas no local, que ela passou a cuidar com dinheiro do próprio bolso. Segundo ela, as árvores já davam goiaba, manga, acerola, pitanga, romã e amora. No dia 4 de dezembro, um trator chegou para nivelar o terreno e, minutos depois, cerca de 10 árvores adultas tinham sido arrancadas.",
+        "A moradora afirma que quase todos os plantios respeitavam o recuo de 1,50 metro para a calçada, e que só três pés antigos, plantados por vizinhos, estavam fora do padrão.",
+        "Em nota ao jornal, a Prefeitura confirmou a obra e disse que foi necessária a retirada de \"algumas mudas\" que estavam no traçado e impediam a calçada com a largura mínima. Afirmou também que novas mudas serão plantadas no próprio local.",
+        "O que a Prefeitura não explicou: quantas árvores foram retiradas, quantas mudas e de quais espécies serão replantadas, em que data, e por que o traçado da calçada não foi ajustado para preservar as árvores que já davam frutos. Na terça (9), Rio Preto caiu de 81,5 para 74,25 pontos no ranking ambiental do Estado.",
+        "O Rio Preto Informa vai acompanhar o replantio prometido."
+      ],
+      "fonte": "Diário da Região (com nota da Prefeitura de Rio Preto)",
+      "link": "https://www.diariodaregiao.com.br/m/moradora-denuncia-derrubada-de-arvores-frutiferas-em-rio-preto.1796265040892",
+      "imagem": "",
+      "foto": "https://riopretoinforma.github.io/midia/fotos/2026-12-12/arvores-calcada-arte.jpg",
+      "credito_foto": "Imagem ilustrativa. Ilustração Rio Preto Informa"
+    },
+    {
       "id": "2026-12-11-vacina-covid-shopping-terminal",
       "data": "2026-12-11",
       "editoria": "SAÚDE",

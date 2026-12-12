@@ -1,6 +1,43 @@
 {
   "noticias": [
     {
+      "id": "2026-12-12-casa-afro-oficina-historias",
+      "data": "2026-12-12",
+      "editoria": "CULTURA",
+      "destaque": false,
+      "titulo": "Casa Afro abre oficina gratuita de contação de histórias às quartas de dezembro",
+      "resumo": "A oficina \"Quem Conta, Encanta!\", com Gisele Lanconi, tem encontros nos dias 16, 23 e 30, das 16h às 17h, no Jardim Santa Lúcia.",
+      "texto": [
+        "A Casa Afro SP Antônio Pompêo promove em dezembro a oficina \"Quem Conta, Encanta!\", de contação de histórias, conduzida por Gisele Lanconi. A atividade é gratuita, segundo a Prefeitura.",
+        "O primeiro encontro foi na quarta (11). Os próximos são nos dias 16, 23 e 30 de dezembro, sempre das 16h às 17h.",
+        "A Casa Afro fica na Avenida José Rodrigues Lisboa, 470, no Jardim Santa Lúcia."
+      ],
+      "fonte": "Prefeitura de Rio Preto",
+      "link": "https://www.riopreto.sp.gov.br/noticias/casa-afro-promove-oficina-de-contacao-de-historias-em-dezembro",
+      "imagem": "",
+      "foto": "https://riopretoinforma.github.io/midia/fotos/2026-12-12/casa-afro-historias-arte.jpg",
+      "credito_foto": "Imagem ilustrativa. Arte Rio Preto Informa"
+    },
+    {
+      "id": "2026-12-12-workshop-agricultura-familiar",
+      "data": "2026-12-12",
+      "editoria": "ECONOMIA",
+      "destaque": false,
+      "titulo": "Rio Preto recebe na segunda (14) o 3º Workshop da Agricultura Familiar de SP, aberto e gratuito",
+      "resumo": "Encontro na ETEC Philadelpho Gouvêa Netto, das 9h às 14h, discute a compra de alimentos da agricultura familiar para a merenda escolar e terá exposição de produtos de cooperativas.",
+      "texto": [
+        "Rio Preto recebe na segunda-feira (14) o 3º Workshop da Agricultura Familiar de São Paulo, das 9h às 14h, no auditório da ETEC Philadelpho Gouvêa Netto, na Avenida dos Estudantes, 3.278, Jardim Novo Aeroporto. A entrada é gratuita, segundo a Prefeitura.",
+        "O evento é organizado pelo Conselho Estadual de Alimentação Escolar, pelo Fórum Nacional dos Conselhos de Alimentação Escolar e pela Secretaria Estadual da Educação (SEDUC-SP).",
+        "A programação tem palestras de representantes do FNDE e do Programa Nacional de Alimentação Escolar (PNAE), do Ministério do Desenvolvimento Agrário e da CODEAGRO, sobre a compra de alimentos de pequenos produtores para a merenda das escolas.",
+        "Também haverá exposição de produtos de cooperativas da agricultura familiar."
+      ],
+      "fonte": "Prefeitura de Rio Preto",
+      "link": "https://www.riopreto.sp.gov.br/noticias/rio-preto-recebe-3-workshop-da-agricultura-familiar-de-sp",
+      "imagem": "",
+      "foto": "https://riopretoinforma.github.io/midia/fotos/2026-12-12/agricultura-familiar-arte.jpg",
+      "credito_foto": "Imagem ilustrativa. Arte Rio Preto Informa"
+    },
+    {
       "id": "2026-12-12-arvores-derrubadas-ana-celia",
       "data": "2026-12-12",
       "editoria": "COBRANÇA",

@@ -1,6 +1,44 @@
 {
   "noticias": [
     {
+      "id": "2026-12-13-camara-617-pendentes",
+      "data": "2026-12-13",
+      "editoria": "COBRANÇA",
+      "destaque": true,
+      "titulo": "Câmara de Rio Preto chega ao recesso com 617 projetos, requerimentos e vetos na fila",
+      "resumo": "Há 129 projetos e 80 vetos já prontos para ir a plenário. O recesso começa no dia 20 e o que não for votado na última semana fica para 2027.",
+      "texto": [
+        "A Câmara de Rio Preto se aproxima do recesso, que começa no dia 20, com 617 projetos, requerimentos e vetos pendentes, segundo levantamento do Diário da Região no sistema da Casa.",
+        "São 289 projetos à espera de análise nas comissões ou no plenário (238 projetos de lei, 28 de lei complementar, 18 de resolução e uma proposta de emenda à Lei Orgânica), além de 248 requerimentos e 84 vetos. A maioria das propostas é de vereadores.",
+        "Desse total, 129 projetos e 80 vetos já passaram por todas as análises obrigatórias e estão prontos para votação. O que não entrar na pauta desta última semana fica para 2027, quando a Câmara passa a ser presidida por Rossini Diniz (MDB).",
+        "O presidente atual, Luciano Julião (PL), afirma que nada será arquivado: como a legislatura é a mesma, as propostas mantêm protocolo e pareceres, e os vetos voltam à fila quando o ano legislativo reabrir. No biênio, segundo ele, foram 91 sessões ordinárias, 26 extraordinárias, 29 solenes e 75 audiências públicas, com 248 projetos de lei aprovados.",
+        "O que a Câmara não explicou: por que 80 vetos do prefeito, já prontos, não foram votados, e quais projetos terão prioridade na última semana antes do recesso."
+      ],
+      "fonte": "Diário da Região (com informações da presidência da Câmara)",
+      "link": "https://www.diariodaregiao.com.br/m/camara-acumula-mais-de-600-projetos-e-requerimentos-encalhados.1796265040969",
+      "imagem": "",
+      "foto": "https://riopretoinforma.github.io/midia/fotos/2026-12-13/camara-pilhas-projetos-arte.jpg",
+      "credito_foto": "Imagem ilustrativa. Ilustração Rio Preto Informa"
+    },
+    {
+      "id": "2026-12-13-inclusao-escolas-dobra",
+      "data": "2026-12-13",
+      "editoria": "EDUCAÇÃO",
+      "destaque": false,
+      "titulo": "Alunos com deficiência e autismo nas escolas de Rio Preto mais que dobram em dez anos",
+      "resumo": "Eram 1.698 em 2017; em 2026 são 4.139, 4,3% dos cerca de 96 mil estudantes da cidade. Escolas precisam ampliar estrutura e apoio pedagógico.",
+      "texto": [
+        "O número de estudantes com deficiência, transtorno do espectro autista (TEA) ou altas habilidades/superdotação matriculados nas escolas de Rio Preto mais que dobrou em dez anos, segundo levantamento do Diário da Região com os Dados Abertos da Educação paulista.",
+        "Eram 1.698 alunos em 2017. Em 2026, são 4.139, alta de 143,76%. O salto ficou mais forte a partir de 2022, quando o total era de 2.247: em quatro anos, o crescimento foi de 84,2%.",
+        "Os 4.139 alunos representam 4,3% dos cerca de 96 mil estudantes matriculados na cidade. Para as redes pública e privada, o desafio é garantir que a presença desses estudantes venha acompanhada de estrutura, profissionais de apoio e condições reais de aprendizagem."
+      ],
+      "fonte": "Diário da Região, com Dados Abertos da Educação de SP",
+      "link": "https://www.diariodaregiao.com.br/m/inclusao-cresce-nas-escolas-de-rio-preto.1796265040952",
+      "imagem": "",
+      "foto": "https://riopretoinforma.github.io/midia/fotos/2026-12-13/inclusao-blocos-arte.jpg",
+      "credito_foto": "Imagem ilustrativa. Arte Rio Preto Informa"
+    },
+    {
       "id": "2026-12-12-mirassol-renova-reinaldo",
       "data": "2026-12-12",
       "editoria": "ESPORTE",

@@ -1,6 +1,24 @@
 {
   "noticias": [
     {
+      "id": "2026-12-13-golpe-falso-advogado-alerta",
+      "data": "2026-12-13",
+      "editoria": "SERVIÇO",
+      "destaque": false,
+      "titulo": "Golpe do falso advogado: pedido de PIX para liberar dinheiro de processo é golpe",
+      "resumo": "Criminosos usam dados reais de ações na Justiça e se passam pelo escritório do advogado pelo WhatsApp. Veja como se proteger.",
+      "texto": [
+        "O golpe do falso advogado continua fazendo vítimas em Rio Preto. Criminosos conseguem dados reais de processos judiciais, que são públicos, e entram em contato pelo WhatsApp se passando pelo advogado ou pelo escritório. Dizem que o dinheiro da ação saiu e pedem uma transferência ou um PIX para liberar o pagamento.",
+        "Advogado não cobra taxa por PIX para liberar valores de processo. Na dúvida, não transfira nada: ligue para o número do escritório que você já tinha antes, e não para o número que mandou a mensagem, ou vá pessoalmente.",
+        "Também é possível consultar o andamento do processo no site do Tribunal de Justiça de São Paulo, com o número da ação. Quem cair no golpe deve avisar o banco imediatamente e registrar boletim de ocorrência, que pode ser feito pela internet na Delegacia Eletrônica."
+      ],
+      "fonte": "Diário da Região (caso registrado em Rio Preto) e orientações da OAB",
+      "link": "https://www.diariodaregiao.com.br/m/aposentado-perde-r-7mil-em-golpe-de-falso-advogado.1796265040929",
+      "imagem": "",
+      "foto": "https://riopretoinforma.github.io/midia/fotos/2026-12-13/golpe-falso-advogado-celular-arte.jpg",
+      "credito_foto": "Imagem ilustrativa. Ilustração Rio Preto Informa"
+    },
+    {
       "id": "2026-12-13-riopretao-troca-nome",
       "data": "2026-12-13",
       "editoria": "ESPORTE",

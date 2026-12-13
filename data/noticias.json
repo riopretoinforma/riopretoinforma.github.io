@@ -1,6 +1,44 @@
 {
   "noticias": [
     {
+      "id": "2026-12-13-mp-cassacao-vereadores",
+      "data": "2026-12-13",
+      "editoria": "CÂMARA",
+      "destaque": true,
+      "titulo": "MP vai à Justiça contra regra que exige 16 votos para cassar vereador em Rio Preto",
+      "resumo": "Procurador-geral de Justiça pede ao TJ-SP que derrube o quórum de 2/3 da Lei Orgânica. Para o MP, deveria valer a maioria absoluta, 12 dos 23 votos, como no Congresso e na Assembleia.",
+      "texto": [
+        "O Ministério Público de São Paulo entrou com uma ação direta de inconstitucionalidade no Tribunal de Justiça contra a regra que exige dois terços dos votos da Câmara de Rio Preto para cassar o mandato de um vereador. Com 23 parlamentares, isso significa 16 votos. A informação é da Coluna do Diário da Região.",
+        "A ação é assinada pelo procurador-geral de Justiça, Paulo Sérgio de Oliveira e Costa. A regra está na Lei Orgânica do Município desde 1990 e também aparece no Regimento Interno da Câmara, que o MP pede para ser derrubado nos mesmos trechos.",
+        "Para o procurador, a norma cria uma proteção desproporcional aos vereadores em comparação com deputados estaduais, federais e senadores, que podem ser cassados por maioria absoluta. Em Rio Preto, isso equivaleria a 12 votos. A regra de dois terços para cassar o prefeito não foi questionada.",
+        "Antes da ação, o MP pediu informações à Câmara no primeiro semestre. A Casa defendeu a legalidade da regra e disse que esperava o arquivamento do caso. O tribunal mandou notificar a Câmara para que se manifeste."
+      ],
+      "fonte": "Diário da Região (Coluna do Diário)",
+      "link": "https://www.diariodaregiao.com.br/m/acao-do-mp-contesta-regra-para-cassacao-de-vereadores-na-camara-de-rio-preto.1796265040968",
+      "imagem": "",
+      "foto": "https://riopretoinforma.github.io/midia/fotos/2026-12-13/camara-cassacao-plenario-arte.jpg",
+      "credito_foto": "Imagem ilustrativa. Ilustração Rio Preto Informa"
+    },
+    {
+      "id": "2026-12-13-gcm-veto-policia-municipal",
+      "data": "2026-12-13",
+      "editoria": "COBRANÇA",
+      "destaque": false,
+      "titulo": "Prefeito veta projeto da Câmara que transformava a GCM em Polícia Municipal",
+      "resumo": "Governo diz que faltou demonstrar capacidade financeira e que o texto ampliava atribuições da Guarda. A Prefeitura promete uma proposta própria, a partir da comissão criada nesta semana.",
+      "texto": [
+        "O prefeito de Rio Preto, Coronel Fábio Candido (PL), vetou o projeto de lei aprovado pela Câmara que transforma a Guarda Civil Municipal em Polícia Municipal, segundo a Coluna do Diário da Região. O texto é do vereador Alexandre Montenegro (PL), guarda licenciado, e foi apresentado na esteira da PEC da Segurança aprovada no Senado.",
+        "No veto, o governo afirma que o projeto não atende a exigências das regras federais. Cita, por exemplo, a falta de demonstração de capacidade financeira, com receita própria compatível com a manutenção da corporação, e diz que a proposta ampliou atribuições da Guarda.",
+        "Apesar do veto, a Prefeitura afirma no documento enviado à Câmara que vai adotar, por iniciativa própria, as providências para a mudança. Nesta semana, o prefeito criou uma comissão para estudar a transformação da GCM em Polícia Municipal.",
+        "O que a Prefeitura ainda não informou: qual o prazo da comissão para concluir os estudos, quanto a mudança deve custar por ano e quando o projeto do Executivo será enviado à Câmara. O veto ainda será analisado pelos vereadores."
+      ],
+      "fonte": "Diário da Região (Coluna do Diário) e Prefeitura de Rio Preto",
+      "link": "https://www.diariodaregiao.com.br/m/acao-do-mp-contesta-regra-para-cassacao-de-vereadores-na-camara-de-rio-preto.1796265040968",
+      "imagem": "",
+      "foto": "https://riopretoinforma.github.io/midia/fotos/2026-12-13/gcm-veto-carimbo-arte.jpg",
+      "credito_foto": "Imagem ilustrativa. Arte Rio Preto Informa"
+    },
+    {
       "id": "2026-12-13-obra-agua-jorio-basso",
       "data": "2026-12-13",
       "editoria": "SERVIÇO",

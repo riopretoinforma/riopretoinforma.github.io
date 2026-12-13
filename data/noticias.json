@@ -1,6 +1,25 @@
 {
   "noticias": [
     {
+      "id": "2026-12-13-riopretao-troca-nome",
+      "data": "2026-12-13",
+      "editoria": "ESPORTE",
+      "destaque": false,
+      "titulo": "Riopretão deixa de se chamar Anísio Haddad e passa a homenagear Victor Britto Bastos; família contesta",
+      "resumo": "O Conselho Deliberativo do Rio Preto Esporte Clube aprovou a troca em outubro. A diretoria fala em reparação histórica; o filho de Anísio diz que a família não foi avisada e vê desrespeito.",
+      "texto": [
+        "O estádio Riopretão, casa do Rio Preto Esporte Clube, está deixando de se chamar Anísio Haddad, nome que leva desde 1981, e passa a homenagear o coronel Victor Britto Bastos. A mudança foi aprovada pelo Conselho Deliberativo do clube em outubro e anunciada pelo presidente José Eduardo Rodrigues na TV Jacaré, canal oficial do clube, segundo o Diário da Região.",
+        "Para a diretoria, a troca resolve uma pendência histórica. Em 1922, Victor e a esposa, Generosa Bastos, doaram o terreno do primeiro estádio do clube, na Vila Redentora, que levou o nome dele. Segundo o presidente, a família também abriu mão, em 1964, de uma cláusula sobre o terreno original, o que ajudou na compra da área do atual Riopretão, inaugurado em 1968 sem nome oficial. Anísio Haddad, ex-presidente do clube, morreu em 1978.",
+        "O empresário Márcio Haddad, filho de Anísio, diz que soube da mudança por amigos, que a família não foi consultada e que não conseguiu acesso à ata da reunião. Ele classifica a decisão como desrespeitosa com a história do clube. Torcedores e pesquisadores ouvidos pelo Diário se dividem.",
+        "O Diário da Região informou que tentou ouvir o presidente do clube por telefone nesta semana, em quatro números diferentes, sem retorno."
+      ],
+      "fonte": "Diário da Região",
+      "link": "https://www.diariodaregiao.com.br/m/riopretao-troca-nome-e-alimenta-discordia.1796265040948",
+      "imagem": "",
+      "foto": "https://riopretoinforma.github.io/midia/fotos/2026-12-13/riopretao-placa-arte.jpg",
+      "credito_foto": "Imagem ilustrativa. Ilustração Rio Preto Informa"
+    },
+    {
       "id": "2026-12-13-mp-cassacao-vereadores",
       "data": "2026-12-13",
       "editoria": "CÂMARA",

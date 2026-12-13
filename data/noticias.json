@@ -1,6 +1,24 @@
 {
   "noticias": [
     {
+      "id": "2026-12-13-obra-agua-jorio-basso",
+      "data": "2026-12-13",
+      "editoria": "SERVIÇO",
+      "destaque": false,
+      "titulo": "Obra na rede de água interdita trechos da Rua Jório Basso e da Av. 25 de Janeiro de 15 a 17 de dezembro",
+      "resumo": "O SeMAE vai interligar redes para equilibrar a pressão da água na região. As interdições serão parciais, em esquinas das duas vias.",
+      "texto": [
+        "A Rua Jório Basso e a Avenida Vinte e Cinco de Janeiro recebem, de 15 a 17 de dezembro, uma obra de melhoria no sistema de abastecimento de água, informou a Prefeitura de Rio Preto. O serviço do SeMAE vai interligar redes para equilibrar a pressão da água na região.",
+        "Durante a obra haverá interdições parciais. Na Rua Jório Basso, nas esquinas com a Rua Major José Domingues Junior e com a Rua Guaporé. Na Avenida Vinte e Cinco de Janeiro, nas esquinas com as ruas Guaporé, Padre Manoel da Nóbrega, São Cristóvão da Laguna e Companhia de Jesus.",
+        "A orientação é que os motoristas evitem os trechos nos três dias e redobrem a atenção à sinalização no local."
+      ],
+      "fonte": "Prefeitura de Rio Preto (SeMAE)",
+      "link": "https://www.riopreto.sp.gov.br/noticias/rua-jorio-basso-e-avenida-vinte-e-cinco-de-janeiro-recebem-melhoria-no-sistema-de-agua",
+      "imagem": "",
+      "foto": "https://riopretoinforma.github.io/midia/fotos/2026-12-13/obra-agua-vala-arte.jpg",
+      "credito_foto": "Imagem ilustrativa. Ilustração Rio Preto Informa"
+    },
+    {
       "id": "2026-12-13-camara-617-pendentes",
       "data": "2026-12-13",
       "editoria": "COBRANÇA",

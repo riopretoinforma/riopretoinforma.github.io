@@ -1,6 +1,42 @@
 {
   "noticias": [
     {
+      "id": "2026-12-12-mirassol-renova-reinaldo",
+      "data": "2026-12-12",
+      "editoria": "ESPORTE",
+      "destaque": false,
+      "titulo": "Mirassol renova com o lateral Reinaldo até dezembro de 2027",
+      "resumo": "Aos 37 anos, o artilheiro do Leão em 2025 vai para a terceira temporada seguida no clube, com 93 jogos e 17 gols.",
+      "texto": [
+        "O Mirassol anunciou na noite de sexta-feira (11) a renovação de contrato do lateral-esquerdo Reinaldo até dezembro de 2027, segundo o Diário da Região. Aos 37 anos, ele vai para a terceira temporada seguida no Leão.",
+        "\"O 👑 continua! Em 2027, Kingnaldo continua vestindo as cores do Mirassol!\", anunciou o clube nas redes sociais.",
+        "Contratado no início de 2025, Reinaldo virou uma das referências do time desde a estreia do Mirassol na elite do futebol brasileiro. Em duas temporadas, disputou 93 partidas, marcou 17 gols e deu 13 assistências. Foi o artilheiro do clube em 2025, com 14 gols."
+      ],
+      "fonte": "Diário da Região",
+      "link": "https://www.diariodaregiao.com.br/m/mirassol-anuncia-renovacao-de-contrato-com-reinaldo-para-2027.1796265040909",
+      "imagem": "",
+      "foto": "https://riopretoinforma.github.io/midia/fotos/2026-12-12/mirassol-camisa-2027-arte.jpg",
+      "credito_foto": "Imagem ilustrativa. Ilustração Rio Preto Informa"
+    },
+    {
+      "id": "2026-12-12-palmeiras-eliminado-intercontinental",
+      "data": "2026-12-12",
+      "editoria": "FUTEBOL-BRASIL",
+      "destaque": false,
+      "titulo": "Palmeiras perde nos pênaltis para o Mamelodi Sundowns e cai na semifinal da Copa Intercontinental",
+      "resumo": "Depois do 0 a 0 em Doha, o time sul-africano venceu nas cobranças e enfrenta o PSG na final, quarta-feira (16), às 13h.",
+      "texto": [
+        "O Palmeiras foi eliminado da Copa Intercontinental da Fifa neste sábado (12). Depois de empate sem gols com o Mamelodi Sundowns, da África do Sul, em Doha, no Catar, o time brasileiro perdeu nos pênaltis, segundo o Diário da Região. Felipe Anderson desperdiçou a cobrança decisiva.",
+        "O Palmeiras pressionou desde o início e chegou a ter um gol de Sosa anulado por impedimento de Flaco López logo aos seis minutos.",
+        "Com a vitória, o Mamelodi Sundowns ficou com a Copa Challenger e vai enfrentar o Paris Saint-Germain, atual campeão da Champions League, na final, na quarta-feira (16), às 13h (de Brasília), no Estádio Ahmad bin Ali, em Al Rayyan. Antes, o Palmeiras tinha conquistado o Derby das Américas ao vencer o Toluca, do México, por 2 a 1."
+      ],
+      "fonte": "Diário da Região",
+      "link": "https://www.diariodaregiao.com.br/m/verdao-da-adeus-ao-sonho-do-titulo-intercontinental.1796265040963",
+      "imagem": "",
+      "foto": "https://riopretoinforma.github.io/midia/fotos/2026-12-12/penaltis-placar-arte.jpg",
+      "credito_foto": "Imagem ilustrativa. Arte Rio Preto Informa"
+    },
+    {
       "id": "2026-12-12-camara-homenagem-ligia-maura",
       "data": "2026-12-12",
       "editoria": "CIDADE",

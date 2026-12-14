@@ -20,6 +20,43 @@
       "credito_foto": "Vista aérea de Rio Preto. Marcos Morelli/Prefeitura de Rio Preto, via Wikimedia Commons, CC BY 2.0"
     },
     {
+      "id": "2026-12-14-unesp-ibilce-vagas-olimpiadas",
+      "data": "2026-12-14",
+      "editoria": "SERVIÇO",
+      "destaque": false,
+      "titulo": "Unesp abre 27 vagas no Ibilce, em Rio Preto, para quem participou de olimpíadas científicas",
+      "resumo": "Inscrição é gratuita, pelo site da Vunesp, até 3 de janeiro. Não é preciso ter feito o vestibular.",
+      "texto": [
+        "A Unesp abriu as inscrições do processo seletivo Olimpíadas Científicas Unesp 2027, com 461 vagas extras em cursos de graduação para participantes e medalhistas de olimpíadas do conhecimento. No Ibilce, o câmpus de Rio Preto, são 27 vagas.",
+        "O cadastro é gratuito e deve ser feito pelo site da Fundação Vunesp (vunesp.com.br) até 3 de janeiro de 2027, com o envio dos documentos que comprovam a premiação ou a participação na olimpíada.",
+        "Não é preciso estar inscrito no Vestibular Unesp 2027. O Manual do Candidato, com as regras e as olimpíadas aceitas em cada curso, está no site da Vunesp."
+      ],
+      "fonte": "Diário da Região, com informações da Unesp",
+      "link": "https://www.diariodaregiao.com.br/m/unesp-abre-inscricoes-para-461-vagas-destinadas-a-participantes-de-olimpiadas-cientificas.1796265040984",
+      "imagem": "",
+      "foto": "https://riopretoinforma.github.io/midia/fotos/2026-12-14/ibilce-unesp-junqueira.jpg",
+      "credito_foto": "Ibilce/Unesp. Luiz Eduardo Junqueira, CC BY-SA 4.0"
+    },
+    {
+      "id": "2026-12-14-morre-cacique-raoni",
+      "data": "2026-12-14",
+      "editoria": "BRASIL",
+      "destaque": false,
+      "titulo": "Morre o cacique Raoni, aos 94 anos, maior voz indígena do Brasil no mundo",
+      "resumo": "Líder do povo Kayapó estava internado em Mato Grosso e recebia cuidados paliativos por causa de um câncer. A morte foi confirmada pelo neto.",
+      "texto": [
+        "Morreu nesta segunda-feira (14), aos 94 anos, o cacique Raoni Metuktire, liderança do povo Kayapó e um dos nomes mais conhecidos do mundo na defesa da Amazônia e dos povos indígenas. A morte foi confirmada pelo neto dele.",
+        "Raoni tinha sido diagnosticado com câncer no sistema digestório e estava em cuidados paliativos. Ele deu entrada no sábado (12) no Hospital Regional de Peixoto de Azevedo, no norte de Mato Grosso, depois de um agravamento do quadro.",
+        "Por mais de seis décadas, o cacique lutou contra hidrelétricas, garimpo e desmatamento em terras indígenas. Ganhou fama internacional em 1989, quando fez uma turnê mundial ao lado do cantor Sting para alertar sobre os riscos à floresta, e foi recebido por presidentes, reis e papas. Chegou a ser indicado ao Prêmio Nobel da Paz.",
+        "Em 2023, subiu a rampa do Palácio do Planalto na posse presidencial, e em 2025 participou da COP30, em Belém."
+      ],
+      "fonte": "g1 e Agência Estado (via Diário da Região)",
+      "link": "https://g1.globo.com/mt/mato-grosso/noticia/2026/12/14/cacique-raoni-uma-das-maiores-liderancas-indigenas-do-pais-morre-em-mato-grosso.ghtml",
+      "imagem": "",
+      "foto": "https://riopretoinforma.github.io/midia/fotos/2026-12-14/raoni-cop30-flora-tristan.jpg",
+      "credito_foto": "Raoni na COP30. Centro de la Mujer Peruana Flora Tristán, CC BY-SA 4.0"
+    },
+    {
       "id": "2026-12-14-gaeco-carreta-do-milhao-bottas",
       "data": "2026-12-14",
       "editoria": "COBRANÇA",

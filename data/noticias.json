@@ -16,30 +16,32 @@
       "fonte": "Prefeitura de Rio Preto",
       "link": "https://www.riopreto.sp.gov.br/noticias/rio-preto-tera-semana-de-calor-e-previsao-de-pancadas-de-chuva",
       "imagem": "",
-      "foto": "https://riopretoinforma.github.io/midia/fotos/2026-12-02/represa.jpg",
-      "credito_foto": "Represa Municipal de Rio Preto, foto de arquivo. Jesiel, Wikimedia Commons, CC BY-SA 4.0"
+      "foto": "https://riopretoinforma.github.io/midia/fotos/2026-12-14/rio-preto-aerea-nublado-morelli.jpg",
+      "credito_foto": "Vista aérea de Rio Preto. Marcos Morelli/Prefeitura de Rio Preto, via Wikimedia Commons, CC BY 2.0"
     },
     {
       "id": "2026-12-14-gaeco-carreta-do-milhao-bottas",
       "data": "2026-12-14",
       "editoria": "COBRANÇA",
       "destaque": true,
-      "titulo": "Gaeco faz buscas na casa do ex-secretário de Saúde Rubem Bottas; Prefeitura ainda não explicou quanto do dinheiro voltou",
-      "resumo": "Operação Carreta do Milhão apura desvio de cerca de R$ 4 milhões no convênio de R$ 11,9 milhões com a Santa Casa de Casa Branca. Ex-assessora da Saúde foi presa.",
+      "titulo": "Dinheiro dos exames da Saúde de Rio Preto foi parar até em empresa de informática, diz promotor; Prefeitura não explicou quanto voltou",
+      "resumo": "Operação Carreta do Milhão apura desvio de cerca de R$ 4 milhões no convênio de R$ 11,9 milhões com a Santa Casa de Casa Branca. Justiça bloqueou bens de 5 empresas e 7 pessoas; ex-assessora da Saúde foi presa.",
       "texto": [
         "O Ministério Público de São Paulo, por meio do Gaeco, deflagrou nesta segunda-feira (14) a Operação Carreta do Milhão, que investiga suspeita de desvio de dinheiro da Prefeitura de Rio Preto. Foram cumpridos 15 mandados de busca e apreensão em Rio Preto, Casa Branca e São Paulo, com apoio do 9º Baep, da Polícia Civil e da Secretaria da Fazenda do Estado.",
         "Em Rio Preto, os alvos foram endereços ligados ao ex-secretário municipal de Saúde Rubem Bottas, entre eles a casa e o consultório. A ex-assessora da pasta Cícera Nayara Miranda Paiva foi presa em Araçoiaba da Serra, na região de Sorocaba. Celulares, computadores e documentos foram apreendidos.",
         "O caso envolve o convênio emergencial de R$ 11,9 milhões firmado entre a Prefeitura e a Santa Casa de Misericórdia de Casa Branca para cerca de 63 mil exames de imagem em unidades móveis, a Carreta da Saúde. A própria Prefeitura anulou o convênio depois de identificar irregularidades, mas R$ 4,7 milhões já tinham sido pagos de forma antecipada.",
         "Segundo o Ministério Público, a investigação começou em julho e apura o possível desvio de cerca de R$ 4 milhões. Uma organização da sociedade civil contratada pela Santa Casa teria recebido aproximadamente R$ 2,7 milhões do convênio e repassado os valores a empresas e pessoas ligadas ao grupo investigado, que, de acordo com a apuração, não tinham capacidade para prestar os serviços. O Gaeco fala em indícios de uma possível organização criminosa.",
+        "Na entrevista coletiva desta segunda, o promotor Fábio Sakamoto afirmou que empresas sem atuação na área da saúde, entre elas uma do ramo de informática, receberam parte do dinheiro que deveria pagar exames da população. A Justiça determinou o bloqueio de bens de cinco empresas e sete pessoas. O MP apura organização criminosa, peculato e lavagem de dinheiro.",
+        "Segundo o promotor, o prefeito Fábio Candido (PL) não é investigado neste procedimento. A defesa de Bottas sustenta que a atuação do ex-secretário se restringiu a um ato administrativo.",
         "Bottas estava afastado da Secretaria desde maio e pediu exoneração em junho. O caso também foi investigado pela Câmara Municipal. O advogado dele, Renato Scochi, afirmou que a defesa ainda não teve acesso integral aos autos e não descarta conversar com o Ministério Público sobre colaboração, inclusive delação premiada.",
         "O QUE FALTA EXPLICAR: em junho, a Prefeitura informou à Justiça que ainda havia R$ 3,8 milhões pendentes de devolução pela Santa Casa. Até as 13h desta segunda, o portal de notícias da Prefeitura não trazia nota sobre a operação, nem informava quanto do dinheiro já voltou aos cofres públicos e por que o pagamento foi feito antes da realização dos exames. O espaço segue aberto para a manifestação da administração.",
         "Os investigados têm direito à defesa e não há condenação. A investigação está em andamento."
       ],
-      "fonte": "Gazeta de Rio Preto e Diário da Região, com informações do Ministério Público de SP",
+      "fonte": "Gazeta de Rio Preto, Blog do Beck e Diário da Região, com informações do Ministério Público de SP",
       "link": "https://www.gazetaderiopreto.com.br/operacao-do-gaeco-mira-ex-secretario-de-saude-de-rio-preto/",
       "imagem": "",
-      "foto": "https://riopretoinforma.github.io/midia/fotos/2026-12-01/paco-municipal.jpg",
-      "credito_foto": "Paço Municipal de Rio Preto, foto de arquivo. Wikimedia Commons, CC BY 3.0"
+      "foto": "https://riopretoinforma.github.io/midia/fotos/2026-12-14/paco-municipal-morelli-2025.jpg",
+      "credito_foto": "Paço Municipal de Rio Preto. Marcos Morelli/Prefeitura de Rio Preto, via Wikimedia Commons, CC BY 2.0"
     },
     {
       "id": "2026-12-14-santos-reelege-marcelo-teixeira",

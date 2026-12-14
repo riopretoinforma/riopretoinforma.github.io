@@ -1,6 +1,24 @@
 {
   "noticias": [
     {
+      "id": "2026-12-14-santos-reelege-marcelo-teixeira",
+      "data": "2026-12-14",
+      "editoria": "FUTEBOL-BRASIL",
+      "destaque": false,
+      "titulo": "Marcelo Teixeira é reeleito presidente do Santos com votação recorde",
+      "resumo": "Chapa Aqui é Santos teve 6.061 votos (59,48%) na eleição de sábado (12). O vice é Fernando Bonavides e o mandato vai de 2027 a 2029.",
+      "texto": [
+        "Marcelo Teixeira foi reeleito presidente do Santos na eleição realizada no sábado (12). A chapa 3, \"Aqui é Santos\", recebeu 6.061 votos, o equivalente a 59,48% do total, a maior votação já registrada no clube.",
+        "A chapa 1, \"Lutar com fé e ardor\", ficou em segundo lugar, com 2.732 votos (26,81%).",
+        "O vice-presidente eleito é Fernando Bonavides. O novo mandato vai de 2027 a 2029."
+      ],
+      "fonte": "Diário da Região (Agência Estado)",
+      "link": "https://www.diariodaregiao.com.br/m/marcelo-teixeira-e-reeleito-presidente-do-santos.1796265040971",
+      "imagem": "",
+      "foto": "https://riopretoinforma.github.io/midia/fotos/2026-12-14/santos-urna-arte.jpg",
+      "credito_foto": "Arte Rio Preto Informa"
+    },
+    {
       "id": "2026-12-14-covid-58-mortes-srag",
       "data": "2026-12-14",
       "editoria": "SAÚDE",

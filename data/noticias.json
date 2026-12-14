@@ -20,6 +20,45 @@
       "credito_foto": "Vista aérea de Rio Preto. Marcos Morelli/Prefeitura de Rio Preto, via Wikimedia Commons, CC BY 2.0"
     },
     {
+      "id": "2026-12-14-emurb-cobre-terminais",
+      "data": "2026-12-14",
+      "editoria": "CIDADE",
+      "destaque": false,
+      "titulo": "Vigilantes dos terminais de Rio Preto acham 63 quilos de cobre em mochilas e entregam à polícia",
+      "resumo": "Emurb também entregou ao 4º DP R$ 1 mil, facas, celulares e um simulacro de arma recolhidos nos terminais urbano e rodoviário.",
+      "texto": [
+        "A Emurb, empresa municipal que administra os terminais de Rio Preto, entregou nesta segunda-feira (14) ao 4º Distrito Policial cerca de 63 quilos de cobre, R$ 1 mil em dinheiro, facas, celulares e um simulacro de arma de fogo.",
+        "O material foi recolhido pela equipe de segurança da Emurb nos terminais urbano e rodoviário, durante rondas e abordagens preventivas. O cobre estava em duas mochilas abandonadas no banheiro do terminal rodoviário, depois que os vigilantes notaram a movimentação de dois homens.",
+        "O furto de fios de cobre é um problema recorrente na cidade e costuma deixar ruas sem iluminação e semáforos apagados. A origem do material agora fica a cargo da Polícia Civil."
+      ],
+      "fonte": "Diário da Região, com informações da Prefeitura",
+      "link": "https://www.diariodaregiao.com.br/m/emurb-entrega-dinheiro-e-63-quilos-de-cobre-a-policia.1796265040989",
+      "imagem": "",
+      "foto": "https://riopretoinforma.github.io/midia/fotos/2026-12-14/terminais-aerea-morelli.jpg",
+      "credito_foto": "Complexo de terminais. Marcos Morelli/Prefeitura, CC BY 2.0"
+    },
+    {
+      "id": "2026-12-14-camara-617-materias-paradas",
+      "data": "2026-12-14",
+      "editoria": "COBRANÇA",
+      "destaque": false,
+      "titulo": "Câmara de Rio Preto chega ao recesso com 617 projetos, requerimentos e vetos parados",
+      "resumo": "São 289 projetos, 248 requerimentos e 84 vetos. 129 projetos e 80 vetos já estão prontos para votação. Recesso começa dia 20.",
+      "texto": [
+        "A Câmara de Rio Preto se aproxima do recesso, que começa no dia 20 de dezembro, com 617 matérias paradas, segundo levantamento do Diário da Região no sistema da Casa: 289 projetos, 248 requerimentos e 84 vetos.",
+        "Do total, 129 projetos e 80 vetos já passaram por todas as comissões e têm parecer, ou seja, estão prontos para ir ao plenário. O que não for votado até o recesso fica para 2027, com o mesmo número de protocolo.",
+        "No biênio 2025-2026, sob a presidência de Luciano Julião (PL), foram 91 sessões ordinárias, 26 extraordinárias, 29 solenes e 75 audiências públicas, e os vereadores aprovaram 248 projetos de lei. A partir de janeiro, a Câmara será presidida por Rossini Diniz (MDB).",
+        "O balanço também lembra as votações mais polêmicas do período: a revisão da Planta Genérica de Valores, que elevou o IPTU em até 20%; o empréstimo de até R$ 650 milhões, criticado pela falta de detalhamento das obras; o empréstimo de R$ 49,9 milhões para a Saúde; a venda de 54 áreas públicas, suspensa pela Justiça; e a rejeição de dois pedidos de comissão processante contra o prefeito Coronel Fábio Candido (PL), um deles ligado ao convênio de R$ 11,9 milhões com a Santa Casa de Casa Branca, hoje investigado pelo Gaeco.",
+        "Ouvido pelo jornal, o cientista político Vladimir Rodrigues avaliou que a Câmara foi muito alinhada ao Executivo e falhou na fiscalização. O presidente Luciano Julião afirmou que deixa o cargo com o sentimento de dever cumprido e que a gestão foi pautada pelo diálogo, pela transparência e pela fiscalização das ações do Executivo.",
+        "Antes do recesso, os 23 vereadores ainda precisam votar o Orçamento de 2027, de R$ 4,36 bilhões."
+      ],
+      "fonte": "Diário da Região",
+      "link": "https://www.diariodaregiao.com.br/m/camara-acumula-mais-de-600-projetos-e-requerimentos-encalhados.1796265040969",
+      "imagem": "",
+      "foto": "https://riopretoinforma.github.io/midia/fotos/2026-12-14/pastas-processos-sear-greyson-unsplash.jpg",
+      "credito_foto": "Imagem ilustrativa. Sear Greyson/Unsplash"
+    },
+    {
       "id": "2026-12-14-unesp-ibilce-vagas-olimpiadas",
       "data": "2026-12-14",
       "editoria": "SERVIÇO",

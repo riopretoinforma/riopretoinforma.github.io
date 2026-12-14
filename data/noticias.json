@@ -1,6 +1,25 @@
 {
   "noticias": [
     {
+      "id": "2026-12-13-agenda-semana-14-a-18",
+      "data": "2026-12-13",
+      "editoria": "AGENDA",
+      "destaque": false,
+      "titulo": "A semana em Rio Preto: obra de água, última semana da Câmara e documentos dos novos guardas",
+      "resumo": "De terça a quinta há interdições parciais na Jório Basso e na Av. 25 de Janeiro. A Câmara entra em recesso no dia 20, e os 143 aprovados da GCM têm até o fim do mês para entregar documentos.",
+      "texto": [
+        "Terça a quinta (15 a 17): o SeMAE faz uma obra na rede de água da Rua Jório Basso e da Avenida Vinte e Cinco de Janeiro para equilibrar a pressão na região. Haverá interdições parciais nas esquinas da Jório Basso com a Major José Domingues Junior e com a Guaporé, e da Av. 25 de Janeiro com as ruas Guaporé, Padre Manoel da Nóbrega, São Cristóvão da Laguna e Companhia de Jesus (Prefeitura de Rio Preto).",
+        "Toda a semana: é a última da Câmara antes do recesso, que começa no dia 20. Segundo levantamento do Diário da Região, 129 projetos e 80 vetos estão prontos para votação. O que não for votado fica para 2027.",
+        "Até o fim do mês: os 143 aprovados no concurso da Guarda Civil Municipal, convocados no Diário Oficial de 11/12, têm 20 dias para entregar a documentação. Depois disso, a Prefeitura deve marcar a data da posse (Prefeitura de Rio Preto).",
+        "Dia 24: sorteio das 2 TVs de 32 polegadas do Rio Preto Informa, com as regras no post fixado do Instagram @riopreto.informa."
+      ],
+      "fonte": "Prefeitura de Rio Preto e Diário da Região",
+      "link": "https://www.riopreto.sp.gov.br/noticias/prefeitura-convoca-aprovados-em-concurso-para-ampliar-efetivo-da-gcm",
+      "imagem": "",
+      "foto": "https://riopretoinforma.github.io/midia/fotos/2026-12-13/semana-calendario-arte.jpg",
+      "credito_foto": "Imagem ilustrativa. Ilustração Rio Preto Informa"
+    },
+    {
       "id": "2026-12-13-golpe-falso-advogado-alerta",
       "data": "2026-12-13",
       "editoria": "SERVIÇO",

@@ -1,6 +1,25 @@
 {
   "noticias": [
     {
+      "id": "2026-12-14-covid-58-mortes-srag",
+      "data": "2026-12-14",
+      "editoria": "SAÚDE",
+      "destaque": false,
+      "titulo": "Covid volta a crescer e responde por 58% das mortes por síndrome respiratória grave; SP está entre os estados em alta",
+      "resumo": "Boletim InfoGripe, da Fiocruz, mostra alta de casos graves em 10 estados e no DF. Ministério da Saúde pede vacina em dia antes das festas de fim de ano.",
+      "texto": [
+        "Os casos de Síndrome Respiratória Aguda Grave (SRAG) causados pela Covid-19 estão em alta em dez estados, entre eles São Paulo, e no Distrito Federal, segundo o boletim InfoGripe divulgado pela Fiocruz na sexta-feira (11).",
+        "Nas últimas quatro semanas, o coronavírus respondeu por 35,7% dos casos de SRAG e por 58% das mortes. No acumulado de 2026, as proporções eram de 5,1% e 15,9%, o que mostra o aumento recente, de acordo com o Ministério da Saúde. O ministro Alexandre Padilha afirmou que os dados não indicam um cenário parecido com o da pandemia.",
+        "A recomendação é manter a vacinação em dia. Idosos e imunocomprometidos devem tomar reforço a cada seis meses; os demais grupos, uma vez por ano; gestantes, a cada gestação. Crianças de seis meses a menores de cinco anos precisam completar o esquema com três doses. As vacinas do SUS protegem contra as novas variantes.",
+        "Com as festas de fim de ano, o Ministério também recomenda máscara para quem estiver com sintomas respiratórios e procurar atendimento em caso de piora."
+      ],
+      "fonte": "Diário da Região (Agência Estado), com dados do InfoGripe/Fiocruz e do Ministério da Saúde",
+      "link": "https://www.diariodaregiao.com.br/m/covid-19-responde-por-58-das-mortes-por-sindromes-respiratorias.1796265040964",
+      "imagem": "",
+      "foto": "https://riopretoinforma.github.io/midia/fotos/2026-12-14/covid-58-rosca-arte.jpg",
+      "credito_foto": "Arte Rio Preto Informa"
+    },
+    {
       "id": "2026-12-13-agenda-semana-14-a-18",
       "data": "2026-12-13",
       "editoria": "AGENDA",

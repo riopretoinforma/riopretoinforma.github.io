@@ -21,6 +21,60 @@
       "credito_foto": "Câmara Municipal de Rio Preto. Marcos Morelli/Prefeitura de Rio Preto, CC BY 2.0"
     },
     {
+      "id": "2026-12-15-mirassol-mozart-walter-2027",
+      "data": "2026-12-15",
+      "editoria": "MIRASSOL",
+      "destaque": false,
+      "titulo": "Mirassol monta 2027: Mozart volta ao comando e goleiro Walter renova",
+      "resumo": "Técnico do acesso inédito à Série A substitui Rafael Guanaes; Walter, de 39 anos, fica até dezembro de 2027.",
+      "texto": [
+        "O Mirassol começou a montar o time para a temporada de 2027, em que vai disputar o Paulistão, o Brasileirão e a Copa do Brasil. No dia 8 de dezembro, o clube anunciou a volta do técnico Mozart, que comandou o Leão no acesso inédito à Série A do Campeonato Brasileiro, em 2024.",
+        "Mozart substitui Rafael Guanaes, que deixou o clube ao fim do contrato, depois de 93 jogos e da quarta colocação no Brasileirão de 2025. Na primeira passagem pelo Mirassol, entre 2023 e 2024, Mozart dirigiu a equipe em 83 partidas, com 37 vitórias, 24 empates e 22 derrotas, aproveitamento de 54,2%.",
+        "Dois dias depois, o clube confirmou a renovação do goleiro Walter até dezembro de 2027. Aos 39 anos, o camisa 22 vai para a terceira temporada seguida no Leão, com 79 jogos pelo clube, incluindo a campanha do quarto lugar no Brasileirão de 2025 e a primeira Libertadores da história do Mirassol, em 2026. Vasco e Athletico-PR chegaram a sondar o jogador."
+      ],
+      "fonte": "Gazeta de Rio Preto",
+      "link": "https://www.gazetaderiopreto.com.br/mirassol-traz-de-volta-tecnico-mozart-responsavel-pelo-acesso-inedito-a-serie-a/",
+      "imagem": "",
+      "foto": "https://riopretoinforma.github.io/midia/fotos/2026-12-15/torcida-mirassol-itinhosilva.jpg",
+      "credito_foto": "Torcida do Mirassol no estádio José Maria de Campos Maia (2024). Itinhosilva/Wikimedia Commons, CC BY-SA 4.0"
+    },
+    {
+      "id": "2026-12-15-hb-mil-transplantes-figado",
+      "data": "2026-12-15",
+      "editoria": "SAÚDE",
+      "destaque": false,
+      "titulo": "Hospital de Base de Rio Preto chega a mil transplantes de fígado",
+      "resumo": "Marca histórica do hospital da Funfarme, o maior complexo hospitalar do interior paulista.",
+      "texto": [
+        "O Hospital de Base de Rio Preto, da Funfarme, chegou ao milésimo transplante de fígado, uma marca histórica para o maior complexo hospitalar do interior paulista.",
+        "Um dos pacientes recentes é o comerciante Ademir Cazoli, de 58 anos, morador de Promissão, que chamou o novo órgão de presente de Natal e agradeceu à família doadora e à equipe do hospital.",
+        "O transplante depende da doação de órgãos, que só acontece com autorização da família. Quem quer ser doador deve avisar os parentes."
+      ],
+      "fonte": "Gazeta de Rio Preto",
+      "link": "https://www.gazetaderiopreto.com.br/hb-de-rio-preto-atinge-a-marca-historica-de-mil-transplantes-de-figado/",
+      "imagem": "",
+      "foto": "https://riopretoinforma.github.io/midia/fotos/2026-12-15/cirurgia-alexander-mass-unsplash.jpg",
+      "credito_foto": "Imagem ilustrativa. Alexander Mass/Unsplash"
+    },
+    {
+      "id": "2026-12-15-bady-bassitt-hospital-municipal",
+      "data": "2026-12-15",
+      "editoria": "BADY BASSITT",
+      "destaque": false,
+      "titulo": "Bady Bassitt assinou contrato com a Caixa para construir o Hospital Municipal",
+      "resumo": "Prefeitura chama a obra de passo histórico para a saúde da cidade, mas não divulgou valor nem prazo.",
+      "texto": [
+        "A Prefeitura de Bady Bassitt assinou com a Caixa Econômica Federal o contrato para a construção do Hospital Municipal. A assinatura foi em 29 de outubro, com a prefeita Meiri Catelani, o secretário de Governo e representantes da Caixa.",
+        "A Prefeitura classificou o contrato como um marco histórico e um passo concreto para ampliar o atendimento de saúde na cidade.",
+        "No anúncio, a Prefeitura não informou o valor do contrato, o prazo da obra nem onde o hospital será construído. O Rio Preto Informa vai acompanhar o andamento."
+      ],
+      "fonte": "Prefeitura de Bady Bassitt",
+      "link": "https://www.badybassitt.sp.gov.br/portal/noticias/0/3/1407/prefeitura-assina-contrato-para-construcao-do-hospital-municipal-e-da-passo-historico-para-a-saude-de-bady-bassitt",
+      "imagem": "",
+      "foto": "https://riopretoinforma.github.io/midia/fotos/2026-12-15/obra-estrutura-adrian-unsplash.jpg",
+      "credito_foto": "Imagem ilustrativa. Adrian Cogua/Unsplash"
+    },
+    {
       "id": "2026-12-15-enade-cinco-cursos-nota-maxima",
       "data": "2026-12-15",
       "editoria": "EDUCAÇÃO",

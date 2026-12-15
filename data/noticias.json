@@ -1,6 +1,43 @@
 {
   "noticias": [
     {
+      "id": "2026-12-15-pacote-servidores-camara-urgencia",
+      "data": "2026-12-15",
+      "editoria": "COBRANÇA",
+      "destaque": false,
+      "titulo": "Pacote de Candido para 500 servidores chega à Câmara às 7h e vai a voto no dia seguinte",
+      "resumo": "Oposição diz que não houve tempo para ler os oito projetos; base do prefeito diz que atraso prejudicaria os servidores.",
+      "texto": [
+        "O prefeito Fábio Candido (PL) protocolou na Câmara de Rio Preto, entre 7h e 8h desta terça-feira (15), oito projetos de lei complementar que mudam a estrutura administrativa, carreiras e direitos de cerca de 500 servidores municipais. Entre os pontos estão regras para procuradores, auditores fiscais, guardas municipais e psicólogos, além da ampliação da licença-maternidade. Parte das mudanças foi anunciada pela Prefeitura na segunda (14).",
+        "Os textos chegaram em regime de urgência, e um deles tem mais de 70 páginas. O presidente da Câmara, Luciano Julião (PL), convocou sessões extraordinárias para quarta-feira (16), e a leitura dos projetos foi dada como concluída na sessão desta terça, marcada por gritaria e obstrução.",
+        "O vereador Renato Pupo (Avante) reclamou do prazo. Segundo a Gazeta de Rio Preto, ele disse que os vereadores tiveram acesso aos projetos apenas na manhã da sessão e que não abrem mão de ler os textos antes de votar; também disse temer a inclusão de um \"jabuti\", trecho estranho ao tema do projeto.",
+        "Do lado da base, Anderson Branco (Progressistas) defendeu a votação rápida: perder o prazo, segundo ele, prejudicaria os próprios servidores beneficiados. A votação está prevista para esta quarta (16)."
+      ],
+      "fonte": "Gazeta de Rio Preto",
+      "link": "https://www.gazetaderiopreto.com.br/gritaria-e-obstrucao-marcam-sessao-da-camara/",
+      "imagem": "https://riopretoinforma.github.io/midia/feed/2026-12-15/feed-camara-pacote-servidores.jpg",
+      "foto": "https://riopretoinforma.github.io/midia/fotos/2026-12-15/candido-camara-posse-prefeitura.jpg",
+      "credito_foto": "Fábio Candido na Câmara, em 2025. Prefeitura de Rio Preto, CC BY 2.0"
+    },
+    {
+      "id": "2026-12-15-mp-arquiva-estacionamento-cidade-da-crianca",
+      "data": "2026-12-15",
+      "editoria": "COBRANÇA",
+      "destaque": false,
+      "titulo": "MP arquiva caso do estacionamento na Cidade da Criança, mas manda movimentações bancárias para a área criminal",
+      "resumo": "Promotoria não viu peculato na cobrança feita no show de abril, mas quer apuração de possíveis crimes tributários e lavagem de dinheiro.",
+      "texto": [
+        "O Ministério Público de São Paulo arquivou o inquérito policial que apurava suspeita de peculato na cobrança de estacionamento na Cidade da Criança durante o show do Guns N' Roses em Rio Preto, em 7 de abril.",
+        "A decisão é da promotora Valéria Andréa Ferreira de Lima, tomada no domingo (13). Segundo ela, não houve peculato: o espaço foi cedido por termo de permissão de uso, a renda tinha como destino uma entidade assistencial e a cobrança foi feita por particulares. O valor que sobrou foi devolvido aos cofres do município. As falhas encontradas foram classificadas como problemas de gestão administrativa.",
+        "A promotora, porém, mandou cópias do caso para a área criminal avaliar possíveis crimes contra a ordem tributária, lavagem de dinheiro ou ocultação de bens, por causa de movimentações bancárias sem origem e destino explicados. As informações são da Gazeta de Rio Preto."
+      ],
+      "fonte": "Gazeta de Rio Preto",
+      "link": "https://www.gazetaderiopreto.com.br/ministerio-publico-arquiva-investigacao-sobre-estacionamento-na-cidade-da-crianca/",
+      "imagem": "https://riopretoinforma.github.io/midia/stories/2026-12-15/story-mp-arquiva-cidade-da-crianca.jpg",
+      "foto": "https://riopretoinforma.github.io/midia/fotos/2026-12-15/cidade-da-crianca-fiscaldeposturas.jpg",
+      "credito_foto": "Cidade da Criança. Fiscal de Posturas/Wikimedia Commons, CC BY 3.0"
+    },
+    {
       "id": "2026-12-15-camara-vota-orcamento-2027",
       "data": "2026-12-15",
       "editoria": "CIDADE",

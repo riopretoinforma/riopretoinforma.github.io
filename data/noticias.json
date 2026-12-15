@@ -1,6 +1,64 @@
 {
   "noticias": [
     {
+      "id": "2026-12-15-camara-vota-orcamento-2027",
+      "data": "2026-12-15",
+      "editoria": "CIDADE",
+      "destaque": true,
+      "titulo": "Câmara vota nesta terça o orçamento de R$ 4,36 bilhões de Rio Preto para 2027",
+      "resumo": "Saúde e Educação têm as maiores fatias; vereadores apresentaram 14 emendas ao projeto do Executivo.",
+      "texto": [
+        "A Câmara de Rio Preto vota nesta terça-feira (15) a Lei Orçamentária Anual (LOA) de 2027. O projeto, enviado pelo prefeito Fábio Candido (PL), estima receitas e fixa despesas de R$ 4,36 bilhões, somando a administração direta e a indireta. O valor é maior que os R$ 4,15 bilhões previstos na Lei de Diretrizes Orçamentárias.",
+        "A administração direta (Prefeitura e Câmara) fica com R$ 3,29 bilhões. Na indireta, o Semae tem R$ 609 milhões, o RiopretoPrev R$ 458,8 milhões e a Emcop R$ 3,4 milhões.",
+        "Das receitas da administração direta, R$ 2,24 bilhões são recursos próprios do município. Outros R$ 416 milhões vêm do Estado, R$ 283 milhões da União, R$ 126 milhões de fundos municipais, R$ 5 milhões do convênio regional do Samu e R$ 218 milhões de operações de crédito, isto é, empréstimos.",
+        "O ISS é a maior fonte própria, com previsão de R$ 548,6 milhões. O IPTU deve render R$ 416,3 milhões e a cota do ICMS, R$ 392,9 milhões. Nas despesas, a Saúde tem R$ 864,4 milhões e a Educação, R$ 773,9 milhões.",
+        "Além das emendas impositivas, o projeto recebeu 14 emendas de vereadores: Renato Pupo (Avante) propõe recursos para arborização, corredores ecológicos e nascentes; Pedro Roberto (Republicanos), para a Escola Municipal Daud Jorge Simão e a Saúde; Alex de Carvalho (PSB), para Cultura e a Secretaria da Mulher; e João Paulo Rillo (PT) apresentou outras cinco."
+      ],
+      "fonte": "Gazeta de Rio Preto",
+      "link": "https://www.gazetaderiopreto.com.br/camara-vota-orcamento-de-r-436-bilhoes-para-rio-preto-em-2027/",
+      "imagem": "",
+      "foto": "https://riopretoinforma.github.io/midia/fotos/2026-12-14/camara-municipal-morelli.jpg",
+      "credito_foto": "Câmara Municipal de Rio Preto. Marcos Morelli/Prefeitura de Rio Preto, CC BY 2.0"
+    },
+    {
+      "id": "2026-12-15-gaeco-dinheiro-carretas-pulverizado",
+      "data": "2026-12-15",
+      "editoria": "COBRANÇA",
+      "destaque": false,
+      "titulo": "MP diz que dinheiro das carretas da saúde foi pulverizado em empresas sem ligação com a área",
+      "resumo": "Segundo o promotor, cerca de R$ 2,7 milhões passaram da Santa Casa de Casa Branca para uma entidade e depois para empresas e pessoas físicas.",
+      "texto": [
+        "Empresas que receberam parte do dinheiro do convênio de R$ 11,9 milhões das carretas da saúde não tinham atividade ligada à saúde nem capacidade para fazer os exames, segundo o Ministério Público. Uma delas, de acordo com o promotor Fábio Sakamoto, atuava na área de informática. A informação foi dada em entrevista coletiva depois da Operação Carreta do Milhão, do Gaeco, nesta segunda-feira (14).",
+        "O convênio emergencial entre a Prefeitura e a Santa Casa de Casa Branca previa cerca de 63 mil exames de imagem em unidades móveis e foi anulado pela própria Prefeitura. Antes disso, R$ 4,7 milhões tinham sido pagos adiantado. Segundo o MP, a Santa Casa repassou cerca de R$ 2,7 milhões a uma organização social, e o dinheiro foi depois dividido entre empresas e pessoas físicas.",
+        "A operação cumpriu 15 mandados de busca e apreensão em Rio Preto, Casa Branca, Araçoiaba da Serra e São Paulo, além de um mandado de prisão contra uma ex-assessora da Secretaria Municipal de Saúde. A Justiça bloqueou bens de cinco empresas e sete pessoas. A investigação apura possíveis crimes de organização criminosa, peculato e lavagem de dinheiro. Os investigados têm direito de defesa, e ninguém foi condenado.",
+        "O prefeito Fábio Candido não é investigado pelo Gaeco neste caso.",
+        "O QUE FALTA EXPLICAR: como o município fiscalizava o uso do dinheiro adiantado e quando os R$ 3,81 milhões que ainda não voltaram serão recuperados. Até a publicação, a Prefeitura não explicou publicamente esses pontos."
+      ],
+      "fonte": "Gazeta de Rio Preto e Diário da Região",
+      "link": "https://www.gazetaderiopreto.com.br/gaeco-aponta-que-empresas-do-contrato-da-carreta-da-saude-nao-eram-do-setor/",
+      "imagem": "",
+      "foto": "https://riopretoinforma.github.io/midia/fotos/2026-12-15/notas-100-reais-daniel-dan-unsplash.jpg",
+      "credito_foto": "Imagem ilustrativa. Daniel Dan/Unsplash"
+    },
+    {
+      "id": "2026-12-15-presepio-famerp-32-anos",
+      "data": "2026-12-15",
+      "editoria": "CULTURA",
+      "destaque": false,
+      "titulo": "Presépio da Famerp chega aos 32 anos montado por Seu Bizuti, funcionário de 76 anos",
+      "resumo": "Peças recicladas, sementes e imagens com mais de seis décadas formam a tradição de Natal da faculdade.",
+      "texto": [
+        "Há 32 anos, o presépio da Faculdade de Medicina de São José do Rio Preto (Famerp) anuncia o Natal na instituição. À frente do trabalho está Luiz Onivaldo Bizuti, o Seu Bizuti, de 76 anos, 57 deles dedicados à faculdade, onde é preparador técnico das disciplinas de Fisiologia, Bioquímica e Farmacologia.",
+        "Na montagem, sementes viram pequenos barcos, recipientes descartáveis viram vasos e brinquedos descartados ganham nova vida ao lado de imagens religiosas que atravessam gerações. Ele divide o trabalho com o preparador auxiliar Valdir Santos da Silva, de 71 anos.",
+        "A tradição começou em 1994, ano da estadualização da Famerp, quando a professora Dorotéia Rossi da Silva Souza doou um conjunto de imagens natalinas à instituição."
+      ],
+      "fonte": "Gazeta de Rio Preto",
+      "link": "https://www.gazetaderiopreto.com.br/presepio-da-famerp-celebra-32-anos-de-tradicao-pelas-maos-de-seu-bizuti/",
+      "imagem": "",
+      "foto": "https://riopretoinforma.github.io/midia/fotos/2026-12-15/presepio-jametlene-reskp-unsplash.jpg",
+      "credito_foto": "Imagem ilustrativa. Jametlene Reskp/Unsplash"
+    },
+    {
       "id": "2026-12-14-semana-calor-pancadas-chuva",
       "data": "2026-12-14",
       "editoria": "SERVIÇO",

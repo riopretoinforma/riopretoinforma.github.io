@@ -21,6 +21,44 @@
       "credito_foto": "Câmara Municipal de Rio Preto. Marcos Morelli/Prefeitura de Rio Preto, CC BY 2.0"
     },
     {
+      "id": "2026-12-15-enade-cinco-cursos-nota-maxima",
+      "data": "2026-12-15",
+      "editoria": "EDUCAÇÃO",
+      "destaque": false,
+      "titulo": "Cinco cursos da região de Rio Preto tiram nota máxima no Enade; 18 ficam com notas 1 e 2",
+      "resumo": "Psicologia da Famerp e da Unilago, Jornalismo da Unilago e Processos Gerenciais da Unirp e da Fatec de Catanduva receberam conceito 5.",
+      "texto": [
+        "Cinco cursos superiores da região de Rio Preto receberam a nota máxima, conceito 5, no Exame Nacional de Desempenho dos Estudantes (Enade), a avaliação do Ministério da Educação que mede o nível dos universitários e a qualidade das graduações: Psicologia da Famerp e da Unilago, Jornalismo da Unilago e Tecnologia em Processos Gerenciais da Unirp e da Fatec de Catanduva.",
+        "Ao todo, foram avaliados 79 cursos de instituições de Rio Preto e de cidades como Catanduva, Fernandópolis, Jales, Votuporanga, Santa Fé do Sul, Monte Aprazível e Novo Horizonte. Além dos cinco com nota máxima, 14 tiveram conceito 4 e 38 ficaram com 3. Na outra ponta, 18 receberam as notas mais baixas: quatro com conceito 1 e 14 com conceito 2. Quatro cursos ficaram sem conceito.",
+        "Segundo o diretor geral da Famerp, Helencar Ignácio, o curso de Psicologia ficou em sexto lugar entre 942 avaliados no país e em quinto no Estado de São Paulo. Unirp e Unilago atribuíram os resultados à qualificação dos professores e aos investimentos em estrutura.",
+        "Criado em 2004, o Enade tem 10 questões de formação geral e 30 específicas de cada curso. A cada ano, um grupo diferente de graduações é avaliado."
+      ],
+      "fonte": "Diário da Região",
+      "link": "https://www.diariodaregiao.com.br/m/cinco-cursos-superiores-da-regiao-de-rio-preto-conquistaram-a-nota-maxima-no-enade.1796265041007",
+      "imagem": "",
+      "foto": "https://riopretoinforma.github.io/midia/fotos/2026-12-15/famerp-fachada-morelli.jpg",
+      "credito_foto": "Famerp, em Rio Preto (2023). Marcos Morelli/Prefeitura de Rio Preto, CC BY 2.0"
+    },
+    {
+      "id": "2026-12-15-alunos-atipicos-crescem-143",
+      "data": "2026-12-15",
+      "editoria": "EDUCAÇÃO",
+      "destaque": false,
+      "titulo": "Número de alunos com deficiência, autismo ou altas habilidades cresce 143% em Rio Preto",
+      "resumo": "São 4.139 estudantes em 2026, contra 1.698 em 2017; mais da metade das turmas regulares tem pelo menos um aluno de inclusão.",
+      "texto": [
+        "O número de estudantes com deficiência, transtorno do espectro autista (TEA) ou altas habilidades matriculados nas escolas de Rio Preto mais que dobrou em dez anos. Eram 1.698 em 2017 e são 4.139 em 2026, alta de 143,8%, segundo os Dados Abertos da Educação paulista. O salto ficou mais forte a partir de 2022, quando o total era de 2.247.",
+        "Esses alunos são 4,3% dos cerca de 96 mil estudantes da cidade. Mais da metade das turmas regulares (52%) tem pelo menos um aluno de inclusão; na rede municipal são 73% e na estadual, 65%. O autismo é a condição mais frequente, com 2.570 alunos (62%), seguido da deficiência intelectual, com 1.470. Há 470 turmas com três ou mais desses estudantes, em salas com média de 25 alunos.",
+        "A Secretaria Municipal de Educação informou que ampliou o número de professores de Atendimento Educacional Especializado (AEE) de 48, em 2025, para 90, em 2026, e que concluiu um novo processo seletivo com a meta de chegar a 150 em 2027. A Secretaria estadual disse que investe em material adaptado, formação de professores e avaliações acessíveis.",
+        "Especialistas ouvidos pelo Diário da Região apontam que a matrícula sozinha não garante inclusão: faltam capacitação, profissionais de apoio e material adaptado em parte das escolas."
+      ],
+      "fonte": "Diário da Região",
+      "link": "https://www.diariodaregiao.com.br/m/diagnostico-de-alunos-atipicos-cresce-143-em-dez-anos.1796265040952",
+      "imagem": "",
+      "foto": "https://riopretoinforma.github.io/midia/fotos/2026-12-15/blocos-michal-bozek-unsplash.jpg",
+      "credito_foto": "Imagem ilustrativa. Michał Bożek/Unsplash"
+    },
+    {
       "id": "2026-12-15-gaeco-dinheiro-carretas-pulverizado",
       "data": "2026-12-15",
       "editoria": "COBRANÇA",

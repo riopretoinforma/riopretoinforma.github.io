@@ -28,7 +28,7 @@
     <header class="v2-topo"><div class="v2-wrap">
       <a class="v2-marca" href="${HOME}">
         <span class="v2-logo3d"><img src="${SELO}" alt=""></span>
-        <span class="v2-nome"><b>RIO PRETO</b> <i>INFORMA</i><small>Notícias de Rio Preto</small></span>
+        <span class="v2-nome"><b>RIO PRETO</b> <i>INFORMA</i><small>Rio Preto · Mirassol · Bady Bassitt</small></span>
       </a>
       <div class="v2-acoes">
         <button class="btn-avisos v2-btn ouro" type="button" hidden>🔔 <span>Ativar avisos</span></button>
@@ -44,7 +44,7 @@
     $("#rodape").innerHTML = `
     <footer class="v2-rodape"><div class="v2-wrap">
       <div class="v2-rod-marca"><span class="v2-logo3d"><img src="${SELO}" alt=""></span>
-        <div><b>RIO PRETO <i>INFORMA</i></b><p>Tudo o que acontece em São José do Rio Preto/SP. Cada notícia cita o veículo que publicou primeiro.</p></div></div>
+        <div><b>RIO PRETO <i>INFORMA</i></b><p>Tudo o que acontece em Rio Preto, Mirassol e Bady Bassitt, no noroeste paulista. Cada notícia cita o veículo que publicou primeiro.</p></div></div>
       <nav>${SECOES.map((s) => `<a href="${HOME}?secao=${s.slug}">${s.nome}</a>`).join("")}<a href="agenda.html">Agenda</a><a href="sobre.html">Quem somos</a></nav>
       <nav class="redes v2-redes">${redesHTML()}</nav>
     </div></footer>`;
@@ -114,7 +114,7 @@
   const EMAIL = "ribeiraoinforma@gmail.com";
   const anuncie = (tipo) =>
     tipo === "caixa"
-      ? `<a class="v2-box v2-anuncie" href="mailto:${EMAIL}?subject=Quero%20anunciar%20no%20Rio%20Preto%20Informa"><span>ESPAÇO PUBLICITÁRIO</span><b>Anuncie aqui</b><p>Sua marca no portal de notícias de Rio Preto, no site, no app e nas redes.</p><i>${EMAIL}</i></a>`
+      ? `<a class="v2-box v2-anuncie" href="mailto:${EMAIL}?subject=Quero%20anunciar%20no%20Rio%20Preto%20Informa"><span>ESPAÇO PUBLICITÁRIO</span><b>Anuncie aqui</b><p>Sua marca no portal de notícias de Rio Preto, Mirassol e Bady Bassitt, no site, no app e nas redes.</p><i>${EMAIL}</i></a>`
       : `<a class="v2-anuncie-faixa" href="mailto:${EMAIL}?subject=Quero%20anunciar%20no%20Rio%20Preto%20Informa"><span>ESPAÇO PUBLICITÁRIO</span><b>Anuncie aqui</b><em>Fale com a gente: ${EMAIL}</em></a>`;
 
   const brl = (v) => Number(v).toLocaleString("pt-BR", { style: "currency", currency: "BRL", minimumFractionDigits: 2 });

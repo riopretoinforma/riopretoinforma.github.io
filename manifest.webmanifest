@@ -1,7 +1,7 @@
 {
   "name": "Rio Preto Informa",
   "short_name": "Rio Preto Informa",
-  "description": "Tudo o que acontece em São José do Rio Preto/SP. Notícia confirmada, sempre com a fonte.",
+  "description": "Tudo o que acontece em Rio Preto, Mirassol e Bady Bassitt. Notícia confirmada, sempre com a fonte.",
   "lang": "pt-BR",
   "start_url": "./?origem=app",
   "scope": "./",

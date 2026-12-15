@@ -17,7 +17,7 @@ const SECOES = [
     slug: "cidade",
     nome: "Cidade",
     cor: "#0b2a5b",
-    desc: "O dia a dia de Rio Preto: bairros, prefeitura, trânsito, tempo e segurança.",
+    desc: "O dia a dia de Rio Preto e do distrito de Engenheiro Schmitt: bairros, prefeitura, trânsito, tempo e segurança.",
     editorias: [
       "CIDADE",
       "TRÂNSITO",
@@ -27,6 +27,20 @@ const SECOES = [
       "EDUCAÇÃO",
       "URGENTE",
     ],
+  },
+  {
+    slug: "mirassol",
+    nome: "Mirassol",
+    cor: "#b8860b",
+    desc: "O que acontece em Mirassol: prefeitura, bairros, serviço, cultura e o Leão.",
+    editorias: ["MIRASSOL"],
+  },
+  {
+    slug: "bady-bassitt",
+    nome: "Bady Bassitt",
+    cor: "#2b8a3e",
+    desc: "O que acontece em Bady Bassitt: prefeitura, bairros, serviço e eventos.",
+    editorias: ["BADY BASSITT"],
   },
   {
     slug: "servico",
@@ -185,7 +199,7 @@ function montarTopo(ativa) {
   <header class="topo"><div class="wrap">
     <a class="marca" href="./">
       <img class="selo" src="${SELO}" alt="" onerror="this.remove()">
-      <div class="nome">RIO PRETO <span>INFORMA</span><small>NOTÍCIAS DE SÃO JOSÉ DO RIO PRETO</small></div>
+      <div class="nome">RIO PRETO <span>INFORMA</span><small>RIO PRETO · MIRASSOL · BADY BASSITT</small></div>
     </a>
     <div class="topo-dir"><button class="btn-avisos" type="button" hidden aria-label="Ativar avisos no celular">🔔 <span>Ativar avisos</span></button><button class="btn-instalar" type="button" hidden>📲 Instalar o app</button><nav class="redes" aria-label="Redes sociais">${redesHTML()}</nav></div>
   </div></header>
@@ -197,7 +211,7 @@ function montarTopo(ativa) {
   <div class="hoje"><div class="wrap"><span>${hoje}</span><span><b>Notícia confirmada</b>, sempre com a fonte · <a href="sobre.html">Quem somos</a></span></div></div>`;
   $("#rodape").innerHTML = `
   <footer class="rodape"><div class="wrap">
-    <div><b style="color:#fff">Rio Preto Informa</b> · Tudo o que acontece em São José do Rio Preto/SP<br>
+    <div><b style="color:#fff">Rio Preto Informa</b> · Tudo o que acontece em Rio Preto, Mirassol e Bady Bassitt<br>
     Cada notícia cita o veículo que publicou primeiro. Viu um erro? Fale com a gente no Instagram.</div>
     <nav class="mapa">${SECOES.map((s) => `<a href="./?secao=${s.slug}">${s.nome}</a>`).join("")}<a href="agenda.html">Agenda</a><a href="sobre.html">Quem somos</a>${REDES.whatsapp ? `<a href="${REDES.whatsapp}" target="_blank" rel="noopener">💬 Avisos no WhatsApp</a>` : ""}</nav>
     <nav class="redes">${redesHTML()}</nav>

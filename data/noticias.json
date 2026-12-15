@@ -20,6 +20,45 @@
       "credito_foto": "Vista aérea de Rio Preto. Marcos Morelli/Prefeitura de Rio Preto, via Wikimedia Commons, CC BY 2.0"
     },
     {
+      "id": "2026-12-14-inmet-alerta-amarelo-quarta",
+      "data": "2026-12-14",
+      "editoria": "SERVIÇO",
+      "destaque": false,
+      "titulo": "Inmet põe Rio Preto em alerta amarelo para quarta, com chance de granizo e ventos de 60 km/h",
+      "resumo": "Calor perto de 35°C dá lugar a temporais a partir de terça; temperatura cai até sexta.",
+      "texto": [
+        "Depois de um início de semana com temperaturas perto de 35°C, Rio Preto e região devem ter mudança no tempo. As pancadas de chuva com trovoadas aumentam a partir da tarde de terça-feira (15), e a temperatura cai aos poucos até sexta (18).",
+        "O Instituto Nacional de Meteorologia (Inmet) emitiu alerta amarelo, de perigo potencial, para a quarta-feira (16), com chuva, raios, possibilidade de granizo e rajadas de vento de até 60 km/h.",
+        "A orientação é evitar áreas abertas e alagadas durante as tempestades, não se abrigar sob árvores e ficar longe de redes elétricas. Em emergência, ligue para a Defesa Civil (199) ou os Bombeiros (193)."
+      ],
+      "fonte": "Gazeta de Rio Preto, com informações do Inmet",
+      "link": "https://www.gazetaderiopreto.com.br/calor-da-lugar-a-temporais-e-queda-de-temperatura-nesta-semana-na-regiao/",
+      "imagem": "",
+      "foto": "https://riopretoinforma.github.io/midia/fotos/2026-12-14/tempestade-raio-thula-na-unsplash.jpg",
+      "credito_foto": "Imagem ilustrativa. Thula Na/Unsplash"
+    },
+    {
+      "id": "2026-12-14-novo-pedido-comissao-processante-fabio-candido",
+      "data": "2026-12-14",
+      "editoria": "COBRANÇA",
+      "destaque": false,
+      "titulo": "Vereador pede nova comissão processante contra Fábio Candido pelo convênio das carretas; R$ 3,81 milhões seguem sem volta",
+      "resumo": "Alexandre Montenegro (PL) questiona a urgência alegada para contratar sem licitação e o pagamento de R$ 4,76 milhões cinco dias após a assinatura.",
+      "texto": [
+        "O vereador Alexandre Montenegro (PL) protocolou nesta segunda-feira (14), mesmo dia da Operação Carreta do Milhão, um pedido de abertura de comissão processante contra o prefeito Fábio Candido (PL). O objetivo é apurar a responsabilidade político-administrativa do prefeito no convênio de R$ 11,9 milhões com a Santa Casa de Casa Branca, que previa cerca de 62,9 mil exames em carretas.",
+        "A denúncia, de 15 páginas, questiona a transferência antecipada de R$ 4,76 milhões à entidade, feita cinco dias depois da assinatura e antes de qualquer atendimento. O convênio foi anulado em 4 de maio. Foram devolvidos R$ 950 mil em maio; os outros R$ 3,81 milhões viraram cobrança judicial, com bloqueio de bens obtido pela Prefeitura.",
+        "Um ponto novo é a contratação sem licitação com base em urgência. Segundo o documento, um estudo técnico já tinha ido à Procuradoria em 13 de março e, em 26 de março, a Secretaria de Saúde já tratava dos exames com a Santa Casa, semanas antes da assinatura, em 17 de abril. O vereador pede que a comissão verifique se havia de fato uma emergência imprevisível.",
+        "A denúncia também contesta a tese da Procuradoria de que a assinatura do prefeito teria sido apenas uma rubrica de cunho político, e cita o relatório final da CPI das Carretas, lido em outubro, que atribuiu ao prefeito responsabilidade concorrente pela chancela e pela fiscalização do convênio. O texto ainda inclui atrasos salariais em contratos terceirizados da Saúde.",
+        "A investigação criminal do Gaeco não aponta o prefeito como investigado, e a própria denúncia faz essa distinção. A comissão processante não significa condenação: se o pedido for aceito em plenário, três vereadores sorteados conduzem a apuração, com direito de defesa. A cassação só ocorre com votos de dois terços da Câmara. Neste ano, a Câmara já rejeitou dois pedidos semelhantes.",
+        "O QUE FALTA EXPLICAR: por que a Prefeitura pagou quase metade do valor antes dos exames, e por que contratou sem licitação alegando urgência se já negociava com a entidade havia semanas. Até a publicação, a Prefeitura não explicou publicamente esses pontos."
+      ],
+      "fonte": "Gazeta de Rio Preto",
+      "link": "https://www.gazetaderiopreto.com.br/vereador-apresenta-novo-pedido-de-comissao-processante-contra-fabio-candido/",
+      "imagem": "",
+      "foto": "https://riopretoinforma.github.io/midia/fotos/2026-12-14/fabio-candido-evento-educacao-2025.jpg",
+      "credito_foto": "Fábio Candido em evento da Prefeitura, 2025. Prefeitura de Rio Preto, CC BY 2.0"
+    },
+    {
       "id": "2026-12-14-emurb-cobre-terminais",
       "data": "2026-12-14",
       "editoria": "CIDADE",

@@ -1,6 +1,42 @@
 {
   "noticias": [
     {
+      "id": "2026-12-15-aeroporto-42-mil-passageiros-festas",
+      "data": "2026-12-15",
+      "editoria": "SERVIÇO",
+      "destaque": false,
+      "titulo": "Aeroporto de Rio Preto espera 42 mil passageiros nas festas, com 24 voos extras",
+      "resumo": "Movimento de 19 de dezembro a 3 de janeiro deve ser 5,5% maior que no fim de ano passado.",
+      "texto": [
+        "O Aeroporto Professor Eribelto Manoel Reino, em Rio Preto, deve receber mais de 42 mil passageiros entre 19 de dezembro e 3 de janeiro, segundo estimativa da concessionária ASP (Aeroportos Paulistas). Estão previstas 376 operações de pouso e decolagem no período.",
+        "O número é 5,5% maior que o das festas anteriores, quando 39,7 mil pessoas embarcaram ou desembarcaram no terminal. Para atender à procura, a Azul programou 24 voos extras, com destino a Maceió (AL), João Pessoa (PB), Porto Seguro (BA) e Campinas (SP).",
+        "Somando dezembro e janeiro, a previsão é de 159,6 mil passageiros em 1.515 operações em Rio Preto, com 87 voos extras. Os três aeroportos da ASP no interior (Rio Preto, Presidente Prudente e Araçatuba) devem receber juntos cerca de 62 mil passageiros nas festas. As informações são da Gazeta de Rio Preto."
+      ],
+      "fonte": "Gazeta de Rio Preto",
+      "link": "https://www.gazetaderiopreto.com.br/aeroporto-de-rio-preto-espera-42-mil-passageiros-no-fim-de-ano/",
+      "imagem": "https://riopretoinforma.github.io/midia/feed/2026-12-15/feed-aeroporto-42-mil-fim-de-ano.jpg",
+      "foto": "https://riopretoinforma.github.io/midia/fotos/2026-12-15/aeroporto-rio-preto-terminal-governosp.jpg",
+      "credito_foto": "Terminal do Aeroporto de Rio Preto. Governo do Estado de São Paulo, CC BY 2.0"
+    },
+    {
+      "id": "2026-12-15-acordo-rio-preto-descontos-dividas",
+      "data": "2026-12-15",
+      "editoria": "SERVIÇO",
+      "destaque": false,
+      "titulo": "Acordo Rio Preto: Prefeitura dá até 95% de desconto em juros e multas para quitar dívidas",
+      "resumo": "Adesão vai até 15 de janeiro de 2027 e vale para débitos de até R$ 30 mil inscritos na dívida ativa até 31 de agosto de 2024.",
+      "texto": [
+        "A Prefeitura de Rio Preto lançou o programa Acordo Rio Preto, que permite renegociar dívidas com o município com desconto de até 95% em juros e multas e abatimento de até 35% no valor original. As adesões começaram nesta terça-feira (15) e vão até 15 de janeiro de 2027.",
+        "O programa, da Procuradoria-Geral do Município, alcança 305.880 débitos em 67.145 cadastros, que somavam R$ 384,4 milhões em 31 de agosto. A maior parte é de IPTU e ISS, segundo o procurador-geral Luís Roberto Thiesi.",
+        "Podem entrar dívidas inscritas na dívida ativa até 31 de agosto de 2024, desde que o total por cadastro não passe de R$ 30 mil. Estão incluídos impostos, taxas e outras receitas previstas no edital, mesmo as que já são cobradas na Justiça. A Prefeitura diz que o objetivo é dar saída a quem acumula pendências antigas e reduzir as execuções fiscais. As informações são da Gazeta de Rio Preto."
+      ],
+      "fonte": "Gazeta de Rio Preto",
+      "link": "https://www.gazetaderiopreto.com.br/prefeitura-oferece-descontos-de-ate-95-para-contribuintes-renegociarem-dividas/",
+      "imagem": "https://riopretoinforma.github.io/midia/stories/2026-12-15/story-acordo-rio-preto-descontos.jpg",
+      "foto": "https://riopretoinforma.github.io/midia/fotos/2026-12-15/calculadora-acordo-unsplash.jpg",
+      "credito_foto": "Imagem ilustrativa. Recha Oktaviani/Unsplash"
+    },
+    {
       "id": "2026-12-15-pacote-servidores-camara-urgencia",
       "data": "2026-12-15",
       "editoria": "COBRANÇA",

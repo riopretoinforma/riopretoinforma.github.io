@@ -1,6 +1,41 @@
 {
   "noticias": [
     {
+      "id": "2026-12-15-mirassol-gabriel-leal-badminton",
+      "data": "2026-12-15",
+      "editoria": "MIRASSOL",
+      "destaque": false,
+      "titulo": "Mirassolense Gabriel Leal Santos é campeão sul-americano e eleito melhor atleta Sub-11 do Brasil no badminton",
+      "resumo": "Jovem atleta de Mirassol defendeu a seleção brasileira no Sul-Americano, em Assunção, e foi escolhido o melhor do ano na categoria pela Confederação Brasileira de Badminton.",
+      "texto": [
+        "O mirassolense Gabriel Leal Santos fechou 2026 com dois feitos no badminton. Ele foi eleito pela Confederação Brasileira de Badminton (CBBd) o melhor atleta da categoria Sub-11 do ano e ganhou o título do Campeonato Sul-Americano, disputado de 6 a 12 de dezembro em Assunção, no Paraguai.",
+        "Gabriel foi convocado para a seleção brasileira e vestiu a camisa do Brasil na competição, que reuniu atletas de vários países do continente.",
+        "O atleta tem apoio da Prefeitura de Mirassol, por meio da Secretaria de Esportes e Lazer, que divulgou as conquistas."
+      ],
+      "fonte": "Prefeitura de Mirassol",
+      "link": "https://www.mirassol.sp.gov.br/portal/noticias/0/3/9323/mirassolense-gabriel-leal-santos-e-eleito-melhor-atleta-sub-11-do-brasil-e-conquista-titulo-sul-americano-de-badminton",
+      "imagem": "https://riopretoinforma.github.io/midia/feed/2026-12-15/feed-mirassol-badminton-gabriel-leal.jpg",
+      "foto": "https://riopretoinforma.github.io/midia/fotos/2026-12-15/peteca-rede-badminton-unsplash.jpg",
+      "credito_foto": "Imagem ilustrativa. stero/Unsplash"
+    },
+    {
+      "id": "2026-12-15-mirassol-concerto-natal-matriz",
+      "data": "2026-12-15",
+      "editoria": "MIRASSOL",
+      "destaque": false,
+      "titulo": "Concerto de Natal emociona público na Igreja Matriz São Pedro, em Mirassol",
+      "resumo": "Tenor, flautista e pianista se apresentaram no domingo (13), dentro da programação de Natal da cidade.",
+      "texto": [
+        "A Igreja Matriz São Pedro, em Mirassol, recebeu no domingo (13) o Concerto de Natal promovido pela Prefeitura, por meio da Secretaria de Cultura e Turismo. Dezenas de pessoas acompanharam a apresentação.",
+        "Subiram ao palco o tenor Gilberto Chaves, o flautista Felipe Moreira e o pianista Juliano Piloni, com repertório preparado para a data. O concerto teve apoio da Paróquia São Pedro Apóstolo e faz parte da programação de Natal do município."
+      ],
+      "fonte": "Prefeitura de Mirassol",
+      "link": "https://www.mirassol.sp.gov.br/portal/noticias/0/3/9325/concerto-de-natal-emociona-publico-na-igreja-matriz-de-mirassol",
+      "imagem": "https://riopretoinforma.github.io/midia/stories/2026-12-15/story-mirassol-concerto-natal-matriz.jpg",
+      "foto": "https://riopretoinforma.github.io/midia/fotos/2026-12-15/matriz-sao-pedro-mirassol-creedence.jpg",
+      "credito_foto": "Igreja Matriz São Pedro, em Mirassol. Creedence/Wikimedia Commons, CC0"
+    },
+    {
       "id": "2026-12-15-aeroporto-42-mil-passageiros-festas",
       "data": "2026-12-15",
       "editoria": "SERVIÇO",

@@ -1,6 +1,44 @@
 {
   "noticias": [
     {
+      "id": "2026-12-16-mirassol-onibus-mais-horarios-sabado",
+      "data": "2026-12-16",
+      "editoria": "MIRASSOL",
+      "destaque": false,
+      "titulo": "Ônibus de Mirassol ganham mais horários aos sábados; veja a tabela por linha",
+      "resumo": "Nova programação vale de segunda a sábado a partir desta semana, com saídas do Terminal Rodoviário/Ferroviário.",
+      "texto": [
+        "A Prefeitura de Mirassol ampliou os horários do transporte coletivo urbano aos sábados, a partir desta semana. A nova tabela vale de segunda a sábado e foi definida pela Secretaria de Trânsito e Segurança Pública. Todas as linhas saem do Terminal Rodoviário/Ferroviário, menos a de Ruilândia das 6h, que começa no distrito.",
+        "Parque das Flores/Cohab II: 6h45, 7h, 8h, 9h05, 10h10, 13h, 14h05, 15h10, 16h15, 18h15, 18h45 e 19h25.",
+        "Tarraf/São Bernardo: 6h, 7h05, 8h10, 9h20, 10h20, 11h30, 13h10, 14h20, 15h20, 16h20, 17h25, 18h20 e 19h20.",
+        "Vale do Sol/São José: 6h, 7h10, 9h15, 11h10, 14h20, 16h30, 17h20 e 19h30. Beija-Flor/Aeroporto: 6h, 8h10, 12h10, 13h20, 16h20 e 18h30.",
+        "Mais Park/Ipês/Gerotto/Laguna: 6h, 7h, 8h10, 9h10, 10h30, 11h40, 13h10, 14h20, 15h30, 17h30, 18h20 e 19h30. Ruilândia e Parque das Flores: 6h, 11h20 e 17h20."
+      ],
+      "fonte": "Prefeitura de Mirassol",
+      "link": "https://www.mirassol.sp.gov.br/portal/noticias/0/3/9326/transporte-coletivo-de-mirassol-tera-ampliacao-dos-horarios-aos-sabados/",
+      "imagem": "https://riopretoinforma.github.io/midia/feed/2026-12-16/feed-mirassol-onibus-sabado.jpg",
+      "foto": "https://riopretoinforma.github.io/midia/fotos/2026-12-16/mirassol-onibus-terminal-prefeitura.jpg",
+      "credito_foto": "Ônibus do transporte coletivo no terminal de Mirassol. Foto: Prefeitura de Mirassol"
+    },
+    {
+      "id": "2026-12-16-mirassol-praca-santa-rita-reforma-vagas",
+      "data": "2026-12-16",
+      "editoria": "MIRASSOL",
+      "destaque": false,
+      "titulo": "Praça do loteamento Santa Rita, em Mirassol, passa por reforma e ganha 10 vagas de estacionamento",
+      "resumo": "Obra inclui piso, pintura, paisagismo e novo acesso à academia e ao parquinho; previsão é terminar até março.",
+      "texto": [
+        "A praça do loteamento Santa Rita, em Mirassol, entre as ruas Philadelpho Silva Pinto, Paulo de Faria e Ruilândia, está sendo reformada. Segundo a Prefeitura, a obra inclui troca do piso, pintura, paisagismo, adequação da calçada e um novo acesso à academia ao ar livre e ao parque infantil.",
+        "Na tarde desta quarta-feira (16) começou a construção de 10 vagas de estacionamento perto do comércio do bairro, um pedido dos comerciantes da região. O vice-prefeito Beto Feres e a secretária de Infraestrutura, Roberta Babuya Ruiz Zanardi, acompanharam os trabalhos.",
+        "A previsão é concluir a reforma até março. A Prefeitura também anunciou que a iluminação da praça será toda modernizada, sem informar data."
+      ],
+      "fonte": "Prefeitura de Mirassol",
+      "link": "https://www.mirassol.sp.gov.br/portal/noticias/0/3/9328/",
+      "imagem": "https://riopretoinforma.github.io/midia/stories/2026-12-16/story-mirassol-praca-santa-rita.jpg",
+      "foto": "https://riopretoinforma.github.io/midia/fotos/2026-12-16/mirassol-praca-santa-rita-obras-prefeitura.jpg",
+      "credito_foto": "Obras na praça do Santa Rita. Foto: Prefeitura de Mirassol"
+    },
+    {
       "id": "2026-12-16-justica-nega-liminar-votacao-pacote-servidores",
       "data": "2026-12-16",
       "editoria": "COBRANÇA",

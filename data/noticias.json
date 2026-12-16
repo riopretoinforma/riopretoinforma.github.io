@@ -1,6 +1,45 @@
 {
   "noticias": [
     {
+      "id": "2026-12-16-justica-nega-liminar-votacao-pacote-servidores",
+      "data": "2026-12-16",
+      "editoria": "COBRANÇA",
+      "destaque": true,
+      "titulo": "Justiça nega pedido para adiar votação do pacote de R$ 42 milhões para servidores",
+      "resumo": "Juiz manteve as sessões extras desta quarta. Alexandre Montenegro (PL) vai recorrer ao Tribunal de Justiça e diz que pareceres e estudos de impacto não foram entregues aos vereadores.",
+      "texto": [
+        "O juiz Cristiano Mikhail, da 2ª Vara da Fazenda de Rio Preto, negou o pedido de liminar do vereador Alexandre Montenegro (PL) para suspender as sessões extras da Câmara desta quarta-feira (16), segundo o Diário da Região. As sessões foram marcadas pelo presidente da Casa, Luciano Julião (PL), para votar os oito projetos do prefeito Fábio Candido (PL) que mudam salários, cargos e carreiras de servidores, com impacto de R$ 42 milhões em 2028.",
+        "Na ação, Montenegro apontou que os vereadores não receberam os pareceres da Comissão de Justiça e Redação, as manifestações jurídicas e os estudos de impacto, e questionou a convocação das sessões. Os projetos foram protocolados na terça (15).",
+        "Para o juiz, os problemas apontados dizem respeito à interpretação do regimento interno da Câmara, assunto em que o Judiciário não deve interferir, segundo entendimento do Supremo Tribunal Federal. Ele também escreveu que não há informações detalhadas sobre a instrução dos projetos e que não viu risco de dano irreparável. A Câmara tem 10 dias para se manifestar no processo.",
+        "Montenegro disse que vai recorrer ao Tribunal de Justiça com pedido urgente. Em nota, afirmou que não quer anular nem barrar os projetos, e sim garantir que os documentos cheguem aos vereadores antes do voto.",
+        "Continua sem resposta pública a pergunta central: por que a Prefeitura mandou o pacote em regime de urgência a duas semanas do recesso, sem que os vereadores tivessem os estudos de impacto em mãos. O Rio Preto Informa acompanha o resultado da votação."
+      ],
+      "fonte": "Diário da Região",
+      "link": "https://www.diariodaregiao.com.br/m/justica-nega-liminar-e-mantem-sessao-extra-da-camara-para-votar-minirreforma-administrativa.1796265041091",
+      "imagem": "https://riopretoinforma.github.io/midia/feed/2026-12-16/feed-justica-nega-liminar-pacote-servidores.jpg",
+      "foto": "https://riopretoinforma.github.io/midia/fotos/2026-12-16/forum-rio-preto-fiscaldeposturas.jpg",
+      "credito_foto": "Fórum de São José do Rio Preto. Fiscal de Posturas/Wikimedia Commons, CC BY 3.0"
+    },
+    {
+      "id": "2026-12-16-hospital-de-base-mil-transplantes-figado",
+      "data": "2026-12-16",
+      "editoria": "SAÚDE",
+      "destaque": false,
+      "titulo": "Hospital de Base de Rio Preto chega a mil transplantes de fígado, todos pelo SUS",
+      "resumo": "Serviço começou em 1998 e atende pacientes do Brasil todo. Cerca de 60 pessoas estão na fila; obesidade já responde por metade dos casos.",
+      "texto": [
+        "O Hospital de Base de Rio Preto chegou à marca de mil transplantes de fígado, segundo o Diário da Região. O serviço começou em 1998, é totalmente custeado pelo SUS e recebe pacientes de todo o país. Hoje, cerca de 60 pessoas aguardam na fila.",
+        "Segundo o responsável pelo serviço, o médico Renato Silva, as principais causas que levam ao transplante são a cirrose provocada pelo álcool e a inflamação do fígado causada pela obesidade. Os casos ligados ao sobrepeso já chegam a 50%; nos primeiros anos do serviço eram no máximo 15%.",
+        "O maior avanço recente foi o Centro de Manutenção de Órgãos do HB, que usa uma máquina de perfusão hepática capaz de recuperar órgãos que seriam descartados. Desde abril, 15 fígados foram tratados e transplantados. A máquina é alugada; comprar uma custaria cerca de 80 mil dólares.",
+        "A posição na fila depende da gravidade de cada paciente e é definida pelo Ministério da Saúde a partir dos exames enviados pela equipe do hospital. O coordenador da Organização de Procura de Órgãos do HB, João Fernando Picollo de Oliveira, lembra que nenhum transplante de doador falecido acontece sem a autorização da família."
+      ],
+      "fonte": "Diário da Região",
+      "link": "https://www.diariodaregiao.com.br/m/hospital-de-base-de-rio-preto-chega-a-marca-de-mil-transplantes-de-figado.1796265041063",
+      "imagem": "https://riopretoinforma.github.io/midia/stories/2026-12-16/story-hb-mil-transplantes-figado.jpg",
+      "foto": "https://riopretoinforma.github.io/midia/fotos/2026-12-16/cirurgia-equipe-husien-bisky-unsplash.jpg",
+      "credito_foto": "Imagem ilustrativa. Husien Bisky/Unsplash"
+    },
+    {
       "id": "2026-12-16-bady-bassitt-recesso-servicos-fim-de-ano",
       "data": "2026-12-16",
       "editoria": "BADY BASSITT",

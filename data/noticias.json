@@ -1,6 +1,45 @@
 {
   "noticias": [
     {
+      "id": "2026-12-16-bady-bassitt-recesso-servicos-fim-de-ano",
+      "data": "2026-12-16",
+      "editoria": "BADY BASSITT",
+      "destaque": false,
+      "titulo": "Bady Bassitt divulga como funcionam os serviços no recesso de fim de ano; Pronto Atendimento segue 24 horas",
+      "resumo": "Recesso vai de 21 de dezembro a 3 de janeiro. Parte das secretarias só volta a atender em 18 de janeiro; aulas de 2027 começam em 1º de fevereiro.",
+      "texto": [
+        "A Prefeitura de Bady Bassitt divulgou nesta quarta-feira (16) como vão funcionar os serviços municipais durante o recesso de fim de ano, de 21 de dezembro de 2026 a 3 de janeiro de 2027. A volta do atendimento ao público muda de setor para setor.",
+        "Na saúde, o Pronto Atendimento Alcimino Assis Lourenço funciona 24 horas todos os dias, e a farmácia do PA atende diariamente das 7h às 19h. As ESFs Ana Maria, Pinto Brandão e Palmeiras, o Núcleo de Atendimento Neurodivergente e o Centro de Reabilitação abrem das 7h às 18h nos dias 21, 22, 28 e 29 de dezembro. O Ambulatório de Especialidades atende das 7h às 17h em 21, 22 e 23 de dezembro. O atendimento normal volta em 4 de janeiro.",
+        "Assistência Social (CRAS, CREAS, CCI e CadÚnico), Fundo Social, Meio Ambiente e Urbanismo e Indústria e Comércio voltam a atender em 4 de janeiro. Já Governo, Administração e Finanças (incluindo Lançadoria), o atendimento administrativo de Obras, Cultura (incluindo a Biblioteca Monteiro Lobato) e Segurança, Trânsito e Defesa Civil só reabrem ao público em 18 de janeiro.",
+        "O recesso escolar começa em 21 de dezembro. A Secretaria de Educação volta a atender em 4 de janeiro, as secretarias das escolas em 19 de janeiro, e as aulas de 2027 estão previstas para 1º de fevereiro.",
+        "O Parque Ecológico abre das 14h às 20h em 23, 24, 26, 30 e 31 de dezembro e 2 de janeiro; das 10h às 20h em 27 de dezembro e 3 de janeiro; e fecha nos dias 25 de dezembro e 1º de janeiro. O atendimento veterinário funciona das 7h às 13h em 21, 22, 23, 28, 29 e 30 de dezembro."
+      ],
+      "fonte": "Prefeitura de Bady Bassitt",
+      "link": "https://www.badybassitt.sp.gov.br/portal/noticias/0/3/1416/prefeitura-de-bady-bassitt-divulga-funcionamento-dos-servicos-municipais-durante-o-recesso-de-fim-de-ano/",
+      "imagem": "https://riopretoinforma.github.io/midia/feed/2026-12-16/feed-bady-recesso-servicos.jpg",
+      "foto": "https://riopretoinforma.github.io/midia/fotos/2026-12-16/bady-bassitt-portal-entrada-prefeitura.jpg",
+      "credito_foto": "Portal de entrada de Bady Bassitt. Foto: Prefeitura de Bady Bassitt"
+    },
+    {
+      "id": "2026-12-16-famerp-conceito-maximo-enamed",
+      "data": "2026-12-16",
+      "editoria": "EDUCAÇÃO",
+      "destaque": false,
+      "titulo": "Famerp tira nota máxima no exame nacional de Medicina pelo 2º ano seguido; Faceres sobe para 4",
+      "resumo": "Unilago ficou com conceito 1. Cursos com notas 1 e 2 entram em supervisão do MEC e podem perder vagas.",
+      "texto": [
+        "A Faculdade de Medicina de São José do Rio Preto (Famerp) obteve pelo segundo ano seguido o conceito 5, o máximo, no Exame Nacional de Avaliação da Formação Médica (Enamed), segundo o Diário da Região. Para ter nota 5, ao menos 90% dos formandos precisam atingir 60 pontos ou mais na prova.",
+        "Também de Rio Preto, a Faceres melhorou: passou do conceito 3, em 2025, para o 4. Já a Faculdade de Medicina Unilago manteve o conceito 1, quando menos de 40% dos estudantes alcançam o nível de proficiência.",
+        "Na região, a Facisb, de Barretos, repetiu o conceito 5; o Centro Universitário Padre Albino, de Catanduva, caiu de 5 para 4; a Unifunec, de Santa Fé do Sul, ficou com 2; e a Universidade Brasil, de Fernandópolis, subiu de 1 para 2.",
+        "Cursos com conceitos 1 e 2 passam por supervisão do Ministério da Educação, que pode reduzir vagas, suspender vestibulares e bloquear vagas no Fies e no Prouni. O Enamed é aplicado pelo Inep com a Ebserh e passa a ser semestral a partir de 2027."
+      ],
+      "fonte": "Diário da Região",
+      "link": "https://www.diariodaregiao.com.br/m/famerp-mantem-conceito-maximo-no-enamed-2026.1796265041092",
+      "imagem": "https://riopretoinforma.github.io/midia/stories/2026-12-16/story-famerp-enamed-nota-maxima.jpg",
+      "foto": "https://riopretoinforma.github.io/midia/fotos/2026-12-15/formandos-joshua-hoehne-unsplash.jpg",
+      "credito_foto": "Imagem ilustrativa. Joshua Hoehne/Unsplash"
+    },
+    {
       "id": "2026-12-16-pacote-servidores-impacto-42-milhoes",
       "data": "2026-12-16",
       "editoria": "COBRANÇA",

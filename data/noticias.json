@@ -1,6 +1,44 @@
 {
   "noticias": [
     {
+      "id": "2026-12-16-pacote-servidores-impacto-42-milhoes",
+      "data": "2026-12-16",
+      "editoria": "COBRANÇA",
+      "destaque": true,
+      "titulo": "Pacote de Candido para servidores custa R$ 42,2 milhões em 2028 e vai a voto nesta quarta",
+      "resumo": "Maior parte do gasto cai em 2028, ano da eleição municipal. Vereador pediu na Justiça a suspensão da votação; sindicato dos servidores apoia os projetos.",
+      "texto": [
+        "A Câmara de Rio Preto vota nesta quarta-feira (16), em duas sessões extras a partir das 13h, os oito projetos de lei complementar do prefeito Fábio Candido (PL) que mexem em salários, gratificações, carreiras e jornada de servidores. Segundo o Diário da Região, o impacto nas contas chega a R$ 42,2 milhões em 2028, ano da próxima eleição municipal. Parte das medidas só entra em vigor em 2028.",
+        "O projeto mais caro (PLC 43) muda as regras de 37 auditores fiscais, 31 procuradores e 202 guardas municipais, podendo incluir mais 143 guardas ainda a nomear. Custa R$ 2 milhões neste ano e R$ 28,9 milhões em 2028. Os outros criam 11 cargos, um plano de carreira para engenheiros e arquitetos (R$ 6,5 milhões em 2028), novas regras de progressão para professores e especialistas (R$ 3,6 milhões em 2028), mudanças na Riopretoprev, ampliação da licença-paternidade e jornada de 30 horas para 61 psicólogos.",
+        "A Prefeitura diz que os projetos atendem diretamente 450 profissionais e podem chegar a 593 servidores com a ampliação da Guarda. A presidente do Sindicato dos Servidores, Sanny Lima Braga, disse ao Diário que as propostas corrigem distorções e têm o apoio da entidade.",
+        "A pressa é o ponto de crítica. Os textos chegaram na manhã de terça (15) em regime de urgência. Odélio Chaves (Podemos), Alexandre Montenegro (PL), João Paulo Rillo (PT), Pedro Roberto (Republicanos) e Renato Pupo (Avante) pediram mais prazo; Rillo propôs adiar para quinta e a proposta não foi aceita. Montenegro entrou na Justiça com pedido de liminar para suspender a votação, alegando falta de parecer jurídico e da Comissão de Justiça e Redação. Anderson Branco (PP), da base, defendeu votar já: projetos de urgência têm prioridade.",
+        "A Prefeitura não explicou publicamente por que os projetos foram enviados com urgência a duas semanas do recesso, nem por que a maior parte do custo foi deixada para 2028. O Rio Preto Informa acompanha a votação."
+      ],
+      "fonte": "Diário da Região",
+      "link": "https://www.diariodaregiao.com.br/m/camara-vota-minirreforma-com-impacto-de-r-42-mi.1796265041080",
+      "imagem": "https://riopretoinforma.github.io/midia/feed/2026-12-16/feed-pacote-servidores-42-milhoes.jpg",
+      "foto": "https://riopretoinforma.github.io/midia/fotos/2026-12-16/candido-tribuna-camara-prefeitura.jpg",
+      "credito_foto": "Fábio Candido na tribuna da Câmara, em 2025. Prefeitura de Rio Preto, CC BY 2.0"
+    },
+    {
+      "id": "2026-12-16-loa-2027-aprovada-emendas-barradas",
+      "data": "2026-12-16",
+      "editoria": "COBRANÇA",
+      "destaque": false,
+      "titulo": "Câmara aprova orçamento de R$ 4,3 bilhões para 2027 e barra 11 emendas que mudavam o projeto",
+      "resumo": "Ficaram de fora propostas de ar-condicionado nas escolas, 1% do orçamento para a Cultura, tarifa zero no transporte e arborização.",
+      "texto": [
+        "Depois de cerca de cinco horas de sessão, a Câmara de Rio Preto aprovou na terça-feira (15) a Lei Orçamentária Anual (LOA) de 2027, enviada pelo prefeito Fábio Candido (PL), com receitas e despesas de R$ 4,3 bilhões. O projeto segue para sanção.",
+        "Foram rejeitadas 11 emendas que alteravam a proposta original: três de Renato Pupo (Avante), três de Pedro Roberto (Republicanos) e cinco de João Paulo Rillo (PT). Entre elas, as que previam investimentos em arborização, corredores ecológicos e recuperação de nascentes, ar-condicionado nas escolas, 1% do orçamento para a Cultura e tarifa zero no transporte coletivo.",
+        "O presidente da Câmara, Luciano Julião (PL), pôs em votação em bloco 444 emendas impositivas; 114 emendas foram retiradas. As informações são do Diário da Região."
+      ],
+      "fonte": "Diário da Região",
+      "link": "https://www.diariodaregiao.com.br/m/camara-vota-minirreforma-com-impacto-de-r-42-mi.1796265041080",
+      "imagem": "https://riopretoinforma.github.io/midia/stories/2026-12-16/story-loa-2027-aprovada-emendas-barradas.jpg",
+      "foto": "https://riopretoinforma.github.io/midia/fotos/2026-12-16/camara-fachada-jesiel.jpg",
+      "credito_foto": "Fachada da Câmara de Rio Preto. Jesiel/Wikimedia Commons, CC BY-SA 4.0"
+    },
+    {
       "id": "2026-12-16-trenzinho-gratis-mercadao-centro-historico",
       "data": "2026-12-16",
       "editoria": "LAZER",

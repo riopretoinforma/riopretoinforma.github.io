@@ -1,6 +1,42 @@
 {
   "noticias": [
     {
+      "id": "2026-12-16-trenzinho-gratis-mercadao-centro-historico",
+      "data": "2026-12-16",
+      "editoria": "LAZER",
+      "destaque": false,
+      "titulo": "Passeio grátis de trenzinho pelo centro histórico sai do Mercadão no fim de semana",
+      "resumo": "Projeto Arte pela Cidade leva moradores e visitantes a pontos históricos de Rio Preto no sábado (19) e no domingo (20), das 11h às 13h.",
+      "texto": [
+        "O Mercado Municipal de Rio Preto é o ponto de embarque de passeios gratuitos de trenzinho pelo centro histórico no sábado (19) e no domingo (20), das 11h às 13h. A atividade faz parte do Festival Multicultural Arte pela Cidade, promovido pela Associação Comercial e Empresarial de Rio Preto (Acirp) com recursos da Lei Rouanet.",
+        "Com um guia, o trajeto passa pela Estação Ferroviária, pela Estação Rodoviária, pela Praça Dom José Marcondes, pelo prédio dos Correios, pelo Mercado Municipal, pela sede da Acirp, pelo Praça Shopping e pela Catedral. Cada volta dura cerca de 20 minutos.",
+        "O passeio é aberto a todas as idades. O embarque é no Mercadão, na Rua Antonio de Godoy, 3048, no Centro. As informações são da Prefeitura de Rio Preto."
+      ],
+      "fonte": "Prefeitura de Rio Preto",
+      "link": "https://www.riopreto.sp.gov.br/noticias/mercadao-recebe-projeto-arte-pela-cidade",
+      "imagem": "https://riopretoinforma.github.io/midia/feed/2026-12-16/feed-trenzinho-gratis-mercadao.jpg",
+      "foto": "https://riopretoinforma.github.io/midia/fotos/2026-12-16/mercado-municipal-jesielternero.jpg",
+      "credito_foto": "Região do Mercado Municipal de Rio Preto. Jesiel Ternero/Wikimedia Commons, CC BY-SA 3.0"
+    },
+    {
+      "id": "2026-12-16-jomi-volei-ouro-rio-preto",
+      "data": "2026-12-16",
+      "editoria": "ESPORTE",
+      "destaque": false,
+      "titulo": "Rio Preto é ouro no vôlei adaptado 70+ e no tênis de duplas dos Jogos da Melhor Idade",
+      "resumo": "Na final estadual do 28º JOMI, em Tupã, a cidade soma dois títulos, um vice e um bronze; vôlei feminino 60+ joga a final nesta quarta.",
+      "texto": [
+        "O time masculino de vôlei adaptado de Rio Preto na Categoria B (70 anos ou mais) ganhou o título estadual dos 28º Jogos da Melhor Idade (JOMI) nesta terça-feira (15), em Tupã, ao vencer São José dos Campos por 2 sets a 1.",
+        "O tênis feminino de duplas também foi campeão, na Categoria A (60 a 69 anos), com vitória de 8 a 1 sobre Lins. Na Categoria B, a dupla rio-pretense ficou com o vice. O xadrez feminino terminou em terceiro lugar.",
+        "Nesta quarta (16), o vôlei adaptado feminino da Categoria A disputa a final estadual contra Praia Grande, e o masculino da Categoria A joga pelo terceiro lugar contra Pindamonhangaba. A delegação tem 48 integrantes. As informações são da Prefeitura de Rio Preto."
+      ],
+      "fonte": "Prefeitura de Rio Preto",
+      "link": "https://www.riopreto.sp.gov.br/noticias/rio-preto-conquista-ouro-no-volei-e-soma-outros-podios-no-jomi-2026",
+      "imagem": "https://riopretoinforma.github.io/midia/stories/2026-12-16/story-jomi-volei-ouro-rio-preto.jpg",
+      "foto": "https://riopretoinforma.github.io/midia/fotos/2026-12-16/bola-volei-quadra-unsplash.jpg",
+      "credito_foto": "Imagem ilustrativa. Unsplash"
+    },
+    {
       "id": "2026-12-15-mirassol-gabriel-leal-badminton",
       "data": "2026-12-15",
       "editoria": "MIRASSOL",

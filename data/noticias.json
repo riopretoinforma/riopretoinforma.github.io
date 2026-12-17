@@ -1,6 +1,42 @@
 {
   "noticias": [
     {
+      "id": "2026-12-17-mec-corta-metade-vagas-medicina-unilago",
+      "data": "2026-12-17",
+      "editoria": "EDUCAÇÃO",
+      "destaque": true,
+      "titulo": "MEC corta pela metade as vagas de Medicina da Unilago após nota 1 no Enamed",
+      "resumo": "Portaria publicada nesta quarta (17) no Diário Oficial da União também suspende novos contratos do Fies; quem já tem o financiamento não é afetado.",
+      "texto": [
+        "O Ministério da Educação (MEC) reduziu pela metade as vagas anuais do curso de Medicina da Unilago, em Rio Preto. A medida está em portaria publicada nesta quarta-feira (17) no Diário Oficial da União, depois que o curso tirou conceito 1 no Enamed, o exame nacional que avalia a formação dos estudantes de Medicina.",
+        "Segundo o Diário da Região, só 37,6% dos formandos do curso foram considerados proficientes na avaliação.",
+        "Além do corte de 50% nas vagas, ficam suspensos os novos contratos do Fies (os estudantes que já têm o financiamento não são afetados) e o bônus regulatório ligado ao Prouni. A instituição também não pode pedir aumento de vagas e entra em um ciclo de supervisão do MEC de 2026 a 2028.",
+        "A Unilago tem 30 dias para apresentar um plano de melhoria ou recorrer da decisão. Procurada pelo Diário da Região, a instituição ainda não havia respondido até a publicação da reportagem."
+      ],
+      "fonte": "Diário da Região / Diário Oficial da União",
+      "link": "https://www.diariodaregiao.com.br/m/mec-corta-pela-metade-vagas-de-medicina-da-unilago-apos-desempenho-insatisfatorio-em-avaliacao.1796265041156",
+      "imagem": "https://riopretoinforma.github.io/midia/feed/2026-12-17/feed-unilago-medicina-mec-vagas.jpg",
+      "foto": "https://riopretoinforma.github.io/midia/fotos/2026-12-17/modelo-coracao-anatomia-jesse-orrico-unsplash.jpg",
+      "credito_foto": "Imagem ilustrativa: Jesse Orrico/Unsplash"
+    },
+    {
+      "id": "2026-12-17-creches-atendem-2-3-mil-criancas-ferias",
+      "data": "2026-12-17",
+      "editoria": "EDUCAÇÃO",
+      "destaque": false,
+      "titulo": "Creches de Rio Preto atendem 2,3 mil crianças de 0 a 3 anos nas férias",
+      "resumo": "Atendimento vai de 11 a 29 de janeiro, em 23 escolas polo, das 7h às 17h.",
+      "texto": [
+        "A Secretaria Municipal de Educação de Rio Preto vai atender cerca de 2,3 mil crianças de 0 a 3 anos durante as férias, de 11 a 29 de janeiro de 2027. O atendimento será em 23 escolas polo, das 7h às 17h, com cerca de 8 mil refeições por dia.",
+        "Podem participar as crianças matriculadas em período integral em 2026 cujas famílias fizeram a inscrição. Casos de última hora serão avaliados pela Secretaria, segundo a secretária de Educação, Rosicler Quartieri."
+      ],
+      "fonte": "Prefeitura de Rio Preto",
+      "link": "https://www.riopreto.sp.gov.br/noticias/educacao-vai-atender-2-3-mil-criancas-de-0-a-3-anos-nas-ferias",
+      "imagem": "https://riopretoinforma.github.io/midia/stories/2026-12-17/story-educacao-ferias-creches.jpg",
+      "foto": "https://riopretoinforma.github.io/midia/fotos/2026-12-17/criancas-escola-municipal-prefeitura.jpg",
+      "credito_foto": "Prefeitura de Rio Preto"
+    },
+    {
       "id": "2026-12-17-coleta-lixo-natal-ano-novo",
       "data": "2026-12-17",
       "editoria": "SERVIÇO",

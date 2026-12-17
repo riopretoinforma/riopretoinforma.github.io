@@ -1,6 +1,42 @@
 {
   "noticias": [
     {
+      "id": "2026-12-17-coleta-lixo-natal-ano-novo",
+      "data": "2026-12-17",
+      "editoria": "SERVIÇO",
+      "destaque": false,
+      "titulo": "Sem coleta de lixo no Natal e no Ano Novo em Rio Preto; veja os dias",
+      "resumo": "SeMAE não recolhe o lixo doméstico em 25 de dezembro e 1º de janeiro. Nos dias 24, 26 e 31 de dezembro e 2 de janeiro, a coleta é normal.",
+      "texto": [
+        "O SeMAE informou que não haverá coleta de lixo doméstico em Rio Preto na sexta-feira, 25 de dezembro (Natal), nem na sexta-feira, 1º de janeiro de 2027 (Ano Novo).",
+        "Nos dias 24, 26 e 31 de dezembro e 2 de janeiro, a coleta segue normal, nos dias e horários de cada bairro.",
+        "A orientação é não deixar o lixo na calçada nos dias sem coleta, para evitar sujeira e bichos nas ruas durante as festas."
+      ],
+      "fonte": "Prefeitura de Rio Preto (SeMAE)",
+      "link": "https://www.riopreto.sp.gov.br/noticias/se-mae-informa-alteracoes-na-coleta-domiciliar-neste-fim-de-ano",
+      "imagem": "https://riopretoinforma.github.io/midia/feed/2026-12-17/feed-coleta-lixo-natal-ano-novo.jpg",
+      "foto": "https://riopretoinforma.github.io/midia/fotos/2026-12-17/coleta-lixo-semae-prefeitura.jpg",
+      "credito_foto": "Coleta de lixo doméstico. Foto: Prefeitura de Rio Preto"
+    },
+    {
+      "id": "2026-12-17-estrada-alberto-barison-duplicacao-contrato",
+      "data": "2026-12-17",
+      "editoria": "CIDADE",
+      "destaque": false,
+      "titulo": "Prefeitura assina contrato de R$ 3,24 milhões para duplicar a Estrada Alberto Barison, na zona sul",
+      "resumo": "Obra no Jardim Paulistano tem prazo de 225 dias e vai asfaltar o trecho de terra entre a Avenida JK e a Rua João Manoel Pereira Filho.",
+      "texto": [
+        "A Prefeitura de Rio Preto assinou o contrato para duplicar a Estrada Alberto Barison, no Jardim Paulistano, ligação da Avenida JK com os condomínios da região, o Shopping Iguatemi e o Complexo Carareto. A obra custa R$ 3.240.081,61, ficou com a Constroeste Construtora, vencedora do pregão eletrônico 276/2026, e o contrato vale por 225 dias.",
+        "O trecho, entre a Avenida Presidente Juscelino Kubitschek e a Rua João Manoel Pereira Filho, hoje é de pista simples e terra, o que causa erosão, buracos e enxurrada de barro nos bairros vizinhos quando chove. O projeto prevê asfalto, drenagem com bocas de lobo, calçadas acessíveis e sinalização, além do recapeamento de partes das ruas Geni Zafalon Vicentim, Janete Zerati Galeazi, João Romualdo de Freitas e João Manoel Pereira Filho.",
+        "O valor ficou abaixo dos R$ 3,6 milhões estimados no programa ObrAí, anunciado em 9 de dezembro. A obra tem recursos do Governo do Estado e da Secretaria Municipal de Obras. A Prefeitura não informou a data de início."
+      ],
+      "fonte": "Prefeitura de Rio Preto",
+      "link": "https://www.riopreto.sp.gov.br/noticias/obr-ai-duplicacao-da-estrada-alberto-barison-tem-contrato-assinado",
+      "imagem": "https://riopretoinforma.github.io/midia/stories/2026-12-17/story-estrada-alberto-barison.jpg",
+      "foto": "https://riopretoinforma.github.io/midia/fotos/2026-12-17/pavimentacao-estrada-brian-tromp-unsplash.jpg",
+      "credito_foto": "Imagem ilustrativa. Foto: Brian J. Tromp/Unsplash"
+    },
+    {
       "id": "2026-12-17-escala-5x2-vagas-supermercados-regiao",
       "data": "2026-12-17",
       "editoria": "ECONOMIA",

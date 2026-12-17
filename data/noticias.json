@@ -1,6 +1,43 @@
 {
   "noticias": [
     {
+      "id": "2026-12-17-escala-5x2-vagas-supermercados-regiao",
+      "data": "2026-12-17",
+      "editoria": "ECONOMIA",
+      "destaque": false,
+      "titulo": "Escala 5x2 começa com 1,6 mil vagas abertas em supermercados da região de Rio Preto",
+      "resumo": "Desde quarta (16), jornada máxima cai de 44 para 42 horas, com dois dias de folga. Setor diz ter dificuldade para montar equipes no fim de semana.",
+      "texto": [
+        "A nova escala 5x2 entrou em vigor na quarta-feira (16): os trabalhadores com carteira assinada passam a ter dois dias de descanso por semana, e o limite da jornada cai de 44 para 42 horas. Em dezembro de 2027, cai para 40 horas. Na véspera, o STF rejeitou, por 8 votos a 2, um novo pedido de adiamento.",
+        "Na região de Rio Preto, os supermercados têm 28.905 empregados com carteira e 1.601 vagas abertas, segundo levantamento da Associação Paulista de Supermercados (Apas). Pela pesquisa, 69% das lojas da região têm dificuldade para formar equipes nos fins de semana e feriados. No estado, são 39 mil vagas abertas no setor.",
+        "A Apas defende a contratação de trabalhadores por hora como complemento aos modelos atuais, respeitando os direitos trabalhistas. A proposta divide governo e oposição desde a campanha presidencial.",
+        "Quem procura vaga no setor pode se candidatar direto nas lojas e nos sites das redes de supermercados da região."
+      ],
+      "fonte": "Diário da Região",
+      "link": "https://www.diariodaregiao.com.br/m/escala-5x2-comeca-com-1-6-mil-vagas-abertas-nos-supermercados-da-regiao.1796265041125",
+      "imagem": "https://riopretoinforma.github.io/midia/feed/2026-12-17/feed-escala-5x2-vagas-supermercados.jpg",
+      "foto": "https://riopretoinforma.github.io/midia/fotos/2026-12-17/supermercado-caixas-jealife-unsplash.jpg",
+      "credito_foto": "Imagem ilustrativa. Foto: JEaLiFe Pictures/Unsplash"
+    },
+    {
+      "id": "2026-12-17-covid-positividade-40-vacinacao-terminal-shopping",
+      "data": "2026-12-17",
+      "editoria": "SAÚDE",
+      "destaque": false,
+      "titulo": "Covid: 4 em cada 10 testes dão positivo em Rio Preto em dezembro; vacinação vai ao Terminal e ao Shopping Cidade Norte",
+      "resumo": "Positividade foi a 40,87%, contra 16,26% em novembro. Vacina está no Terminal Urbano nesta quinta (17), das 8h às 11h, e no Shopping Cidade Norte no sábado (19), das 13h às 17h30.",
+      "texto": [
+        "A positividade dos testes de Covid-19 em Rio Preto chegou a 40,87% nos dados parciais de dezembro, contra 16,26% em novembro e 2,38% em outubro, segundo a Secretaria Municipal de Saúde. A pasta diz que o cenário ainda está dentro do esperado e abaixo do mesmo período de 2025, mas alerta para o risco de aumento de casos graves, principalmente entre idosos e crianças menores de cinco anos.",
+        "Em 2026, até 10 de dezembro, foram 48 casos graves confirmados e três mortes. Em 2025, foram 168 casos graves e 32 mortes.",
+        "Para ampliar a vacinação, haverá equipes no Terminal Urbano nesta quinta-feira (17), das 8h às 11h, e no Shopping Cidade Norte no sábado (19), das 13h às 17h30. A vacina contra a Covid é para os grupos prioritários; a da gripe, para toda a população."
+      ],
+      "fonte": "Diário da Região, com informações da Secretaria Municipal de Saúde",
+      "link": "https://www.diariodaregiao.com.br/m/covid-aparece-em-4-a-cada-10-testados-em-rio-preto.1796265041115",
+      "imagem": "https://riopretoinforma.github.io/midia/stories/2026-12-17/story-covid-vacinacao-terminal-shopping.jpg",
+      "foto": "https://riopretoinforma.github.io/midia/fotos/2026-12-17/terminal-urbano-manoel-antunes-spatti.jpg",
+      "credito_foto": "Terminal Urbano Professor Manoel Antunes. Foto: Fabricio Spatti/Prefeitura de Rio Preto (Wikimedia Commons, CC BY 2.0)"
+    },
+    {
       "id": "2026-12-17-camara-aprova-pacote-servidores-r-42-mi",
       "data": "2026-12-17",
       "editoria": "COBRANÇA",

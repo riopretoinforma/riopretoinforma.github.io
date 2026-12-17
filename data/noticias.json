@@ -1,6 +1,44 @@
 {
   "noticias": [
     {
+      "id": "2026-12-17-camara-aprova-pacote-servidores-r-42-mi",
+      "data": "2026-12-17",
+      "editoria": "COBRANÇA",
+      "destaque": true,
+      "titulo": "Câmara aprova em sessão de 10 horas os 8 projetos do funcionalismo; conta chega a R$ 42,2 milhões em 2028",
+      "resumo": "Projeto de maior impacto, com carreiras de guardas, procuradores e auditores, passou com 19 votos. Prefeitura ainda não detalhou de onde virá o dinheiro em 2028.",
+      "texto": [
+        "A Câmara de Rio Preto aprovou na quarta-feira (16), em sessões extraordinárias que duraram cerca de 10 horas, os oito projetos do prefeito Coronel Fábio Candido (PL) com benefícios para parte do funcionalismo. O impacto estimado é de R$ 3,8 milhões em 2027 e de R$ 42,2 milhões em 2028, quando a maior parte das medidas entra em vigor. Foi a última sessão antes do recesso, que começa no domingo (20).",
+        "O projeto de maior impacto, que muda as carreiras de 202 guardas municipais, 31 procuradores e 37 auditores fiscais, com progressão, promoções, adicionais e gratificações, custa R$ 28,9 milhões em 2028, incluindo a Previdência, e pode ampliar o quadro em mais 143 guardas. Foi aprovado com 19 votos a favor; João Paulo Rillo (PT) e Pedro Roberto (Republicanos) votaram contra e Odélio Chaves (Podemos) se absteve.",
+        "Também passaram o plano de carreira de engenheiros e arquitetos (R$ 6,5 milhões em 2028), a nova progressão de professores e especialistas da educação (R$ 3,6 milhões), a criação de 11 cargos, a reestruturação da Riopretoprev, regras do salário-família e a redução da jornada dos psicólogos de 40 para 30 horas, sem custo, estendida por emenda aos pedagogos do Suas.",
+        "A sessão teve galerias lotadas, bate-boca e troca de ofensas entre vereadores, segundo o Diário da Região. A oposição criticou a tramitação rápida do pacote e a votação em bloco de 13 emendas. De manhã, a Justiça negou o pedido de liminar do vereador Alexandre Montenegro (PL) para adiar a sessão.",
+        "O que fica sem resposta: até agora a Prefeitura não detalhou publicamente de onde sairão os R$ 42,2 milhões do impacto previsto para 2028. Sobre a presença de guardas e procuradores na sessão, a assessoria disse que os guardas em serviço faziam a segurança da Câmara, como de costume, e que os demais estavam de folga, a convite da associação da categoria. A Procuradoria-Geral do Município disse que não faria manifestação adicional."
+      ],
+      "fonte": "Diário da Região",
+      "link": "https://www.diariodaregiao.com.br/m/projeto-de-maior-impacto-nas-contas-centraliza-polemica.1796265041128",
+      "imagem": "https://riopretoinforma.github.io/midia/feed/2026-12-17/feed-camara-aprova-pacote-servidores.jpg",
+      "foto": "https://riopretoinforma.github.io/midia/fotos/2026-12-17/camara-plenario-mesa-prefeitura.jpg",
+      "credito_foto": "Mesa do plenário da Câmara de Rio Preto (posse de 1º/1/2025). Foto: Prefeitura de São José do Rio Preto/Wikimedia Commons, CC BY 2.0"
+    },
+    {
+      "id": "2026-12-17-mirassol-educacao-homenageia-boas-praticas",
+      "data": "2026-12-17",
+      "editoria": "MIRASSOL",
+      "destaque": false,
+      "titulo": "Mirassol premia boas práticas da rede municipal e homenageia professores no fim do ano letivo",
+      "resumo": "Cerimônia na Praça da Matriz destacou projetos de alfabetização e as escolas EMEI Yvone Bilia Moreira e Darcy Amâncio.",
+      "texto": [
+        "A Secretaria da Educação de Mirassol fez na noite de terça-feira (15), na Praça da Matriz, a cerimônia de encerramento do ano letivo de 2026, com homenagem a professores e equipes gestoras e entrega de placas aos projetos de boas práticas da rede municipal.",
+        "No Ensino Fundamental, foram premiadas ações dos programas Alfabetiza Juntos SP e Compromisso Nacional Criança Alfabetizada, em Língua Portuguesa e Matemática. Entre as equipes gestoras, o destaque das creches (0 a 3 anos) foi a EMEI Yvone Bilia Moreira, e entre as escolas de 4 a 10 anos, a Escola Municipal Professor Darcy Amâncio.",
+        "A noite teve ainda a apresentação do projeto \"Fábrica de Sonhos\", com músicas cantadas pelas crianças da rede, e a chegada do Papai Noel."
+      ],
+      "fonte": "Prefeitura de Mirassol",
+      "link": "https://www.mirassol.sp.gov.br/portal/noticias/0/3/9327/educacao-de-mirassol-reconhece-projetos-de-boas-praticas-e-homenageia-profissionais-da-rede-municipal/",
+      "imagem": "https://riopretoinforma.github.io/midia/stories/2026-12-17/story-mirassol-educacao-boas-praticas.jpg",
+      "foto": "https://riopretoinforma.github.io/midia/fotos/2026-12-17/mirassol-educacao-homenagem-prefeitura.jpg",
+      "credito_foto": "Homenagem a profissionais da educação na Praça da Matriz. Foto: Prefeitura de Mirassol"
+    },
+    {
       "id": "2026-12-16-area-azul-tarifa-r-4-janeiro",
       "data": "2026-12-16",
       "editoria": "SERVIÇO",

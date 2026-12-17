@@ -1,14 +1,49 @@
 {
   "noticias": [
     {
+      "id": "2026-12-17-uvz-sabado-com-saude-vacina-antirrabica-19-12",
+      "data": "2026-12-17",
+      "editoria": "SERVIÇO",
+      "destaque": false,
+      "titulo": "Rio Preto tem vacina antirrábica grátis para cães e gatos neste sábado (19)",
+      "resumo": "Última edição do ano do Sábado com Saúde da UVZ tem dois pontos de atendimento e feira de adoção na sede.",
+      "texto": [
+        "A Unidade de Vigilância em Zoonoses (UVZ) de Rio Preto faz neste sábado, 19 de dezembro, a última edição de 2026 do Sábado com Saúde, com vacina antirrábica e avaliação de zoonoses grátis para cães e gatos.",
+        "Na sede da UVZ, na avenida Projetada 2, 1721, na Estância Jockey Club, o atendimento vai das 8h às 14h, e o local também terá feira de adoção de animais. No Pet Park Matheus Pinoti Massucato, na avenida Philadelpho Manoel Gouveia Neto, 2250, no Jardim Caparroz, ao lado do Hospital Dia, o atendimento é das 9h às 12h.",
+        "A vacina antirrábica é indicada para cães e gatos a partir de três meses de idade e deve ser aplicada todo ano, segundo a Prefeitura."
+      ],
+      "fonte": "Prefeitura de Rio Preto",
+      "link": "https://www.riopreto.sp.gov.br/noticias/uvz-oferece-servicos-gratuitos-para-animais-neste-sabado-19-12",
+      "imagem": "https://riopretoinforma.github.io/midia/feed/2026-12-17/feed-uvz-sabado-com-saude-19-12.jpg",
+      "foto": "https://riopretoinforma.github.io/midia/fotos/2026-12-17/veterinario-cao-alexander-mass-unsplash.jpg",
+      "credito_foto": "Imagem ilustrativa: Alexander Mass/Unsplash"
+    },
+    {
+      "id": "2026-12-17-bady-bassitt-carreata-iluminada-natal",
+      "data": "2026-12-17",
+      "editoria": "BADY BASSITT",
+      "destaque": false,
+      "titulo": "Carreata iluminada de Natal encanta bairros de Bady Bassitt",
+      "resumo": "Caminhões decorados passaram por vários bairros na terça (15); motoristas vestidos de Papai Noel distribuíram doces na Praça do Juninão.",
+      "texto": [
+        "Bady Bassitt recebeu na terça-feira (15) a Carreata Iluminada de Natal, feita pela empresa Constroeste em parceria com a Prefeitura. Caminhões decorados e iluminados passaram por vários bairros da cidade.",
+        "A chuva atrapalhou parte do percurso, mas a carreata terminou na Praça do Juninão, onde os motoristas, vestidos de Papai Noel, desceram dos caminhões para distribuir doces e tirar fotos com as famílias."
+      ],
+      "fonte": "Prefeitura de Bady Bassitt",
+      "link": "https://www.badybassitt.sp.gov.br/portal/noticias/0/3/1417/carreata-iluminada-de-natal-leva-encanto-e-alegria-as-ruas-de-bady-bassitt/",
+      "imagem": "https://riopretoinforma.github.io/midia/stories/2026-12-17/story-carreata-natal-bady-bassitt.jpg",
+      "foto": "https://riopretoinforma.github.io/midia/fotos/2026-12-17/carreata-natal-bady-bassitt-prefeitura.jpg",
+      "credito_foto": "Prefeitura de Bady Bassitt"
+    },
+    {
       "id": "2026-12-17-mec-corta-metade-vagas-medicina-unilago",
       "data": "2026-12-17",
       "editoria": "EDUCAÇÃO",
       "destaque": true,
       "titulo": "MEC corta pela metade as vagas de Medicina da Unilago após nota 1 no Enamed",
-      "resumo": "Portaria publicada nesta quarta (17) no Diário Oficial da União também suspende novos contratos do Fies; quem já tem o financiamento não é afetado.",
+      "resumo": "Portaria publicada nesta quinta (17) no Diário Oficial da União também suspende novos contratos do Fies; quem já tem o financiamento não é afetado.",
       "texto": [
-        "O Ministério da Educação (MEC) reduziu pela metade as vagas anuais do curso de Medicina da Unilago, em Rio Preto. A medida está em portaria publicada nesta quarta-feira (17) no Diário Oficial da União, depois que o curso tirou conceito 1 no Enamed, o exame nacional que avalia a formação dos estudantes de Medicina.",
+        "O Ministério da Educação (MEC) reduziu pela metade as vagas anuais do curso de Medicina da Unilago, em Rio Preto. A medida está em portaria publicada nesta quinta-feira (17) no Diário Oficial da União, depois que o curso tirou conceito 1 no Enamed, o exame nacional que avalia a formação dos estudantes de Medicina.",
         "Segundo o Diário da Região, só 37,6% dos formandos do curso foram considerados proficientes na avaliação.",
         "Além do corte de 50% nas vagas, ficam suspensos os novos contratos do Fies (os estudantes que já têm o financiamento não são afetados) e o bônus regulatório ligado ao Prouni. A instituição também não pode pedir aumento de vagas e entra em um ciclo de supervisão do MEC de 2026 a 2028.",
         "A Unilago tem 30 dias para apresentar um plano de melhoria ou recorrer da decisão. Procurada pelo Diário da Região, a instituição ainda não havia respondido até a publicação da reportagem."

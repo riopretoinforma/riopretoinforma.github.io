@@ -1,6 +1,41 @@
 {
   "noticias": [
     {
+      "id": "2026-12-16-area-azul-tarifa-r-4-janeiro",
+      "data": "2026-12-16",
+      "editoria": "SERVIÇO",
+      "destaque": true,
+      "titulo": "Área Azul de Rio Preto sobe para R$ 4 a hora em janeiro; prazo para regularizar vai a 5 dias úteis",
+      "resumo": "Reajuste de 14,29% vale a partir de 1º de janeiro de 2027. Taxa de regularização passa a ser única, de R$ 36.",
+      "texto": [
+        "A partir de 1º de janeiro de 2027, a hora no estacionamento rotativo da Área Azul de Rio Preto passa de R$ 3,50 para R$ 4, um reajuste de 14,29%. Segundo a Empresa Municipal de Urbanismo (Emurb), a tarifa estava congelada desde janeiro de 2024, e a correção usou a inflação do IPCA entre dezembro de 2023 e outubro de 2026, de 14,42%.",
+        "O prazo para o motorista regularizar uma pendência antes da multa sobe de um para cinco dias úteis. A regularização depois do uso passa a ter valor único de R$ 36 em toda a cidade, no lugar dos valores atuais de R$ 21 e R$ 31,50.",
+        "A Emurb informou que continuam a tolerância de dez minutos, uma vez por dia, e a gratuidade de até duas horas para idosos e pessoas com deficiência nas vagas destinadas a eles. O sistema tem 2.650 vagas, sendo 2.270 convencionais, 195 para idosos e 185 para pessoas com deficiência."
+      ],
+      "fonte": "Diário da Região",
+      "link": "https://www.diariodaregiao.com.br/m/prefeitura-aumenta-tarifa-da-area-azul-para-r-4-a-hora.1796265041098",
+      "imagem": "https://riopretoinforma.github.io/midia/feed/2026-12-16/feed-area-azul-r4-janeiro.jpg",
+      "foto": "https://riopretoinforma.github.io/midia/fotos/2026-12-16/estacionamento-rotativo-zoshua-colah-unsplash.jpg",
+      "credito_foto": "Imagem ilustrativa. Foto: Zoshua Colah/Unsplash"
+    },
+    {
+      "id": "2026-12-16-odair-jose-show-gratuito-sesc",
+      "data": "2026-12-16",
+      "editoria": "CULTURA",
+      "destaque": false,
+      "titulo": "Odair José faz show gratuito no Sesc Rio Preto nesta sexta (18) pelos 55 anos de carreira",
+      "resumo": "Apresentação é às 16h, no ginásio, dentro do projeto \"Vem pro baile\", voltado ao público a partir de 60 anos.",
+      "texto": [
+        "O cantor e compositor Odair José se apresenta nesta sexta-feira (18), às 16h, no ginásio do Sesc Rio Preto, com entrada gratuita. O show celebra os 55 anos de carreira do artista.",
+        "A apresentação faz parte da atividade \"Vem pro baile\", com dança e intervenções artísticas para o público a partir de 60 anos. No repertório estão sucessos como \"Eu Vou Tirar Você Desse Lugar\" e \"Uma Vida Só (Pare de Tomar a Pílula)\"."
+      ],
+      "fonte": "Diário da Região",
+      "link": "https://www.diariodaregiao.com.br/m/odair-jose-faz-show-no-sesc-rio-preto.1796265041103",
+      "imagem": "https://riopretoinforma.github.io/midia/stories/2026-12-16/story-odair-jose-sesc.jpg",
+      "foto": "https://riopretoinforma.github.io/midia/fotos/2026-12-16/odair-jose-tv-brasil.jpg",
+      "credito_foto": "Odair José em entrevista à TV Brasil (2017). Imagem: TV Brasil/Wikimedia Commons, CC BY 3.0 BR"
+    },
+    {
       "id": "2026-12-16-mirassol-onibus-mais-horarios-sabado",
       "data": "2026-12-16",
       "editoria": "MIRASSOL",

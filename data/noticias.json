@@ -1,6 +1,45 @@
 {
   "noticias": [
     {
+      "id": "2026-12-18-cobranca-pacote-servidores-vai-a-sancao",
+      "data": "2026-12-18",
+      "editoria": "COBRANÇA",
+      "destaque": true,
+      "titulo": "Pacote de R$ 42 milhões para servidores vai à sanção do prefeito; maior fatia é para guardas, procuradores e auditores",
+      "resumo": "Câmara enviou à Prefeitura os oito projetos aprovados na sessão de dez horas; impacto é de R$ 4 milhões em 2027 e R$ 42 milhões em 2028.",
+      "texto": [
+        "O presidente da Câmara de Rio Preto, Luciano Julião (PL), enviou à Prefeitura nesta quinta-feira (17) os textos finais dos oito projetos do governo do prefeito Coronel Fábio Candido (PL) que mudam regras de parte do funcionalismo. Agora cabe ao prefeito sancionar.",
+        "Segundo o Diário da Região, o impacto nas contas do município é de cerca de R$ 4 milhões em 2027 e chega a R$ 42 milhões em 2028, quando parte das medidas entra em vigor.",
+        "A maior fatia, R$ 28 milhões em 2028, vem do projeto que muda as carreiras de guardas municipais, procuradores e auditores fiscais, com novas tabelas salariais, promoções, adicionais e gratificações. Ele atende 37 auditores, 31 procuradores e 202 guardas. Segundo a Prefeitura, as regras podem ser estendidas aos 143 guardas que tomam posse no ano que vem, o que ainda não está somado nas contas divulgadas.",
+        "Os projetos foram aprovados na legalidade e no mérito na mesma sessão, que durou mais de dez horas. Vereadores de oposição, como Pedro Roberto (Republicanos), Alexandre Montenegro (PL), Renato Pupo (Avante), João Paulo Rillo (PT) e Odélio Chaves (Podemos), criticaram a votação relâmpago. Vereadores da base, como Anderson Branco (PL), Jean Dornelas (MDB) e Bruno Marinho (PSB), defenderam as medidas.",
+        "O Rio Preto Informa vai acompanhar a sanção e o efeito do pacote no orçamento de 2027 e 2028."
+      ],
+      "fonte": "Diário da Região",
+      "link": "https://www.diariodaregiao.com.br/m/x.1796265041157",
+      "imagem": "https://riopretoinforma.github.io/midia/feed/2026-12-18/feed-cobranca-pacote-servidores-sancao.jpg",
+      "foto": "https://riopretoinforma.github.io/midia/fotos/2026-12-18/gcm-reuniao-prefeito-2025-prefeitura.jpg",
+      "credito_foto": "Arquivo (junho de 2025): Prefeitura de Rio Preto / Wikimedia Commons"
+    },
+    {
+      "id": "2026-12-18-ipva-2027-tabela-valores-venais",
+      "data": "2026-12-18",
+      "editoria": "SERVIÇO",
+      "destaque": false,
+      "titulo": "IPVA 2027: Fazenda publica tabela de valores e consulta já pode ser feita pela placa",
+      "resumo": "Carros pagam 4%; vencimentos começam em 11 de janeiro, conforme o final da placa.",
+      "texto": [
+        "A Secretaria da Fazenda e Planejamento de São Paulo publicou no Diário Oficial desta sexta-feira (18) os valores venais dos veículos usados no cálculo do IPVA 2027, com base em levantamento da Fipe sobre 14.045 marcas, modelos e versões.",
+        "O valor venal pode ser consultado pela placa no Sistema de Veículos (Sivei), no site da Sefaz-SP. O valor do imposto estará disponível ainda na segunda quinzena de dezembro em pixveiculos.fazenda.sp.gov.br e na rede bancária.",
+        "As alíquotas são de 4% para carros de passeio; 2% para motos acima de 180 cilindradas, caminhonetes cabine simples, micro-ônibus, ônibus e máquinas pesadas; 1,5% para caminhões; e 1% para carros de locadoras registrados em São Paulo. Veículos com mais de 20 anos e motos de até 180 cilindradas de pessoas físicas são isentos, atendidos os requisitos.",
+        "O pagamento começa em janeiro, à vista ou parcelado, com vencimentos conforme o final da placa a partir de 11 de janeiro (final 1)."
+      ],
+      "fonte": "Diário da Região / Sefaz-SP",
+      "link": "https://www.diariodaregiao.com.br/m/fazenda-divulga-tabela-de-valores-dos-veiculos-para-calculo-do-ipva-2027.1796265041168",
+      "imagem": "https://riopretoinforma.github.io/midia/stories/2026-12-18/story-ipva-2027-tabela-valores.jpg",
+      "foto": "https://riopretoinforma.github.io/midia/fotos/2026-12-18/transito-carros-sp-pedro-afonso-unsplash.jpg",
+      "credito_foto": "Imagem ilustrativa: Pedro Afonso/Unsplash"
+    },
+    {
       "id": "2026-12-18-festival-teatro-pra-crianca-20-edicao",
       "data": "2026-12-18",
       "editoria": "CULTURA",

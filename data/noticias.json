@@ -1,6 +1,25 @@
 {
   "noticias": [
     {
+      "id": "2026-12-18-area-azul-r4-prazo-cinco-dias",
+      "data": "2026-12-18",
+      "editoria": "SERVIÇO",
+      "destaque": true,
+      "titulo": "Área Azul de Rio Preto passa a R$ 4 por hora em 1º de janeiro; prazo para regularizar sobe para 5 dias úteis",
+      "resumo": "Tarifa congelada desde 2024 sobe R$ 0,50. Regularização passa a ter valor único de R$ 36 em toda a cidade.",
+      "texto": [
+        "A tarifa do estacionamento rotativo da Área Azul de São José do Rio Preto passa de R$ 3,50 para R$ 4 por hora a partir de 1º de janeiro de 2027, segundo a Emurb (Empresa Municipal de Urbanismo). O valor estava congelado desde janeiro de 2024; a empresa diz que o reajuste, de 14,29%, fica abaixo da inflação do período (IPCA de 14,42%).",
+        "A principal mudança para quem é notificado: o prazo para regularizar a pendência e evitar a multa sobe de um para cinco dias úteis. A regularização passa a ter valor único de R$ 36 em toda a cidade, no lugar dos atuais R$ 21 e R$ 31,50.",
+        "Continuam valendo a tolerância de dez minutos, uma vez por dia, e a gratuidade de até duas horas para pessoas idosas e com deficiência nas vagas reservadas a elas, com identificação.",
+        "O sistema tem 2.650 vagas (2.270 comuns, 195 para idosos e 185 para PCD) nos setores Centro, Mercadão e Redentora. Funciona de segunda a sexta, das 8h às 17h, e aos sábados, das 8h às 12h. Dá para pagar pelo QR Code das placas (Pix), pelo aplicativo Estacione Digital, pelo WhatsApp (17) 3202-1414, com os fiscais, em comércios credenciados, nas sete cabines da Emurb ou nos 20 parquímetros."
+      ],
+      "fonte": "Prefeitura de Rio Preto / Emurb",
+      "link": "https://www.riopreto.sp.gov.br/noticias/area-azul-amplia-o-prazo-para-regularizacao",
+      "imagem": "https://riopretoinforma.github.io/midia/feed/2026-12-18/feed-area-azul-r4-1.jpg",
+      "foto": "https://riopretoinforma.github.io/midia/fotos/2026-12-18/rua-bernardino-de-campos-centro-jesiel-ternero.jpg",
+      "credito_foto": "Rua Bernardino de Campos, Centro (2008): Jesiel Ternero/Wikimedia Commons (CC BY-SA 3.0)"
+    },
+    {
       "id": "2026-12-18-cobranca-pacote-servidores-vai-a-sancao",
       "data": "2026-12-18",
       "editoria": "COBRANÇA",

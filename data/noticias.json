@@ -1,6 +1,60 @@
 {
   "noticias": [
     {
+      "id": "2026-12-18-cobranca-prefeito-sanciona-pacote-servidores",
+      "data": "2026-12-18",
+      "editoria": "COBRANÇA",
+      "destaque": true,
+      "titulo": "Prefeito sanciona pacote dos servidores; Prefeitura não detalha como vai pagar os R$ 42 milhões de 2028",
+      "resumo": "Oito leis saem do papel com licença-paternidade maior, 11 vagas novas e jornada de 30 horas para psicólogos. A conta dos 143 guardas que tomam posse em 2027 segue fora dos números.",
+      "texto": [
+        "O prefeito Coronel Fábio Candido (PL) sancionou na tarde desta sexta-feira (18) os oito projetos de valorização dos servidores aprovados pela Câmara, informou a Prefeitura de Rio Preto.",
+        "Entre as mudanças estão a licença-paternidade maior (10 dias em 2027, 15 em 2028 e 20 em 2029), a criação de 11 vagas (4 psicólogos, 2 assistentes sociais, 2 arquivistas e 3 técnicos de arquivo), jornada de 30 horas semanais para 61 psicólogos e 12 pedagogos do SUAS, novos níveis VI e VII na carreira do magistério a partir de 2028 e, na RioPretoPrev, 5 vagas de agente com o corte de 12 cargos em comissão.",
+        "Segundo a Prefeitura, o impacto é de R$ 3,8 milhões em 2027 e de R$ 42,2 milhões em 2028, com aplicação \"em etapas, conforme a LDO\".",
+        "O que não foi explicado: a nota não diz de onde sai o dinheiro de 2028 nem se a conta inclui os 143 guardas municipais que tomam posse no ano que vem. Como mostramos nesta sexta, a própria Prefeitura disse que as novas regras de carreira da GCM podem ser estendidas a eles, o que ainda não está somado nos números divulgados."
+      ],
+      "fonte": "Prefeitura de Rio Preto",
+      "link": "https://www.riopreto.sp.gov.br/noticias/prefeito-sanciona-oito-projetos-de-valorizacao-dos-servidores-publicos",
+      "imagem": "https://riopretoinforma.github.io/midia/stories/2026-12-18/story-cobranca-sancao-pacote-servidores.jpg",
+      "foto": "https://riopretoinforma.github.io/midia/fotos/2026-12-18/pai-bebe-tim-mossholder-unsplash.jpg",
+      "credito_foto": "Imagem ilustrativa: Tim Mossholder/Unsplash"
+    },
+    {
+      "id": "2026-12-18-obras-esgoto-avenida-bady-bassitt-fim-de-semana",
+      "data": "2026-12-18",
+      "editoria": "SERVIÇO",
+      "destaque": false,
+      "titulo": "Obras de esgoto interditam parte da Av. Bady Bassitt no sábado e no domingo",
+      "resumo": "Trecho entre a Marginal Comendador Vicente Filizola e a Av. Arthur Nonato terá interdição parcial nos dias 19 e 20.",
+      "texto": [
+        "A Avenida Bady Bassitt terá interdição parcial neste sábado (19) e domingo (20) para obras na rede de esgoto, no trecho entre a Marginal Comendador Vicente Filizola e a Avenida Arthur Nonato, segundo a Prefeitura de Rio Preto.",
+        "O serviço faz parte das adequações ligadas às obras de ampliação da Avenida Washington Luís. A recomendação é evitar o trecho e redobrar a atenção à sinalização."
+      ],
+      "fonte": "Prefeitura de Rio Preto",
+      "link": "https://www.riopreto.sp.gov.br/noticias",
+      "imagem": "https://riopretoinforma.github.io/midia/stories/2026-12-18/story-obras-esgoto-av-bady-bassitt.jpg",
+      "foto": "https://riopretoinforma.github.io/midia/fotos/2026-12-18/avenida-bady-bassitt-noite-xuito.jpg",
+      "credito_foto": "xuito/Wikimedia (CC BY-SA)"
+    },
+    {
+      "id": "2026-12-18-zoo-ferias-jogo-dos-macacos",
+      "data": "2026-12-18",
+      "editoria": "LAZER",
+      "destaque": false,
+      "titulo": "Zoo de Rio Preto tem Jogo dos Macacos no domingo e Detetives dos Macacos nos dias 22 e 24",
+      "resumo": "Programação de férias no Centro de Educação Ambiental do zoológico, das 9h às 16h.",
+      "texto": [
+        "O Zoológico Municipal de Rio Preto tem programação de férias no Centro de Educação Ambiental, das 9h às 16h, segundo a Prefeitura.",
+        "No domingo (20) a atividade é o Jogo dos Macacos. Nos dias 22 e 24 de dezembro, as crianças participam do Detetives dos Macacos.",
+        "No sábado e no domingo, das 11h às 13h, também tem passeio grátis de trenzinho saindo do Mercadão (Rua Antônio de Godoy, 3048)."
+      ],
+      "fonte": "Prefeitura de Rio Preto",
+      "link": "https://www.riopreto.sp.gov.br/noticias",
+      "imagem": "https://riopretoinforma.github.io/midia/stories/2026-12-18/story-zoo-jogo-dos-macacos.jpg",
+      "foto": "https://riopretoinforma.github.io/midia/fotos/2026-12-18/macaco-prego-andrechek-unsplash.jpg",
+      "credito_foto": "Imagem ilustrativa: @andrechek/Unsplash"
+    },
+    {
       "id": "2026-12-18-mirassol-pat-mutirao-25-vagas-industria",
       "data": "2026-12-18",
       "editoria": "MIRASSOL",

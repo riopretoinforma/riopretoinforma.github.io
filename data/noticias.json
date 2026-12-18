@@ -1,6 +1,42 @@
 {
   "noticias": [
     {
+      "id": "2026-12-18-mirassol-pat-mutirao-25-vagas-industria",
+      "data": "2026-12-18",
+      "editoria": "MIRASSOL",
+      "destaque": false,
+      "titulo": "Mirassol tem mutirão de empregos com 25 vagas na indústria nesta segunda (21)",
+      "resumo": "Entrevistas no local, das 9h às 14h, no Poupatempo Mirassol. Vagas CLT para homens e mulheres.",
+      "texto": [
+        "O PAT (Posto de Atendimento ao Trabalhador) de Mirassol faz nesta segunda-feira, 21 de dezembro, um mutirão de empregos com 25 vagas na área industrial. As entrevistas são feitas na hora, das 9h às 14h, no Poupatempo Mirassol (Rua Chile, 3.326, Parque América).",
+        "Os cargos são de operador de máquina, ajudante geral, montador e operador de linha de pintura, com contratação pela CLT e vagas para homens e mulheres. A triagem é feita por recrutadoras da empresa de RH GConecta, parceira da ação.",
+        "É preciso levar currículo impresso e atualizado e documento pessoal com foto (RG ou CNH). O atendimento é por ordem de chegada."
+      ],
+      "fonte": "Prefeitura de Mirassol",
+      "link": "https://www.mirassol.sp.gov.br/portal/noticias/0/3/9332/pat-mirassol-realiza-mutirao-de-empregos-nesta-segunda-feira-21/",
+      "imagem": "https://riopretoinforma.github.io/midia/stories/2026-12-18/story-pat-mirassol-mutirao-25-vagas.jpg",
+      "foto": "https://riopretoinforma.github.io/midia/fotos/2026-12-18/fabrica-operario-pjdoesvideo-unsplash.jpg",
+      "credito_foto": "Imagem ilustrativa: PJ/Unsplash"
+    },
+    {
+      "id": "2026-12-18-mirassol-natal-musica-praca-matriz",
+      "data": "2026-12-18",
+      "editoria": "MIRASSOL",
+      "destaque": false,
+      "titulo": "Natal em Mirassol tem música grátis na Praça da Matriz de sexta a domingo",
+      "resumo": "Banda Municipal na sexta (18), gospel no sábado (19) e rock no domingo (20).",
+      "texto": [
+        "A Praça Dr. Anísio José Moreira, a Praça da Matriz de Mirassol, recebe neste fim de semana uma programação especial de Natal, com entrada gratuita.",
+        "Nesta sexta (18), às 20h, a Banda Municipal Juvenal Noronha toca músicas natalinas e clássicos da MPB. No sábado (19), a partir das 19h, o destaque é a música gospel com o Tributo Music. No domingo (20), das 15h às 19h, sobem ao palco as bandas de rock Urantia e Drunkillers.",
+        "A programação tem apoio da Prefeitura, pela Secretaria de Cultura e Lazer."
+      ],
+      "fonte": "Prefeitura de Mirassol",
+      "link": "https://www.mirassol.sp.gov.br/portal/noticias/0/3/9333/",
+      "imagem": "https://riopretoinforma.github.io/midia/stories/2026-12-18/story-natal-praca-matriz-mirassol.jpg",
+      "foto": "https://riopretoinforma.github.io/midia/fotos/2026-12-18/centro-mirassol-praca-creedence.jpg",
+      "credito_foto": "Centro de Mirassol: Creedence/Wikimedia Commons (CC0)"
+    },
+    {
       "id": "2026-12-18-area-azul-r4-prazo-cinco-dias",
       "data": "2026-12-18",
       "editoria": "SERVIÇO",

@@ -1,6 +1,43 @@
 {
   "noticias": [
     {
+      "id": "2026-12-17-parque-tecnologico-leilao-36-lotes",
+      "data": "2026-12-17",
+      "editoria": "ECONOMIA",
+      "destaque": false,
+      "titulo": "Rio Preto vai leiloar 36 lotes no Parque Tecnológico com desconto de até 50%",
+      "resumo": "Leilão eletrônico é em 21 de janeiro; terrenos de 1 mil a 1,5 mil m² terão entrada de 5%, até 70 parcelas e isenção de IPTU por quatro anos.",
+      "texto": [
+        "A Prefeitura de Rio Preto publicou nesta quinta-feira (17) o edital para leiloar 36 lotes no Parque Tecnológico Vanda Karina Simei Bolçone. O leilão eletrônico está marcado para 21 de janeiro de 2027.",
+        "Os terrenos têm de 1 mil a 1,5 mil metros quadrados e serão vendidos com desconto de até 50%, entrada de 5% e parcelamento em até 70 meses, com 12 meses de carência para a primeira parcela. As empresas também podem ter isenção de IPTU por quatro anos, desde que cumpram os critérios do edital.",
+        "Os lotes são voltados de preferência a empresas de agronegócio, biotecnologia, design, química fina, tecnologia biomédica e tecnologia da informação e comunicação. Quem comprar terá até 12 meses para começar as obras e até 24 meses para colocar a operação em funcionamento.",
+        "Os interessados precisam se credenciar no Portal de Compras da Prefeitura com pelo menos dois dias úteis de antecedência. As propostas iniciais vão até as 8h30 de 21 de janeiro, e os lances começam às 8h32. Informações pelo telefone (17) 3513-5060."
+      ],
+      "fonte": "Diário da Região / Prefeitura de Rio Preto",
+      "link": "https://www.diariodaregiao.com.br/m/rio-preto-oferta-36-lotes-no-parque-tecnologico-para-atrair-novos-investimentos.1796265041154",
+      "imagem": "https://riopretoinforma.github.io/midia/feed/2026-12-18/feed-parque-tecnologico-36-lotes-leilao.jpg",
+      "foto": "https://riopretoinforma.github.io/midia/fotos/2026-12-18/escritorio-tecnologia-alex-kotliarskyi-unsplash.jpg",
+      "credito_foto": "Imagem ilustrativa: Alex Kotliarskyi/Unsplash"
+    },
+    {
+      "id": "2026-12-17-sorveterias-vendas-fim-escala-6x1",
+      "data": "2026-12-17",
+      "editoria": "ECONOMIA",
+      "destaque": false,
+      "titulo": "Sorveterias esperam vender mais em 2027 com o fim da escala 6x1",
+      "resumo": "Pesquisa da Abrasorvete mostra que 83,3% das empresas do setor preveem alta nas vendas; nenhuma espera queda.",
+      "texto": [
+        "Com o fim da escala 6x1 e mais trabalhadores tendo dois dias de folga, o setor de sorvetes espera vender mais. Uma sondagem da Abrasorvete, entidade do setor, mostra que 83,3% das empresas preveem crescimento das vendas no próximo ano, e metade delas projeta alta de 6% a 10% ou acima de 10%.",
+        "Nenhuma empresa ouvida espera queda no faturamento. Em 2026, 55,6% delas faturaram mais do que em 2025, com ajuda das ondas de calor.",
+        "Para 72,2% dos executivos, o principal motor será o aumento do lazer em família nos fins de semana. Metade das empresas também aposta em mais consumo em casa, com potes para dividir."
+      ],
+      "fonte": "Diário da Região / Abrasorvete",
+      "link": "https://www.diariodaregiao.com.br/m/industria-do-sorvete-preve-aumento-das-vendas-com-o-fim-da-escala-6x1.1796265041158",
+      "imagem": "https://riopretoinforma.github.io/midia/stories/2026-12-18/story-sorvete-vendas-fim-escala-6x1.jpg",
+      "foto": "https://riopretoinforma.github.io/midia/fotos/2026-12-18/sorvetes-vitrine-erwan-hesry-unsplash.jpg",
+      "credito_foto": "Imagem ilustrativa: Erwan Hesry/Unsplash"
+    },
+    {
       "id": "2026-12-17-uvz-sabado-com-saude-vacina-antirrabica-19-12",
       "data": "2026-12-17",
       "editoria": "SERVIÇO",

@@ -1,6 +1,43 @@
 {
   "noticias": [
     {
+      "id": "2026-12-18-festival-teatro-pra-crianca-20-edicao",
+      "data": "2026-12-18",
+      "editoria": "CULTURA",
+      "destaque": false,
+      "titulo": "Festival de Teatro pra Criança chega à 20ª edição com 20 espetáculos grátis em janeiro",
+      "resumo": "De 10 a 19 de janeiro, no Teatro Municipal (15h), no Centro Cultural Sesi e no Espaço Fábrica de Sonhos (19h).",
+      "texto": [
+        "Rio Preto recebe de 10 a 19 de janeiro de 2027 a 20ª edição do Festival de Teatro pra Criança, com 20 grupos de quatro estados. No Teatro Municipal Humberto Sinibaldi Neto serão dez espetáculos gratuitos, todos os dias às 15h, começando com \"Parlendas\", do grupo rio-pretense Relicário de Canções, no dia 10.",
+        "No Centro Cultural Sesi, às 19h, serão seis apresentações: \"Exemplos de Bastião\" (10/1), \"Hoje tem espetáculo\" (13/1), \"Expresso Caracol\" (14/1), \"Circo de Quintal\" (15/1), \"Dom Caixote e o Bode\" (16/1) e \"Tradição, Paixão e Circo\" (17/1).",
+        "No Espaço Fábrica de Sonhos, também às 19h, estão \"A Lagarta\" (11/1), \"Circo de Coisas\" (12/1), \"Era uma vez... O Leão e o Ratinho\" (18/1) e \"Sonhos de Palhaços\" (19/1).",
+        "A programação tem ainda companhias de Porto Alegre, Belo Horizonte e São Paulo, grupos locais como a Cia. Fábrica de Sonhos e a Cia. Apocalíptica, e 21 atividades formativas, entre elas episódios do podcast \"Diálogos Sobre a Cena\"."
+      ],
+      "fonte": "Prefeitura de Rio Preto",
+      "link": "https://www.riopreto.sp.gov.br/noticias/teatro-municipal-recebe-20-edicao-do-festival-de-teatro-pra-crianca",
+      "imagem": "https://riopretoinforma.github.io/midia/feed/2026-12-18/feed-festival-teatro-pra-crianca-2027.jpg",
+      "foto": "https://riopretoinforma.github.io/midia/fotos/2026-12-18/festival-teatro-crianca-victor-natureza-prefeitura.jpg",
+      "credito_foto": "Victor Natureza/Prefeitura de Rio Preto"
+    },
+    {
+      "id": "2026-12-18-sete-deputados-rio-preto-diplomados-tre",
+      "data": "2026-12-18",
+      "editoria": "POLÍTICA",
+      "destaque": false,
+      "titulo": "Sete deputados ligados a Rio Preto recebem o diploma do TRE-SP nesta sexta (18)",
+      "resumo": "Cerimônia é às 11h, na Sala São Paulo, com transmissão no YouTube do tribunal; deputados tomam posse em 1º de fevereiro.",
+      "texto": [
+        "O Tribunal Regional Eleitoral de São Paulo (TRE-SP) diploma nesta sexta-feira (18), às 11h, na Sala São Paulo, os eleitos em outubro. Entre eles estão sete deputados com ligação com Rio Preto. A cerimônia pode ser vista ao vivo no canal do tribunal no YouTube.",
+        "Para a Assembleia Legislativa: Itamar Borges (MDB), com 159.058 votos; Danilo Campetti (Republicanos), com 119.904; Valdomiro Lopes (PSB), com 86.893; e João Paulo Rillo (PT), com 72.486. Para a Câmara dos Deputados: Luiz Carlos Motta (PL), com 112.854; Delegado Paulo Bilynskyj (PL), com 90.363; e Edinho Araújo (PRD), com 54.443.",
+        "Itamar, Valdomiro, Motta e Bilynskyj foram reeleitos; Rillo volta à Alesp e Edinho, à Câmara. Ao todo, o TRE-SP entrega 172 diplomas. O diploma confirma que o eleito pode assumir o cargo; o mandato começa com a posse, que para deputados estaduais e federais será em 1º de fevereiro."
+      ],
+      "fonte": "Diário da Região / TRE-SP",
+      "link": "https://www.diariodaregiao.com.br/m/sete-deputados-ligados-a-rio-preto-serao-diplomados-nesta-sexta-feira.1796265041137",
+      "imagem": "https://riopretoinforma.github.io/midia/stories/2026-12-18/story-deputados-rio-preto-diplomados.jpg",
+      "foto": "https://riopretoinforma.github.io/midia/fotos/2026-12-18/sala-sao-paulo-boaventuravinicius.jpg",
+      "credito_foto": "Sala São Paulo: Boaventuravinicius/Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
       "id": "2026-12-17-parque-tecnologico-leilao-36-lotes",
       "data": "2026-12-17",
       "editoria": "ECONOMIA",

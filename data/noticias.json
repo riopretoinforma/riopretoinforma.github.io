@@ -1,6 +1,42 @@
 {
   "noticias": [
     {
+      "id": "2026-12-18-mutirao-dengue-estoril-eldorado-sabado",
+      "data": "2026-12-18",
+      "editoria": "SAÚDE",
+      "destaque": false,
+      "titulo": "Estoril e Eldorado recebem neste sábado o último mutirão contra a dengue de 2026",
+      "resumo": "Agentes de saúde vistoriam casas das 8h às 14h; em 2026 foram 55.499 imóveis visitados só aos sábados.",
+      "texto": [
+        "A Secretaria de Saúde de Rio Preto faz neste sábado (19) o último mutirão dos agentes de saúde de 2026, nos bairros Estoril e Eldorado, com vistorias nas casas das 8h às 14h.",
+        "Os agentes procuram focos do mosquito Aedes aegypti e orientam os moradores a limpar e descartar objetos que acumulam água. O mutirão de sábado serve principalmente para chegar aos imóveis que ficam fechados durante a semana.",
+        "Segundo a Prefeitura, 55.499 imóveis foram visitados só aos sábados neste ano, e a estratégia continua em 2027."
+      ],
+      "fonte": "Prefeitura de Rio Preto",
+      "link": "https://www.riopreto.sp.gov.br/noticias/estoril-e-eldorado-recebem-ultimo-mutirao-dos-agentes-de-saude-de-2026",
+      "imagem": "https://riopretoinforma.github.io/midia/stories/2026-12-18/story-mutirao-dengue-estoril-eldorado.jpg",
+      "foto": "https://riopretoinforma.github.io/midia/fotos/2026-12-18/mosquito-aedes-niaid-unsplash.jpg",
+      "credito_foto": "Imagem ilustrativa: NIAID/Unsplash"
+    },
+    {
+      "id": "2026-12-18-mirassol-onibus-horarios-natal-ano-novo",
+      "data": "2026-12-18",
+      "editoria": "MIRASSOL",
+      "destaque": false,
+      "titulo": "Ônibus de Mirassol não circulam nos dias 26 de dezembro e 2 de janeiro",
+      "resumo": "Nas vésperas de Natal e Ano-Novo (24 e 31), as linhas têm horários especiais saindo do Terminal Rodoviário/Ferroviário.",
+      "texto": [
+        "A Prefeitura de Mirassol informou que o transporte coletivo urbano não vai circular nos sábados 26 de dezembro e 2 de janeiro.",
+        "Nos dias 24 e 31 de dezembro, vésperas de Natal e Ano-Novo, os ônibus funcionam com horários especiais, diferentes para cada linha, com saída do Terminal Rodoviário/Ferroviário. A exceção é a linha de Ruilândia, cuja partida das 6h começa no próprio distrito.",
+        "A tabela completa de horários por linha está no site da Prefeitura de Mirassol."
+      ],
+      "fonte": "Prefeitura de Mirassol",
+      "link": "https://www.mirassol.sp.gov.br/portal/noticias/0/3/9330/transporte-publico-de-mirassol-tera-horarios-especiais-dias-24-e-31-servico-sera-suspenso-dia-26-e-2-de-janeiro/",
+      "imagem": "https://riopretoinforma.github.io/midia/stories/2026-12-18/story-mirassol-onibus-natal-ano-novo.jpg",
+      "foto": "https://riopretoinforma.github.io/midia/fotos/2026-12-18/onibus-urbano-ivett-unsplash.jpg",
+      "credito_foto": "Imagem ilustrativa: Ivett M./Unsplash"
+    },
+    {
       "id": "2026-12-18-cobranca-prefeito-sanciona-pacote-servidores",
       "data": "2026-12-18",
       "editoria": "COBRANÇA",

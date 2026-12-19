@@ -1,6 +1,42 @@
 {
   "noticias": [
     {
+      "id": "2026-12-19-cobranca-troca-de-secretarios-alianca-2028",
+      "data": "2026-12-19",
+      "editoria": "COBRANÇA",
+      "destaque": true,
+      "titulo": "Troca-troca de secretários continua e Prefeitura não explica os critérios",
+      "resumo": "Direitos Humanos já mudou de titular e Bem-Estar Animal é a próxima pasta a trocar. Segundo o Diário da Região, as nomeações miram alianças para a eleição de 2028.",
+      "texto": [
+        "A reforma no primeiro escalão do governo do prefeito Coronel Fábio Candido (PL) segue com novas trocas de secretários, segundo reportagem do Diário da Região publicada neste sábado (19).",
+        "Frederico Afonso Izidoro deixou a Secretaria de Direitos Humanos, que passa a ser comandada por Bruno Alex Costa de Almeida, cabo da Polícia Militar e bispo evangélico. Na Bem-Estar Animal, a secretária Amália Paci volta à Polícia Militar, porque a licença de dois anos acabou. O nome cotado para a vaga, segundo o jornal, é Ronaldo Melotti Rodas, indicado por Jean Dornelas, do MDB.",
+        "De acordo com o Diário, as trocas fazem parte de uma estratégia para atrair aliados de grupos políticos adversários de olho na eleição municipal de 2028. A reportagem cita ainda negociações, não confirmadas publicamente, para outras pastas, como a de Meio Ambiente.",
+        "O que não foi explicado: até a publicação, a Prefeitura não divulgou no seu portal nenhuma nota sobre os motivos das trocas nem sobre os critérios técnicos para escolher os novos secretários. É a pergunta que fica para quem depende dos serviços dessas pastas: o que muda no atendimento com cada troca."
+      ],
+      "fonte": "Diário da Região",
+      "link": "https://www.diariodaregiao.com.br/m/nova-rodada-de-mudancas-no-governo-mira-soldados-de-trincheiras-adversarias.1796265041211",
+      "imagem": "https://riopretoinforma.github.io/midia/feed/2026-12-19/feed-cobranca-troca-de-secretarios.jpg",
+      "foto": "https://riopretoinforma.github.io/midia/fotos/2026-12-19/secretarios-nomeacao-prefeitura-2025.jpg",
+      "credito_foto": "Posse dos secretários em janeiro de 2025: Prefeitura de Rio Preto/Wikimedia (CC BY 2.0)"
+    },
+    {
+      "id": "2026-12-19-mirassol-sub14-feminino-copa-sp-terceiro-lugar",
+      "data": "2026-12-19",
+      "editoria": "MIRASSOL",
+      "destaque": false,
+      "titulo": "Meninas do Sub-14 de Mirassol disputam o 3º lugar da Copa SP de Futebol Feminino neste sábado",
+      "resumo": "Time venceu as três partidas da segunda fase e caiu só nos pênaltis, por 11 a 10, para o Centro Olímpico. Hoje o adversário é Sorocaba.",
+      "texto": [
+        "A equipe feminina Sub-14 de Mirassol disputa neste sábado (19) o terceiro lugar da Copa São Paulo de Futebol Feminino José Astophi, em Santa Rita d'Oeste, contra Sorocaba, informou a Prefeitura de Mirassol.",
+        "Na segunda fase, as meninas venceram Praia Grande por 3 a 0, Vinhedo por 5 a 0 e Ilha Solteira por 2 a 0. Na fase decisiva, nesta sexta-feira (18), empataram por 1 a 1 com o Centro Olímpico e perderam nos pênaltis por 11 a 10."
+      ],
+      "fonte": "Prefeitura de Mirassol",
+      "link": "https://www.mirassol.sp.gov.br/portal/noticias/0/3/9331/mirassol-chega-a-decisao-da-copa-sp-de-futebol-feminino-sub-14-e-disputa-o-3-lugar-amanha/",
+      "imagem": "https://riopretoinforma.github.io/midia/stories/2026-12-19/story-mirassol-sub14-feminino-terceiro-lugar.jpg",
+      "foto": "https://riopretoinforma.github.io/midia/fotos/2026-12-19/futebol-feminino-myprofittutor-unsplash.jpg",
+      "credito_foto": "Imagem ilustrativa: @myprofittutor/Unsplash"
+    },
+    {
       "id": "2026-12-18-mutirao-dengue-estoril-eldorado-sabado",
       "data": "2026-12-18",
       "editoria": "SAÚDE",

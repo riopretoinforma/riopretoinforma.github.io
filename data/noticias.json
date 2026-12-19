@@ -1,6 +1,24 @@
 {
   "noticias": [
     {
+      "id": "2026-12-19-vacina-covid-shopping-cidade-norte",
+      "data": "2026-12-19",
+      "editoria": "SAÚDE",
+      "destaque": false,
+      "titulo": "Vacina contra a Covid no Shopping Cidade Norte neste sábado, das 13h às 17h30",
+      "resumo": "Posto volante fica em frente à Caixa e atende idosos, gestantes, pessoas com comorbidades e outros grupos prioritários.",
+      "texto": [
+        "A Secretaria de Saúde de Rio Preto monta neste sábado (19) um posto de vacinação contra a Covid-19 no Shopping Cidade Norte, das 13h às 17h30, em frente à agência da Caixa.",
+        "Podem se vacinar gestantes, idosos, pessoas com comorbidades, com imunossupressão ou com deficiência, trabalhadores da saúde e dos Correios. Idosos e imunossuprimidos devem tomar duas doses por ano, com seis meses de intervalo; os demais grupos, uma dose anual. Crianças de seis meses a menores de cinco anos têm esquema de três doses.",
+        "A vacina também está disponível em todas as unidades básicas de saúde, segundo a Prefeitura."
+      ],
+      "fonte": "Prefeitura de Rio Preto",
+      "link": "https://www.riopreto.sp.gov.br/noticias/saude-leva-vacinacao-contra-covid-ao-shopping-cidade-norte",
+      "imagem": "https://riopretoinforma.github.io/midia/stories/2026-12-19/story-covid-shopping-cidade-norte.jpg",
+      "foto": "https://riopretoinforma.github.io/midia/fotos/2026-12-19/shopping-movimento-unsplash.jpg",
+      "credito_foto": "Imagem ilustrativa: Unsplash"
+    },
+    {
       "id": "2026-12-19-cobranca-troca-de-secretarios-alianca-2028",
       "data": "2026-12-19",
       "editoria": "COBRANÇA",

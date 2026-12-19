@@ -1,6 +1,42 @@
 {
   "noticias": [
     {
+      "id": "2026-12-19-semae-estacoes-hidratacao-represa-parque",
+      "data": "2026-12-19",
+      "editoria": "SERVIÇO",
+      "destaque": false,
+      "titulo": "Semae instala estações de água gelada na Represa e no Parque do Rio Preto",
+      "resumo": "Pontos têm água natural e gelada, bebedouro para pets e vaporizador para aliviar o calor de quem caminha.",
+      "texto": [
+        "O Semae instalou duas estações de hidratação em áreas de caminhada de Rio Preto. Uma fica na Represa Municipal, perto da base da Guarda Municipal no lago 2. A outra fica no Parque do Rio Preto, na avenida Philadelpho Manoel Gouveia Neto.",
+        "Os equipamentos oferecem água natural e gelada, um bebedouro para cachorros e gatos e um vaporizador acionado por botão, que solta uma névoa de água para refrescar.",
+        "Segundo o Semae, os locais foram escolhidos por concentrarem quem usa as pistas para caminhar e fazer exercícios. Por enquanto, não há previsão de novas estações em outros pontos da cidade."
+      ],
+      "fonte": "Diário da Região",
+      "link": "https://www.diariodaregiao.com.br/m/semae-instala-dois-pontos-de-hidratacao-em-pistas-de-caminhada-de-rio-preto.1796265041216",
+      "imagem": "https://riopretoinforma.github.io/midia/fotos/2026-12-19/represa-ponte-gesiel-nara-commons.jpg",
+      "foto": "https://riopretoinforma.github.io/midia/fotos/2026-12-19/represa-ponte-gesiel-nara-commons.jpg",
+      "credito_foto": "Foto: Gesiel e Nara/Wikimedia Commons (CC BY-SA 3.0)"
+    },
+    {
+      "id": "2026-12-19-voluntarios-830-kits-criancas-hcm",
+      "data": "2026-12-19",
+      "editoria": "CIDADE",
+      "destaque": false,
+      "titulo": "Voluntários levam mais de 830 kits de doces e brinquedos a crianças internadas no HCM",
+      "resumo": "Uma avó vestida de Mamãe Noel cumpriu promessa feita quando a neta passou o Natal de 2025 na UTI.",
+      "texto": [
+        "Mais de 830 kits de doces e brinquedos foram entregues a crianças internadas no Hospital da Criança e Maternidade (HCM), em Rio Preto, em duas ações voluntárias neste fim de ano.",
+        "Uma delas foi organizada por Marina de Fátima Silva Ottoboni, que se vestiu de Mamãe Noel e visitou as crianças na quinta-feira (17), com mais de 600 kits. A ação nasceu de uma promessa: no Natal de 2025, a neta dela, Maitê, então com 2 anos, passou 11 dias na UTI Pediátrica do hospital. Hoje a menina está bem.",
+        "A outra mobilização foi de Jéssica Peres da Silva, moradora de Tanabi. Ela pretendia montar 150 saquinhos de doces, mas com a ajuda de outras pessoas chegou a 230 kits, e diz que quer repetir a ação."
+      ],
+      "fonte": "Diário da Região",
+      "link": "https://www.diariodaregiao.com.br/m/voluntarios-distribuem-mais-de-830-kits-a-criancas-internadas-no-hcm.1796265041176",
+      "imagem": "https://riopretoinforma.github.io/midia/fotos/2026-12-19/brinquedos-coloridos-katie-mont-unsplash.jpg",
+      "foto": "https://riopretoinforma.github.io/midia/fotos/2026-12-19/brinquedos-coloridos-katie-mont-unsplash.jpg",
+      "credito_foto": "Imagem ilustrativa: Katie Mont/Unsplash"
+    },
+    {
       "id": "2026-12-19-mais-medicos-vagas-rio-preto-bady-mirassol",
       "data": "2026-12-19",
       "editoria": "SAÚDE",

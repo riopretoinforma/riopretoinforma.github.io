@@ -1,6 +1,43 @@
 {
   "noticias": [
     {
+      "id": "2026-12-19-mais-medicos-vagas-rio-preto-bady-mirassol",
+      "data": "2026-12-19",
+      "editoria": "SAÚDE",
+      "destaque": false,
+      "titulo": "Mais Médicos abre seleção com vagas em Rio Preto, Bady Bassitt e Mirassol",
+      "resumo": "Edital nacional tem cerca de 800 vagas; sete cidades da região estão na lista. Inscrições até 26 de dezembro.",
+      "texto": [
+        "O programa Mais Médicos, do governo federal, abriu seleção para cerca de 800 vagas em 588 municípios do país. Sete cidades da região aparecem na lista: Rio Preto, Bady Bassitt, Macaubal, Mirassol, Palestina, Tanabi e Valentim Gentil.",
+        "A bolsa é de R$ 14,1 mil brutos por mês. As inscrições vão até 26 de dezembro, pela plataforma PGP do Ministério da Saúde.",
+        "O edital reserva 20% das vagas para candidatos negros, quilombolas e indígenas.",
+        "Para Bady Bassitt e Mirassol, a chegada de novos médicos pelo programa reforça o atendimento nas unidades básicas de saúde."
+      ],
+      "fonte": "Diário da Região",
+      "link": "https://www.diariodaregiao.com.br/m/com-sete-cidades-da-regiao-mais-medicos-abre-selecao-para-800-vagas.1796265041174",
+      "imagem": "https://riopretoinforma.github.io/midia/fotos/2026-12-19/estetoscopio-maos-nappy-unsplash.jpg",
+      "foto": "https://riopretoinforma.github.io/midia/fotos/2026-12-19/estetoscopio-maos-nappy-unsplash.jpg",
+      "credito_foto": "Imagem ilustrativa: Nappy/Unsplash"
+    },
+    {
+      "id": "2026-12-19-mirassol-cratera-regissol-consertada",
+      "data": "2026-12-19",
+      "editoria": "MIRASSOL",
+      "destaque": false,
+      "titulo": "Mirassol conserta galeria que abriu cratera no Regissol e refaz o asfalto",
+      "resumo": "Buraco apareceu na quarta (16), na Rua Valdir Rodrigues da Silva, depois das chuvas fortes.",
+      "texto": [
+        "A Prefeitura de Mirassol informou que concluiu o conserto da tubulação de drenagem que se rompeu e abriu uma cratera na Rua Valdir Rodrigues da Silva, em frente ao número 3414, no bairro Regissol.",
+        "O problema apareceu na quarta-feira (16), depois das chuvas fortes. Com o cano consertado, a equipe começou a recompor o asfalto do trecho.",
+        "Até o fim do serviço, a orientação é ter atenção ao passar pela rua."
+      ],
+      "fonte": "Prefeitura de Mirassol",
+      "link": "https://www.mirassol.sp.gov.br/portal/noticias/0/3/9329/prefeitura-soluciona-problema-que-provocou-cratera-no-regissol-e-inicia-recomposicao-do-asfalto/",
+      "imagem": "https://riopretoinforma.github.io/midia/fotos/2026-12-19/asfalto-maquina-brian-tromp-unsplash.jpg",
+      "foto": "https://riopretoinforma.github.io/midia/fotos/2026-12-19/asfalto-maquina-brian-tromp-unsplash.jpg",
+      "credito_foto": "Imagem ilustrativa: Brian J. Tromp/Unsplash"
+    },
+    {
       "id": "2026-12-19-vacina-covid-shopping-cidade-norte",
       "data": "2026-12-19",
       "editoria": "SAÚDE",

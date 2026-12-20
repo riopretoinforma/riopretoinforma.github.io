@@ -1,6 +1,25 @@
 {
   "noticias": [
     {
+      "id": "2026-12-20-chuva-recorde-comportas-usinas-regiao",
+      "data": "2026-12-20",
+      "editoria": "CIDADE",
+      "destaque": false,
+      "titulo": "Com 1.508 mm de chuva no ano, Rio Preto passa a média em 26%; três usinas da região abrem comportas",
+      "resumo": "Marimbondo, Água Vermelha e Ilha Solteira liberam água para controlar os reservatórios. Defesa Civil pede cuidado a quem navega.",
+      "texto": [
+        "Rio Preto acumulou 1.508,4 milímetros de chuva entre janeiro e 17 de dezembro de 2026, 26% acima da média histórica anual, de cerca de 1.200 mm, segundo levantamento do especialista em clima José Mário Ferreira de Andrade publicado pelo Diário da Região. O volume já supera o de cada um dos cinco anos anteriores. Em novembro choveu 165,4 mm; em dezembro, 120 mm até o dia 17.",
+        "Com tanta água, três hidrelétricas da região abriram as comportas para controlar o nível dos reservatórios: Marimbondo, em Icém, no rio Grande, desde 11 de dezembro; Água Vermelha, em Ouroeste, também no rio Grande, desde a terça (15); e Ilha Solteira, no rio Paraná, desde a sexta (18). Segundo a CTG Brasil, os vertedouros de Ilha Solteira ficam abertos até 30 de dezembro.",
+        "As usinas viram ponto de visita nesses dias, mas Defesa Civil e Bombeiros recomendam olhar de longe. A Defesa Civil de Ouroeste alertou quem navega pelo rio Grande sobre troncos de até dez metros que descem com a água e podem danificar embarcações.",
+        "Moradores das margens podem acompanhar a vazão pelo Telecheia da CTG Brasil, no 0800 770 2428, 24 horas, e no site ctgbr.com.br, atualizado a cada seis horas."
+      ],
+      "fonte": "Diário da Região",
+      "link": "https://www.diariodaregiao.com.br/m/abrem-se-as-comportas-e-comeca-o-espetaculo.1796265041201",
+      "imagem": "https://riopretoinforma.github.io/midia/stories/2026-12-20/story-comportas-usinas-abertas-regiao.jpg",
+      "foto": "https://riopretoinforma.github.io/midia/fotos/2026-12-20/usina-marimbondo-photogimenez-commons.jpg",
+      "credito_foto": "PhotoGimenez/Wikimedia Commons (CC BY-SA 3.0)"
+    },
+    {
       "id": "2026-12-20-radares-licitacao-relancada-tce",
       "data": "2026-12-20",
       "editoria": "CIDADE",

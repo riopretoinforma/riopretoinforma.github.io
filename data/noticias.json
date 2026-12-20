@@ -1,6 +1,24 @@
 {
   "noticias": [
     {
+      "id": "2026-12-20-agenda-domingo-rio-preto-mirassol-bady",
+      "data": "2026-12-20",
+      "editoria": "SERVIÇO",
+      "destaque": false,
+      "titulo": "Domingo na região: trenzinho grátis, zoo, rock em Mirassol e o recesso em Bady",
+      "resumo": "O que fazer hoje e o que muda na semana do Natal em Rio Preto, Mirassol e Bady Bassitt.",
+      "texto": [
+        "Rio Preto: o passeio grátis de trenzinho pelo centro histórico sai do Mercado Municipal (Rua Antônio de Godoy, 3048) das 11h às 13h. A volta dura cerca de 20 minutos e passa pela Estação Ferroviária, pela Praça Dom José Marcondes e pela Catedral. No Zoológico, o Centro de Educação Ambiental tem o Jogo dos Macacos das 9h às 16h.",
+        "Mirassol: a Praça da Matriz recebe as bandas de rock Urantia e Drunkillers das 15h às 19h, com entrada gratuita.",
+        "Bady Bassitt: o recesso dos serviços municipais vai de 21 de dezembro a 3 de janeiro. O Pronto Atendimento Alcimino Assis Lourenço segue aberto 24 horas todos os dias, e o atendimento normal volta em 4 de janeiro."
+      ],
+      "fonte": "Prefeituras de Rio Preto, Mirassol e Bady Bassitt",
+      "link": "https://www.badybassitt.sp.gov.br/portal/noticias/0/3/1416/",
+      "imagem": "https://riopretoinforma.github.io/midia/fotos/2026-12-20/vista-av-bady-bassitt-xuito-commons.jpg",
+      "foto": "https://riopretoinforma.github.io/midia/fotos/2026-12-20/vista-av-bady-bassitt-xuito-commons.jpg",
+      "credito_foto": "Foto: xuito/Wikimedia Commons (CC BY-SA 3.0)"
+    },
+    {
       "id": "2026-12-20-cobranca-mp-investiga-teatros-secretario-cultura",
       "data": "2026-12-20",
       "editoria": "COBRANÇA",

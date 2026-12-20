@@ -1,6 +1,27 @@
 {
   "noticias": [
     {
+      "id": "2026-12-20-cobranca-mp-investiga-teatros-secretario-cultura",
+      "data": "2026-12-20",
+      "editoria": "COBRANÇA",
+      "destaque": true,
+      "titulo": "MP abre inquérito sobre uso dos teatros municipais por empresa ligada ao secretário de Cultura",
+      "resumo": "Promotor dá 15 dias para a Secretaria entregar a lista de eventos de 2025 e 2026 e explicar como as pautas são agendadas.",
+      "texto": [
+        "O Ministério Público abriu inquérito para apurar possível favorecimento, conflito de interesses e irregularidades no agendamento de eventos no Teatro Municipal Humberto Sinibaldi Neto e no Teatro Paulo Moura, no Complexo Swift, em Rio Preto.",
+        "A investigação, do promotor Sérgio Clementino, cobra explicações do secretário de Cultura, Erick Soares. Segundo o inquérito, documentos indicam relação profissional reiterada entre o secretário e a empresa ESPE Produções, que ele fundou em 2025 com uma sócia. Erick foi efetivado no cargo em abril pelo prefeito Coronel Fábio Candido (PL), por indicação do vice-prefeito Fábio Marcondes (PL).",
+        "Uma queixa anterior sobre o mesmo assunto tinha sido arquivada. O caso foi reaberto depois de uma nova denúncia, feita por pessoa identificada, com mais documentos. O promotor afirmou que o uso de bem público para interesse particular pode caracterizar improbidade.",
+        "O MP pediu a lista de todos os eventos nos dois teatros em 2025 e 2026, as regras de pedido, aprovação e cancelamento das pautas, os pedidos negados e qual era o poder de decisão do secretário. O prazo é de 15 dias.",
+        "O que falta explicar: a Prefeitura ainda não tornou públicas a lista de eventos da empresa nos teatros nem as regras usadas para dividir as datas entre os produtores.",
+        "Outro lado: por meio da assessoria da Prefeitura, o secretário disse que vai se manifestar no processo e dar os esclarecimentos necessários. A ESPE Produções não respondeu ao Diário da Região. Abrir inquérito não significa culpa; a apuração está no começo."
+      ],
+      "fonte": "Diário da Região",
+      "link": "https://www.diariodaregiao.com.br/m/mp-investiga-uso-irregular-de-dois-teatros-municipais.1796265041244",
+      "imagem": "https://riopretoinforma.github.io/midia/fotos/2026-12-20/teatro-municipal-sinibaldi-spatti-prefeitura.jpg",
+      "foto": "https://riopretoinforma.github.io/midia/fotos/2026-12-20/teatro-municipal-sinibaldi-spatti-prefeitura.jpg",
+      "credito_foto": "Foto: Fabricio Spatti/Prefeitura de São José do Rio Preto (CC BY 2.0)"
+    },
+    {
       "id": "2026-12-19-professora-ouro-olimpiada-oceano",
       "data": "2026-12-19",
       "editoria": "EDUCAÇÃO",

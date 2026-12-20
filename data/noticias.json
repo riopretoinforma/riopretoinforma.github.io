@@ -1,6 +1,44 @@
 {
   "noticias": [
     {
+      "id": "2026-12-20-radares-licitacao-relancada-tce",
+      "data": "2026-12-20",
+      "editoria": "CIDADE",
+      "destaque": false,
+      "titulo": "Rio Preto relança licitação de radares de R$ 11,3 milhões depois de o TCE suspender o pregão anterior",
+      "resumo": "Novo edital prevê fiscalização eletrônica em 65 pontos e 144 faixas. Propostas serão abertas em 15 de janeiro.",
+      "texto": [
+        "A Prefeitura de Rio Preto publicou na quinta-feira (17) um novo edital para contratar a empresa que vai fornecer, instalar, operar e manter os radares e demais equipamentos de fiscalização eletrônica de trânsito da cidade. O valor estimado é de R$ 11,37 milhões, para um contrato de 12 meses.",
+        "A licitação anterior, de março deste ano, foi suspensa pelo Tribunal de Contas do Estado (TCE-SP). Segundo a Prefeitura, aquele pregão foi revogado e o novo edital incorpora as alterações determinadas pelo tribunal.",
+        "O edital prevê equipamentos em 65 pontos, com 144 faixas monitoradas: 45 faixas de radares fixos de velocidade, 27 de radares em semáforos (que também flagram avanço de sinal vermelho e parada sobre a faixa de pedestres), 45 de equipamentos que registram avanço de sinal, parada na faixa e conversões proibidas, e 27 de lombadas eletrônicas. O contrato inclui ainda uma plataforma de gestão e relatórios e um equipamento móvel.",
+        "A abertura das propostas está marcada para 15 de janeiro de 2027, pelo Portal de Compras do município. Vence quem oferecer o menor preço global, e uma única empresa ficará com todo o serviço."
+      ],
+      "fonte": "Gazeta de Rio Preto",
+      "link": "https://www.gazetaderiopreto.com.br/rio-preto-relanca-licitacao-de-radares-de-r-113-milhoes-apos-suspensao-do-tce/",
+      "imagem": "https://riopretoinforma.github.io/midia/stories/2026-12-20/story-radares-licitacao-11-milhoes.jpg",
+      "foto": "https://riopretoinforma.github.io/midia/fotos/2026-12-20/radar-movel-pozzebom-agenciabrasil.jpg",
+      "credito_foto": "Imagem ilustrativa: Fábio Pozzebom/Agência Brasil"
+    },
+    {
+      "id": "2026-12-20-alerta-golpes-pix-falso-advogado-falsa-vaga",
+      "data": "2026-12-20",
+      "editoria": "CIDADE",
+      "destaque": false,
+      "titulo": "Golpes do falso advogado e da falsa vaga de emprego tiram R$ 58,6 mil de cinco vítimas em Rio Preto",
+      "resumo": "Casos foram registrados na Polícia Civil na sexta e no sábado. Em comum, pedidos de Pix e de procedimentos no celular.",
+      "texto": [
+        "Pelo menos cinco moradores de Rio Preto registraram na Polícia Civil, na sexta (18) e no sábado (19), golpes que somam cerca de R$ 58,6 mil em prejuízo, segundo o Diário da Região e a Gazeta de Rio Preto. Todos os casos foram registrados como estelionato e serão investigados.",
+        "O maior prejuízo, de cerca de R$ 50 mil, veio do golpe do falso advogado: criminosos usaram no WhatsApp a foto da antiga advogada da vítima e simularam uma audiência para liberar uma suposta indenização. Houve Pix, empréstimos e compras no cartão. Uma mulher perdeu R$ 3 mil no mesmo tipo de golpe, com a promessa de um valor de processo de aposentadoria. Outro homem perdeu R$ 2,3 mil depois de abrir um link que imitava a Caixa, e uma mulher pagou R$ 390 por um celular anunciado no Facebook que nunca existiu.",
+        "Na Gazeta, um aposentado de 63 anos contou que se candidatou a uma vaga de motorista de caminhão em um aplicativo, fez uma suposta entrevista on-line e informou seus dados. Quando o 13º salário caiu na conta, R$ 3 mil foram transferidos por Pix para um desconhecido.",
+        "Para se proteger: advogado e Justiça não pedem Pix nem procedimentos no celular para liberar indenização; empresa séria não cobra nem pede acesso à conta para contratar. Na dúvida, desligue e ligue você mesmo para o advogado, o banco ou a empresa por um número oficial."
+      ],
+      "fonte": "Diário da Região e Gazeta de Rio Preto",
+      "link": "https://www.diariodaregiao.com.br/m/golpes-causam-prejuizo-de-r-55-6-mil-a-vitimas-em-rio-preto.1796265041215",
+      "imagem": "https://riopretoinforma.github.io/midia/stories/2026-12-20/story-alerta-golpes-falso-advogado-vaga.jpg",
+      "foto": "https://riopretoinforma.github.io/midia/fotos/2026-12-20/celular-silhueta-gilles-lambert-unsplash.jpg",
+      "credito_foto": "Imagem ilustrativa: Gilles Lambert/Unsplash"
+    },
+    {
       "id": "2026-12-20-voos-acoes-caem-metade-direitos-passageiro",
       "data": "2026-12-20",
       "editoria": "ECONOMIA",

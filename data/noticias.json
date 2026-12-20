@@ -1,6 +1,25 @@
 {
   "noticias": [
     {
+      "id": "2026-12-20-voos-acoes-caem-metade-direitos-passageiro",
+      "data": "2026-12-20",
+      "editoria": "ECONOMIA",
+      "destaque": false,
+      "titulo": "Ações contra companhias aéreas caem pela metade em Rio Preto; veja o que fazer se o voo atrasar",
+      "resumo": "Foram 892 processos até 15 de dezembro, contra 1.857 em 2025. Decisão do STF suspendeu só os casos de força maior, como mau tempo.",
+      "texto": [
+        "O número de ações judiciais contra companhias aéreas por atraso, cancelamento ou alteração de voo caiu pela metade na comarca de Rio Preto: foram 1.857 processos em 2025 e 892 até 15 de dezembro de 2026. Em 2024 tinham sido 1.531.",
+        "Segundo a advogada Ellen Cristini Sanchez, ouvida pelo Diário da Região, a queda tem relação com o Tema 1417 do STF, que vai decidir se as regras do transporte aéreo prevalecem sobre o Código de Defesa do Consumidor. Em novembro de 2025 houve suspensão nacional dos processos; em março de 2026, o ministro Dias Toffoli esclareceu que a suspensão vale só para casos de força maior, como mau tempo, falta de infraestrutura no aeroporto ou ordem de autoridade.",
+        "Overbooking, manutenção e cancelamento por razão comercial seguem tramitando normalmente. O prazo para entrar na Justiça é de dois anos para voos internacionais e de até cinco anos para voos nacionais.",
+        "Na viagem de fim de ano, a orientação é documentar tudo e pedir à companhia a Declaração de Contingência, que registra o atraso ou cancelamento e o motivo alegado. Em caso de overbooking, o passageiro deve exigir a Declaração de Preterição de Embarque; a compensação imediata prevista é de 250 DES em voo doméstico e 500 DES em internacional, cerca de R$ 1.979 e R$ 3.958, conforme a cotação. Mala retida ou extraviada: abrir o Registro de Irregularidade de Bagagem (RIB) no balcão da companhia no desembarque."
+      ],
+      "fonte": "Diário da Região",
+      "link": "https://www.diariodaregiao.com.br/m/novas-regras-do-stf-freiam-acoes-por-voos-em-rio-preto.1796265041234",
+      "imagem": "https://riopretoinforma.github.io/midia/stories/2026-12-20/story-voos-acoes-caem-direitos-passageiro.jpg",
+      "foto": "https://riopretoinforma.github.io/midia/fotos/2026-12-20/aeroporto-checkin-wcapelli-commons.jpg",
+      "credito_foto": "Wcapelli/Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
       "id": "2026-12-20-agenda-domingo-rio-preto-mirassol-bady",
       "data": "2026-12-20",
       "editoria": "SERVIÇO",

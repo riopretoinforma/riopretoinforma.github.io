@@ -1,6 +1,42 @@
 {
   "noticias": [
     {
+      "id": "2026-12-19-professora-ouro-olimpiada-oceano",
+      "data": "2026-12-19",
+      "editoria": "EDUCAÇÃO",
+      "destaque": false,
+      "titulo": "Professora de Rio Preto ganha medalha de ouro com projeto sobre a preservação dos oceanos",
+      "resumo": "Alunos da rede estadual, a 600 km do litoral, produziram um livro sobre mares e oceanos.",
+      "texto": [
+        "A professora de Ciências Adriana Pastori Corrado dos Santos, da rede estadual em Rio Preto, ganhou medalha de ouro na 6ª Olimpíada Brasileira do Oceano, promovida pela iniciativa Maré de Ciência, na categoria de educadores que inspiram com práticas de cultura oceânica.",
+        "O prêmio reconheceu um projeto de educação ambiental feito com estudantes numa disciplina eletiva. O trabalho terminou com a produção de um livro sobre a preservação dos mares e oceanos.",
+        "Mesmo a cerca de 600 quilômetros do litoral, os alunos estudaram a importância dos oceanos para a vida no planeta e como ações feitas longe da praia também afetam a vida marinha. O projeto teve a participação de uma oceanógrafa, que hoje está numa expedição à Antártida."
+      ],
+      "fonte": "Diário da Região",
+      "link": "https://www.diariodaregiao.com.br/m/professora-ganha-premio-com-estudo-sobre-oceanos.1796265041200",
+      "imagem": "https://riopretoinforma.github.io/midia/fotos/2026-12-19/tartaruga-marinha-flaviu-costin-unsplash.jpg",
+      "foto": "https://riopretoinforma.github.io/midia/fotos/2026-12-19/tartaruga-marinha-flaviu-costin-unsplash.jpg",
+      "credito_foto": "Imagem ilustrativa: Flaviu Costin/Unsplash"
+    },
+    {
+      "id": "2026-12-19-centro-comercio-parque-calcadao-horarios",
+      "data": "2026-12-19",
+      "editoria": "SERVIÇO",
+      "destaque": false,
+      "titulo": "Fim de ano no Centro: lojas abrem até 22h na semana e parque de diversões funciona no Calçadão",
+      "resumo": "Aos domingos, o comércio abre das 9h às 17h; o parque da Praça Dom José Marcondes vai até as 23h.",
+      "texto": [
+        "O comércio do Centro de Rio Preto está em horário especial para as compras de fim de ano: das 9h às 22h de segunda a sexta-feira, das 9h às 18h aos sábados e das 9h às 17h aos domingos.",
+        "Na Praça Dom José Marcondes, no Calçadão, funciona um parque de diversões com roda-gigante, barco, Star Fly e carrossel. Ele abre aos sábados e domingos das 10h às 23h e de segunda a sexta das 15h às 23h.",
+        "Segundo a Associação Viva Centro, o parque faz parte das ações para movimentar a região central no período de Natal."
+      ],
+      "fonte": "Diário da Região",
+      "link": "https://www.diariodaregiao.com.br/m/estreia-de-parque-e-horarios-especiais-esquentam-comercio.1796265040693",
+      "imagem": "https://riopretoinforma.github.io/midia/fotos/2026-12-19/catedral-centro-morelli-commons.jpg",
+      "foto": "https://riopretoinforma.github.io/midia/fotos/2026-12-19/catedral-centro-morelli-commons.jpg",
+      "credito_foto": "Foto: Marcos Morelli/Prefeitura de São José do Rio Preto (CC BY 2.0)"
+    },
+    {
       "id": "2026-12-19-semae-estacoes-hidratacao-represa-parque",
       "data": "2026-12-19",
       "editoria": "SERVIÇO",

@@ -21,6 +21,41 @@
       "credito_foto": "Imagem ilustrativa. Lily Miller/Unsplash"
     },
     {
+      "id": "2026-12-22-mirassol-sub14-feminino-quarto-lugar-copa-sp",
+      "data": "2026-12-22",
+      "editoria": "MIRASSOL",
+      "destaque": false,
+      "titulo": "Meninas do Sub-14 de Mirassol terminam a Copa SP de Futebol Feminino em 4º lugar",
+      "resumo": "Time perdeu a semifinal nos pênaltis por 11 a 10 e a disputa do 3º lugar para Sorocaba por 1 a 0.",
+      "texto": [
+        "A equipe Sub-14 de futebol feminino de Mirassol terminou em quarto lugar a Copa São Paulo de Futebol Feminino José Astophi, disputada em Santa Rita d'Oeste, segundo a Prefeitura de Mirassol.",
+        "Na segunda fase, as meninas venceram Praia Grande por 3 a 0, Vinhedo por 5 a 0 e Ilha Solteira por 2 a 0. Na semifinal, na sexta-feira (18), empataram por 1 a 1 com o Centro Olímpico no tempo normal e perderam nos pênaltis por 11 a 10.",
+        "Na disputa do terceiro lugar, no sábado (19), Mirassol perdeu para Sorocaba por 1 a 0 e ficou com a quarta colocação."
+      ],
+      "fonte": "Prefeitura de Mirassol",
+      "link": "https://www.mirassol.sp.gov.br/portal/noticias/0/3/9335/mirassol-fica-em-quarto-lugar-na-copa-sao-paulo-de-futebol-feminino-sub-14-apos-derrota-para-sorocaba",
+      "imagem": "https://riopretoinforma.github.io/midia/fotos/2026-12-22/mirassol-sub14-feminino-copa-sp-prefeitura.jpg",
+      "foto": "https://riopretoinforma.github.io/midia/fotos/2026-12-22/mirassol-sub14-feminino-copa-sp-prefeitura.jpg",
+      "credito_foto": "Prefeitura de Mirassol"
+    },
+    {
+      "id": "2026-12-22-mirassol-caminhao-iluminado-constroeste",
+      "data": "2026-12-22",
+      "editoria": "MIRASSOL",
+      "destaque": false,
+      "titulo": "Caminhões iluminados de Natal passam pelas principais ruas de Mirassol nesta terça, a partir das 19h",
+      "resumo": "A Carreata Iluminada da Constroeste faz parte da programação de fim de ano da empresa.",
+      "texto": [
+        "A Carreata Iluminada dos Caminhões da Constroeste passa pelas principais ruas de Mirassol nesta terça-feira (22), a partir das 19h, segundo a Prefeitura de Mirassol.",
+        "Os caminhões têm decoração e iluminação de Natal. A carreata faz parte da programação de fim de ano da Constroeste, que na semana passada levou a mesma atração a Bady Bassitt. A Prefeitura não divulgou o trajeto completo."
+      ],
+      "fonte": "Prefeitura de Mirassol",
+      "link": "https://www.mirassol.sp.gov.br/portal/noticias/0/3/9334/caminhao-iluminado-de-natal-da-constroeste-percorre-as-principais-ruas-de-mirassol-nesta-3-feira",
+      "imagem": "https://riopretoinforma.github.io/midia/fotos/2026-12-22/caminhao-iluminado-constroeste-mirassol-divulgacao.jpg",
+      "foto": "https://riopretoinforma.github.io/midia/fotos/2026-12-22/caminhao-iluminado-constroeste-mirassol-divulgacao.jpg",
+      "credito_foto": "Divulgação/Prefeitura de Mirassol"
+    },
+    {
       "id": "2026-12-21-carretas-ex-assessora-tornozeleira-381-milhoes",
       "data": "2026-12-21",
       "editoria": "COBRANÇA",

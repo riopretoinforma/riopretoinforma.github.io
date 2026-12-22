@@ -1,6 +1,26 @@
 {
   "noticias": [
     {
+      "id": "2026-12-22-natal-luz-luzes-apagadas-zona-norte",
+      "data": "2026-12-22",
+      "editoria": "COBRANÇA",
+      "destaque": true,
+      "titulo": "Natal Luz de Rio Preto tem túnel da Represa com luzes apagadas e Zona Norte sem árvores nas rotatórias",
+      "resumo": "Prefeitura diz que 18 empresas cuidam da decoração e que o município gastou R$ 44 mil, mas não apresentou o mapa dos pontos decorados.",
+      "texto": [
+        "A três dias do Natal, a decoração do Natal Luz 2026 em Rio Preto está concentrada no Centro e no entorno da Represa Municipal, segundo reportagem do Diário da Região publicada nesta terça-feira (22). As grandes árvores iluminadas que costumavam enfeitar rotatórias de avenidas importantes, principalmente na Zona Norte, ficaram de fora neste ano.",
+        "Mesmo nos pontos decorados há falhas. O túnel luminoso da passarela do Lago 2, na Represa, um dos lugares mais procurados para fotos nesta época, está com centenas de lâmpadas apagadas. Na Swift, a decoração se resume a uma torre de metal verde com estrela e a sete árvores iluminadas. Na Avenida Alberto Andaló, nem todos os enfeites das árvores estão acesos.",
+        "A Prefeitura informou ao jornal que o Natal Luz foi feito em parceria com a iniciativa privada: 18 empresas aderiram a duas chamadas públicas e ficaram responsáveis pela instalação e pela manutenção das estruturas, em troca da exposição das marcas. Segundo a administração, a decoração está em praças, canteiros, rotatórias, prédios públicos e avenidas como a José Munia e a Alberto Andaló, e o investimento do município foi de R$ 44 mil.",
+        "No Calçadão, a decoração da Praça Rui Barbosa e o parque de diversões da Praça Dom José Marcondes funcionam. Segundo a Associação Viva o Centro, essa parte foi paga pelos comerciantes, com investimento estimado em R$ 80 mil.",
+        "O QUE FALTA EXPLICAR: quais são os pontos decorados em cada região (a Prefeitura não forneceu o mapa até o fechamento da reportagem), por que a Zona Norte ficou sem as árvores das rotatórias e quem vai consertar as lâmpadas apagadas do túnel do Lago 2 antes do Natal, já que a manutenção ficou com as empresas parceiras."
+      ],
+      "fonte": "Diário da Região",
+      "link": "https://www.diariodaregiao.com.br/m/decoracao-natalina-em-rio-preto-tem-falha-e-lampadas-queimadas.1796265041283",
+      "imagem": "https://riopretoinforma.github.io/midia/fotos/2026-12-22/arvores-luzes-parque-lily-miller-unsplash.jpg",
+      "foto": "https://riopretoinforma.github.io/midia/fotos/2026-12-22/arvores-luzes-parque-lily-miller-unsplash.jpg",
+      "credito_foto": "Imagem ilustrativa. Lily Miller/Unsplash"
+    },
+    {
       "id": "2026-12-21-carretas-ex-assessora-tornozeleira-381-milhoes",
       "data": "2026-12-21",
       "editoria": "COBRANÇA",

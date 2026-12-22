@@ -21,6 +21,43 @@
       "credito_foto": "Imagem ilustrativa. Lily Miller/Unsplash"
     },
     {
+      "id": "2026-12-22-mirassol-colonia-de-ferias-2027",
+      "data": "2026-12-22",
+      "editoria": "MIRASSOL",
+      "destaque": false,
+      "titulo": "Colônia de Férias de Mirassol vai de 11 a 30 de janeiro, com café da manhã, jogos e oficinas em quatro locais",
+      "resumo": "Não haverá transporte escolar no período; pais devem levar as crianças às unidades.",
+      "texto": [
+        "A Prefeitura de Mirassol, por meio da Secretaria da Educação, realiza a Colônia de Férias 2027 de 11 a 30 de janeiro, durante o recesso escolar. A programação tem café da manhã, lanche, jogos, brincadeiras e atividades culturais e artísticas.",
+        "As atividades acontecem em quatro locais: Programa Ação Conectada (PAC), na Rua Enio Martelli, 29, no Regissol, das 7h30 às 12h; Instituto Max, na Rua Filadélfio Silva Pinto, 3005, no Santa Rita, das 7h às 16h, com inscrições no próprio local a partir de 11 de janeiro; Ebede Meleque, na Rua Cândido Brasil Estrela, 1530, no São Bernardo 2, das 8h às 12h e das 13h às 17h; e Projeto Habitar Bid, na Rua Waldemar Maia Filho, 890, na Vila Esperança, das 7h30 às 12h.",
+        "Os portões abrem às 7h30, com café da manhã, e as atividades gerais vão das 8h às 12h. A Secretaria da Educação avisa que não haverá transporte escolar durante a colônia: os pais ou responsáveis precisam levar e buscar as crianças. A Prefeitura não informou idade mínima nem número de vagas."
+      ],
+      "fonte": "Prefeitura de Mirassol",
+      "link": "https://www.mirassol.sp.gov.br/portal/noticias/0/3/9337/colonia-de-ferias-2027-oferece-diversao-brincadeiras-e-atividades-culturais-para-criancas-em-mirassol/",
+      "imagem": "https://riopretoinforma.github.io/midia/fotos/2026-12-22/amarelinha-criancas-arthur-tseng-unsplash.jpg",
+      "foto": "https://riopretoinforma.github.io/midia/fotos/2026-12-22/amarelinha-criancas-arthur-tseng-unsplash.jpg",
+      "credito_foto": "Imagem ilustrativa: Arthur Tseng/Unsplash"
+    },
+    {
+      "id": "2026-12-22-mirassol-cursos-gratuitos-sebrae-senai",
+      "data": "2026-12-22",
+      "editoria": "MIRASSOL",
+      "destaque": false,
+      "titulo": "Mirassol abre cursos gratuitos de costura, ovos de Páscoa e tortas salgadas com Sebrae e Senai",
+      "resumo": "Aulas de fevereiro a abril de 2027; cursos de costura e de ovos de Páscoa são para maiores de 18 anos.",
+      "texto": [
+        "A Prefeitura de Mirassol, pela Secretaria de Assistência Social, oferece cursos gratuitos de capacitação profissional em parceria com o Sebrae e o Senai.",
+        "O curso de Fabricação de Ovos de Páscoa e Bombons vai de 15 a 23 de fevereiro de 2027, com turmas das 13h às 17h e das 18h às 22h, no Cozinhalimento (Rua Waldemar Maia Filho, 310, Nova Esperança). A idade mínima é 18 anos. No mesmo local, o curso de Fabricação de Tortas Salgadas acontece de 29 de março a 6 de abril, de segunda a sexta, das 13h às 17h.",
+        "Já o curso de Costura em Tecido Plano e Malha vai de 22 de março a 28 de abril, das 18h às 22h, no Senai (Rua Campos Sales, 1998, Centro), para maiores de 18 anos.",
+        "As inscrições para o curso de tortas são feitas na Secretaria de Assistência Social (Rua Dom Pedro II, 2205, Centro), no CRAS 1 (Rua Santo Antônio, 1936, Centro), no CRAS 2 (Rua Irineu Anselmo Baitelo, 870, Cohab III), no CEMCA (Rua Frei Justino D. Giorgio, 2351, São Francisco) e no CREAS (Rua Professor Moacyr Martins, 1419, São Bernardo). A Prefeitura não informou como se inscrever nos outros dois cursos nem o número de vagas."
+      ],
+      "fonte": "Prefeitura de Mirassol",
+      "link": "https://www.mirassol.sp.gov.br/portal/noticias/0/3/9336/",
+      "imagem": "https://riopretoinforma.github.io/midia/fotos/2026-12-22/costura-maos-alexander-grey-unsplash.jpg",
+      "foto": "https://riopretoinforma.github.io/midia/fotos/2026-12-22/costura-maos-alexander-grey-unsplash.jpg",
+      "credito_foto": "Imagem ilustrativa: Alexander Grey/Unsplash"
+    },
+    {
       "id": "2026-12-22-rodovias-natal-663-mil-veiculos-ecovias",
       "data": "2026-12-22",
       "editoria": "CIDADE",

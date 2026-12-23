@@ -1,6 +1,41 @@
 {
   "noticias": [
     {
+      "id": "2026-12-23-inmet-alerta-vermelho-calor-rio-preto",
+      "data": "2026-12-23",
+      "editoria": "CIDADE",
+      "destaque": true,
+      "titulo": "Inmet emite alerta vermelho de calor, de grande perigo, para a região de Rio Preto até o dia 28",
+      "resumo": "Temperatura pode ficar até 5°C acima da média e chegar perto de 40°C no Natal.",
+      "fonte": "Inmet e Diário da Região",
+      "link": "https://www.diariodaregiao.com.br/cidades",
+      "imagem": "https://riopretoinforma.github.io/midia/fotos/2026-12-23/sol-forte-rajiv-bajaj-unsplash.jpg",
+      "foto": "https://riopretoinforma.github.io/midia/fotos/2026-12-23/sol-forte-rajiv-bajaj-unsplash.jpg",
+      "credito_foto": "Imagem ilustrativa: Rajiv Bajaj/Unsplash",
+      "texto": [
+        "O Instituto Nacional de Meteorologia (Inmet) emitiu nesta quarta-feira (23) um aviso vermelho, de grande perigo, por causa do calor extremo. Segundo o Diário da Região, toda a região de Rio Preto está dentro da área de alerta, que atinge 13 estados.",
+        "O aviso vale até 28 de dezembro, com temperaturas até 5°C acima da média. Pela Climatempo, a onda de calor começa nesta quarta e pode levar os termômetros para perto dos 40°C no Sudeste, inclusive na véspera e no dia de Natal.",
+        "O aviso vermelho é o nível usado quando há risco à saúde. A orientação é beber água ao longo do dia, evitar sol entre o fim da manhã e o meio da tarde, usar roupas leves e redobrar o cuidado com crianças, idosos e animais."
+      ]
+    },
+    {
+      "id": "2026-12-23-passarela-dos-ipes-brasilusa",
+      "data": "2026-12-23",
+      "editoria": "CIDADE",
+      "destaque": false,
+      "titulo": "Prefeitura entrega a Passarela dos Ipês, na avenida Brasilusa, por R$ 649 mil",
+      "resumo": "Estrutura metálica de 14,75 metros fica ao lado do Plaza Shopping; avenida ainda vai receber uma lombofaixa.",
+      "fonte": "Diário da Região",
+      "link": "https://www.diariodaregiao.com.br/cidades",
+      "imagem": "https://riopretoinforma.github.io/midia/fotos/2026-12-23/passarela-trelica-ta-ching-chen-unsplash.jpg",
+      "foto": "https://riopretoinforma.github.io/midia/fotos/2026-12-23/passarela-trelica-ta-ching-chen-unsplash.jpg",
+      "credito_foto": "Imagem ilustrativa: Ta-Ching Chen/Unsplash",
+      "texto": [
+        "A Prefeitura de Rio Preto entregou na terça-feira (22) a passarela metálica da avenida Brasilusa, ao lado do Plaza Shopping, batizada de Passarela dos Ipês. A obra custou R$ 649.693,38, segundo o Diário da Região.",
+        "A estrutura de aço tem cerca de 14,75 metros de comprimento, 3,80 metros de largura e 3,14 metros de altura máxima. É a primeira entrega do programa ObrAí, anunciado pela Prefeitura em 9 de dezembro. A avenida ainda deve receber uma lombofaixa."
+      ]
+    },
+    {
       "id": "2026-12-23-cobranca-licitacao-radares-11-milhoes",
       "data": "2026-12-23",
       "editoria": "COBRANÇA",

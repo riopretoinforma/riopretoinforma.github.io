@@ -42,6 +42,24 @@
       "credito_foto": "Imagem ilustrativa. Lily Miller/Unsplash"
     },
     {
+      "id": "2026-12-23-mirassol-calor-40-graus-natal",
+      "data": "2026-12-23",
+      "editoria": "MIRASSOL",
+      "destaque": false,
+      "titulo": "Natal de calor: Mirassol e região podem chegar a 40°C na quinta e na sexta",
+      "resumo": "Previsão publicada pela Prefeitura de Mirassol indica máxima de 40°C nos dias 24 e 25; Defesa Civil prevê verão mais quente e chuvoso.",
+      "fonte": "Prefeitura de Mirassol e Diário da Região",
+      "link": "https://www.mirassol.sp.gov.br/",
+      "imagem": "https://riopretoinforma.github.io/midia/fotos/2026-12-23/ceu-sol-chuttersnap-unsplash.jpg",
+      "foto": "https://riopretoinforma.github.io/midia/fotos/2026-12-23/ceu-sol-chuttersnap-unsplash.jpg",
+      "credito_foto": "Imagem ilustrativa: CHUTTERSNAP/Unsplash",
+      "texto": [
+        "A véspera e o dia de Natal devem ser os dias mais quentes da semana em Mirassol e região. A previsão do tempo publicada no site da Prefeitura de Mirassol indica máxima de 40°C na quinta-feira (24) e na sexta-feira (25), com mínimas de 29°C e 28°C. Nesta quarta (23), a máxima prevista é de 36°C, e o fim de semana segue com 37°C.",
+        "O calor deve continuar no verão. Segundo o prognóstico da Defesa Civil do Estado citado pelo Diário da Região, o primeiro trimestre de 2027 deve ter temperaturas até 2°C acima da média no Sudeste, chuva acima do normal por influência do El Niño, possibilidade de temporais no fim da tarde e à noite, e períodos de calor intenso com máximas perto de 40°C no interior paulista.",
+        "Nos dias mais quentes, a orientação de saúde é beber água ao longo do dia, evitar exposição ao sol nos horários de pico e ter atenção redobrada com crianças, idosos e animais."
+      ]
+    },
+    {
       "id": "2026-12-23-vespera-natal-o-que-abre-e-fecha-rio-preto",
       "data": "2026-12-23",
       "editoria": "SERVIÇO",

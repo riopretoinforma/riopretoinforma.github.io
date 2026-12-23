@@ -21,6 +21,24 @@
       "credito_foto": "Imagem ilustrativa. Lily Miller/Unsplash"
     },
     {
+      "id": "2026-12-23-natal-horarios-comercio-bancos-saude-rio-preto",
+      "data": "2026-12-23",
+      "editoria": "SERVIÇO",
+      "destaque": false,
+      "titulo": "Natal em Rio Preto: comércio abre das 9h às 16h na quinta (24) e fecha no feriado; UBSs fecham e UPAs atendem 24 horas",
+      "resumo": "Shoppings funcionam das 10h às 18h na véspera; bancos atendem só das 9h às 11h e fecham no dia 25.",
+      "texto": [
+        "O feriado de Natal, nesta sexta-feira (25), muda o funcionamento do comércio e dos serviços públicos em Rio Preto, segundo levantamento do Diário da Região.",
+        "Na véspera, quinta-feira (24), o comércio de rua deve abrir das 9h às 16h, e os shoppings das 10h às 18h. As agências bancárias terão atendimento presencial só das 9h às 11h. No dia 25, comércio e bancos ficam fechados.",
+        "Na saúde, as Unidades Básicas de Saúde (UBSs) fecham nos dois dias. As UPAs funcionam normalmente, 24 horas, para urgência e emergência. Os agendamentos de telemedicina vão até as 19h."
+      ],
+      "fonte": "Diário da Região",
+      "link": "https://www.diariodaregiao.com.br/cidades",
+      "imagem": "https://riopretoinforma.github.io/midia/fotos/2026-12-23/arvore-natal-shopping-leonie-giardini-unsplash.jpg",
+      "foto": "https://riopretoinforma.github.io/midia/fotos/2026-12-23/arvore-natal-shopping-leonie-giardini-unsplash.jpg",
+      "credito_foto": "Imagem ilustrativa: Leonie Giardini/Unsplash"
+    },
+    {
       "id": "2026-12-22-festival-teatro-pra-crianca-2027",
       "data": "2026-12-22",
       "editoria": "CULTURA",

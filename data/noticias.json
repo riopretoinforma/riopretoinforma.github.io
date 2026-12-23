@@ -1,6 +1,27 @@
 {
   "noticias": [
     {
+      "id": "2026-12-23-cobranca-licitacao-radares-11-milhoes",
+      "data": "2026-12-23",
+      "editoria": "COBRANÇA",
+      "destaque": true,
+      "titulo": "Rio Preto abre licitação de até R$ 11,3 milhões para radares e prevê 20 novos aparelhos de sinal vermelho",
+      "resumo": "Prefeitura não informou o valor do contrato atual, que tem 14 aditivos; novo edital veio depois de o Tribunal de Contas suspender o primeiro, de R$ 9,3 milhões.",
+      "fonte": "Diário da Região",
+      "link": "https://www.diariodaregiao.com.br/m/nova-licitacao-de-r-11-3-mi-amplia-radares-semaforicos.1796265041357",
+      "imagem": "https://riopretoinforma.github.io/midia/fotos/2026-12-23/semaforo-camera-eliobed-suarez-unsplash.jpg",
+      "foto": "https://riopretoinforma.github.io/midia/fotos/2026-12-23/semaforo-camera-eliobed-suarez-unsplash.jpg",
+      "credito_foto": "Imagem ilustrativa: Eliobed Suarez/Unsplash",
+      "texto": [
+        "A Prefeitura de Rio Preto abriu nova licitação para alugar equipamentos de fiscalização eletrônica de trânsito, com gasto previsto de até R$ 11,3 milhões por um ano, segundo o Diário da Região. O contrato prevê 20 novos aparelhos que flagram avanço de sinal vermelho, parada sobre a faixa de pedestre e conversões proibidas.",
+        "Os 45 pontos de controle de velocidade continuam os mesmos: 21 radares fixos, 12 mistos e 12 com painel que mostra a velocidade. A licitação também inclui 27 lombadas eletrônicas, que não multam. As propostas serão abertas em 15 de janeiro, e a nova contratação deve começar em maio.",
+        "É a segunda tentativa. Em abril, a gestão do prefeito Coronel Fábio Candido (PL) lançou concorrência estimada em R$ 9,3 milhões, que foi suspensa pelo Tribunal de Contas do Estado. O novo edital foi refeito a partir das determinações do TCE e já recebeu um pedido de impugnação, que questiona regras capazes de limitar a concorrência.",
+        "O contrato atual, com a empresa Pró-Sinalização, é de 2021 e tem 14 aditivos. Segundo a Prefeitura, ele está defasado e foi prorrogado até o limite da lei, até abril. Pelo Portal da Transparência, a empresa recebeu R$ 2,8 milhões neste ano.",
+        "O que diz a Prefeitura: o secretário de Trânsito, Ederson Pinha, afirma que houve aumento perigoso no desrespeito ao sinal vermelho e que os novos aparelhos são para proteger pedestres e motociclistas, não para multar quem anda certo. A Prefeitura diz ainda que as infrações registradas caíram cerca de 18% em 2026 e que a arrecadação com multas foi de R$ 13,7 milhões até novembro, contra R$ 18,4 milhões em todo o ano de 2025.",
+        "O que falta explicar: a Prefeitura não informou o valor do contrato atual, nem onde serão instalados os 20 novos aparelhos de sinal vermelho, nem por que a estimativa subiu de R$ 9,3 milhões para R$ 11,3 milhões."
+      ]
+    },
+    {
       "id": "2026-12-22-natal-luz-luzes-apagadas-zona-norte",
       "data": "2026-12-22",
       "editoria": "COBRANÇA",

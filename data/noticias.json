@@ -1,6 +1,43 @@
 {
   "noticias": [
     {
+      "id": "2026-12-24-alerta-vermelho-calor-rio-preto-37-7",
+      "data": "2026-12-24",
+      "editoria": "SERVIÇO",
+      "destaque": true,
+      "titulo": "Alerta vermelho de calor: Rio Preto bate 37,7°C, a maior temperatura do ano",
+      "resumo": "Inmet emitiu aviso de grande perigo para a onda de calor, que vale até segunda-feira (28); máximas podem chegar a 38°C no Natal",
+      "fonte": "Diário da Região e Inmet",
+      "link": "https://www.diariodaregiao.com.br/cidades",
+      "imagem": "https://riopretoinforma.github.io/midia/fotos/2026-12-24/termometro-calor-tinkerman-unsplash.jpg",
+      "foto": "https://riopretoinforma.github.io/midia/fotos/2026-12-24/termometro-calor-tinkerman-unsplash.jpg",
+      "credito_foto": "Imagem ilustrativa: Tinker Man/Unsplash",
+      "texto": [
+        "Rio Preto registrou na tarde de quarta-feira (23) a maior temperatura do ano: 37,7°C, medidos pela estação da Cetesb, segundo o Diário da Região.",
+        "A previsão para esta quinta (24) e para o Natal, sexta (25), indica máximas de até 38°C, com chance de pancadas rápidas de chuva no fim da tarde. Não há previsão de tempestades fortes.",
+        "O Instituto Nacional de Meteorologia (Inmet) emitiu aviso vermelho, de grande perigo, para a onda de calor que atinge áreas de vários estados, incluindo São Paulo e a região de Rio Preto. O aviso vale até as 18h de segunda-feira (28). Segundo o Inmet, as temperaturas podem ficar pelo menos 5°C acima da média por mais de cinco dias seguidos.",
+        "O calor representa risco à saúde, principalmente para crianças, recém-nascidos e idosos. A recomendação é beber água ao longo do dia, evitar o sol entre 10h e 16h, usar roupas leves e não deixar crianças ou animais dentro de carros."
+      ]
+    },
+    {
+      "id": "2026-12-24-reeducandos-semiaberto-zeladoria-rio-preto",
+      "data": "2026-12-24",
+      "editoria": "CIDADE",
+      "destaque": false,
+      "titulo": "30 presos do semiaberto vão fazer poda e coleta de galhos em Rio Preto a partir de janeiro",
+      "resumo": "Reeducandos vão reforçar a Secretaria de Serviços Gerais na poda, rastelagem e coleta de resíduos verdes",
+      "fonte": "Prefeitura de Rio Preto, via Diário da Região",
+      "link": "https://www.diariodaregiao.com.br/cidades",
+      "imagem": "https://riopretoinforma.github.io/midia/fotos/2026-12-24/poda-arvore-masters25-unsplash.jpg",
+      "foto": "https://riopretoinforma.github.io/midia/fotos/2026-12-24/poda-arvore-masters25-unsplash.jpg",
+      "credito_foto": "Imagem ilustrativa: masters25/Unsplash",
+      "texto": [
+        "A Prefeitura de Rio Preto vai contar com 30 reeducandos do regime semiaberto nos serviços de zeladoria urbana a partir da primeira quinzena de janeiro de 2027.",
+        "Eles vão trabalhar na poda, rastelagem e coleta de galhos e resíduos verdes em diferentes regiões da cidade, com a Secretaria Municipal de Serviços Gerais.",
+        "Segundo a Prefeitura, a medida aumenta a capacidade de atendimento num período de chuva e crescimento da vegetação e ajuda na reinserção social dos presos pelo trabalho. A Prefeitura não informou o custo nem quais bairros serão atendidos primeiro."
+      ]
+    },
+    {
       "id": "2026-12-23-autorizacao-viagem-menores-recorde-rio-preto",
       "data": "2026-12-23",
       "editoria": "SERVIÇO",

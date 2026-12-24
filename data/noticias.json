@@ -1,6 +1,43 @@
 {
   "noticias": [
     {
+      "id": "2026-12-24-cobranca-licitacao-radares-11-3-milhoes",
+      "data": "2026-12-24",
+      "editoria": "COBRANÇA",
+      "destaque": true,
+      "titulo": "Radares: Prefeitura de Rio Preto abre licitação de R$ 11,3 milhões, R$ 2 milhões a mais que em abril",
+      "resumo": "Disputa anterior, de R$ 9,3 milhões, foi suspensa pelo Tribunal de Contas; contrato atual, de 2021, tem 14 aditivos e a Prefeitura não informou o valor",
+      "fonte": "Diário da Região e Prefeitura de Rio Preto",
+      "link": "https://www.diariodaregiao.com.br/politica",
+      "imagem": "https://riopretoinforma.github.io/midia/fotos/2026-12-24/radar-semaforo-eliobed-suarez-unsplash.jpg",
+      "foto": "https://riopretoinforma.github.io/midia/fotos/2026-12-24/radar-semaforo-eliobed-suarez-unsplash.jpg",
+      "credito_foto": "Imagem ilustrativa: Eliobed Suarez/Unsplash",
+      "texto": [
+        "A Prefeitura de Rio Preto abriu nova licitação para alugar equipamentos de fiscalização eletrônica de trânsito. A despesa prevista é de até R$ 11,3 milhões por um ano, segundo o Diário da Região. A abertura das propostas está marcada para 15 de janeiro.",
+        "O edital inclui 20 novos aparelhos semafóricos, que flagram avanço de sinal vermelho, parada sobre a faixa de pedestre e conversões proibidas. Os 45 radares de velocidade continuam: 21 fixos, 12 mistos e 12 com display. A licitação também prevê 27 lombadas eletrônicas.",
+        "Em abril, a gestão do prefeito Coronel Fábio Candido (PL) tinha lançado a mesma concorrência com estimativa de R$ 9,3 milhões. O Tribunal de Contas do Estado (TCE-SP) suspendeu a disputa e mandou revisar o edital. A nova versão ficou R$ 2 milhões mais cara.",
+        "O contrato atual, com a empresa Pró-Sinalização, foi assinado em 2021, já tem 14 aditivos e foi prorrogado até abril de 2027. Pelo Portal da Transparência, a Prefeitura pagou R$ 2,8 milhões à empresa neste ano. A Prefeitura diz que o contrato está defasado e que a nova contratação é obrigatória para continuar o monitoramento.",
+        "O que falta explicar: a assessoria não informou o valor total do contrato atual, nem por que a estimativa subiu R$ 2 milhões depois da revisão pedida pelo TCE."
+      ]
+    },
+    {
+      "id": "2026-12-24-bandeira-verde-conta-de-luz-janeiro",
+      "data": "2026-12-24",
+      "editoria": "ECONOMIA",
+      "destaque": false,
+      "titulo": "Conta de luz segue sem taxa extra em janeiro com bandeira verde",
+      "resumo": "Aneel manteve a bandeira tarifária verde para janeiro",
+      "fonte": "Aneel, via Diário da Região",
+      "link": "https://www.diariodaregiao.com.br/politica",
+      "imagem": "https://riopretoinforma.github.io/midia/fotos/2026-12-24/lampada-thiago-japyassu-unsplash.jpg",
+      "foto": "https://riopretoinforma.github.io/midia/fotos/2026-12-24/lampada-thiago-japyassu-unsplash.jpg",
+      "credito_foto": "Imagem ilustrativa: Thiago Japyassu/Unsplash",
+      "texto": [
+        "A Agência Nacional de Energia Elétrica (Aneel) manteve a bandeira tarifária verde para janeiro. Com isso, a conta de luz não terá cobrança extra no mês, segundo o Diário da Região.",
+        "A bandeira verde indica condições favoráveis de geração de energia. Nas bandeiras amarela e vermelha, a conta tem acréscimo a cada 100 kWh consumidos."
+      ]
+    },
+    {
       "id": "2026-12-24-alerta-vermelho-calor-rio-preto-37-7",
       "data": "2026-12-24",
       "editoria": "SERVIÇO",

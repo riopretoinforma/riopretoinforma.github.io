@@ -1,6 +1,26 @@
 {
   "noticias": [
     {
+      "id": "2026-12-25-cobranca-servidores-camara-repor-horas",
+      "data": "2026-12-25",
+      "editoria": "COBRANÇA",
+      "destaque": true,
+      "titulo": "Servidores que foram à Câmara na votação do pacote terão de repor 4 horas; Prefeitura não diz quantos faltaram",
+      "resumo": "Portaria publicada no dia 23 permite reposição espontânea, em horário definido pela chefia; sessão de 16/12 teve 230 pessoas nas galerias",
+      "fonte": "Diário da Região e Diário Oficial de Rio Preto",
+      "link": "https://www.diariodaregiao.com.br/m/servidores-que-foram-a-sessao-terao-de-compensar-horas.1796265041408",
+      "imagem": "https://riopretoinforma.github.io/midia/feed/2026-12-25/car-cobranca-servidores-25-01.jpg",
+      "foto": "https://riopretoinforma.github.io/midia/feed/2026-12-25/car-cobranca-servidores-25-01.jpg",
+      "credito_foto": "Foto de arquivo (2025): Prefeitura de Rio Preto/Wikimedia Commons, CC BY 2.0",
+      "texto": [
+        "Os servidores municipais de Rio Preto que deixaram o trabalho para acompanhar a sessão da Câmara de 16 de dezembro terão de repor as horas. A regra está em portaria do secretário de Administração, Frederico Duarte, publicada no Diário Oficial na quarta-feira (23), segundo o Diário da Região.",
+        "Naquele dia, a Câmara aprovou, em sessão extraordinária que foi das 13h às 23h30, o pacote de oito projetos do prefeito Coronel Fábio Candido (PL) que beneficiou parte do funcionalismo. As galerias receberam 230 pessoas, de acordo com a Diretoria Geral da Câmara. A maioria apoiava os projetos, e muitos usavam camiseta da Associação dos Guardas Municipais.",
+        "Segundo a assessoria da Prefeitura, a portaria foi editada diante do comparecimento de servidores \"ainda não identificados na sua plenitude\" e permite que cada um reponha, espontaneamente, quatro horas de trabalho, em dias e horários definidos pela chefia imediata.",
+        "A Prefeitura não informou quantos servidores terão de fazer a compensação nem como a reposição será conferida.",
+        "O pacote tem impacto estimado de R$ 42,2 milhões em 2028, segundo a Secretaria da Fazenda. As leis foram sancionadas na segunda-feira (21). O ponto mais disputado foi a mudança nas tabelas de vencimentos e as gratificações para auditores fiscais, procuradores e guardas municipais."
+      ]
+    },
+    {
       "id": "2026-12-25-natal-calor-40-graus-cuidados-atendimento",
       "data": "2026-12-25",
       "editoria": "SERVIÇO",

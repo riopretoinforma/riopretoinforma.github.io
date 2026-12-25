@@ -1,6 +1,27 @@
 {
   "noticias": [
     {
+      "id": "2026-12-26-o-que-abre-fim-de-semana-3-cidades",
+      "data": "2026-12-26",
+      "editoria": "SERVIÇO",
+      "destaque": true,
+      "titulo": "O que abre no fim de semana em Rio Preto, Mirassol e Bady Bassitt",
+      "resumo": "UBSs fechadas e UPAs 24h em Rio Preto; Cidade da Criança e Júpiter só no domingo; Mirassol sem ônibus no sábado",
+      "fonte": "Prefeituras de Rio Preto, Mirassol e Bady Bassitt",
+      "link": "https://www.riopreto.sp.gov.br/noticias/confira-o-que-abre-e-fecha-no-feriado-de-natal",
+      "imagem": "https://riopretoinforma.github.io/midia/feed/2026-12-26/car-fim-de-semana-26-01.jpg",
+      "foto": "https://riopretoinforma.github.io/midia/feed/2026-12-26/car-fim-de-semana-26-01.jpg",
+      "credito_foto": "Represa de Rio Preto. Ricardo Boni/MTur, domínio público",
+      "texto": [
+        "Saúde em Rio Preto: as UBSs ficam fechadas até domingo (27). As UPAs Jaguaré, Tangará, Santo Antônio e Norte atendem 24 horas. A Farmácia Municipal Central abre das 8h às 14h no sábado e no domingo, e a telemedicina (0800 77 22 123) agenda até as 19h.",
+        "Serviços: no sábado (26), os ônibus rodam com a tabela de sábado e, no domingo (27), com a de domingo e feriado. Poupatempo, Ganha Tempo e o atendimento do SeMAE ficam fechados no sábado. O Shopping Azul abre no sábado das 8h às 15h e fecha no domingo. A cobrança do Estacione Digital (Área Azul) está suspensa até sábado (26).",
+        "Lazer em Rio Preto: os Parques Ecológicos Norte e Sul, a Cidade da Criança, o Júpiter Olímpico e as piscinas públicas ficam fechados no sábado. No domingo (27), os parques ecológicos reabrem, a Cidade da Criança funciona das 9h às 17h, o Júpiter das 8h às 22h e as piscinas dos centros esportivos das 8h às 11h e das 14h às 17h. Teatros e bibliotecas só reabrem na segunda-feira (28).",
+        "Mirassol: a Prefeitura informou que não haverá transporte coletivo no sábado (26).",
+        "Bady Bassitt: o Pronto Atendimento Alcimino Assis Lourenço funciona 24 horas. O Parque Ecológico abre no sábado das 14h às 20h e no domingo das 10h às 20h.",
+        "O calor segue forte: o alerta vermelho do Inmet para a região vale até segunda-feira (28). Beba água e evite o sol do fim da manhã ao meio da tarde."
+      ]
+    },
+    {
       "id": "2026-12-25-cobranca-servidores-camara-repor-horas",
       "data": "2026-12-25",
       "editoria": "COBRANÇA",

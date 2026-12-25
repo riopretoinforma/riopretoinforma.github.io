@@ -1,6 +1,26 @@
 {
   "noticias": [
     {
+      "id": "2026-12-25-natal-calor-40-graus-cuidados-atendimento",
+      "data": "2026-12-25",
+      "editoria": "SERVIÇO",
+      "destaque": true,
+      "titulo": "Natal de até 40°C: como passar o feriado no calor e onde ter atendimento em Rio Preto, Mirassol e Bady",
+      "resumo": "Alerta vermelho do Inmet vale até domingo (28); Rio Preto tem UPAs 24 horas e Bady Bassitt mantém o Pronto Atendimento aberto dia e noite",
+      "fonte": "Inmet, Prefeitura de Mirassol, Prefeitura de Bady Bassitt e Diário da Região",
+      "link": "https://www.diariodaregiao.com.br/m/inmet-emite-aviso-vermelho-de-grande-perigo-devido-ao-calor-intenso.1796265041378",
+      "imagem": "https://riopretoinforma.github.io/midia/feed/2026-12-25/car-calor-natal-25-01.jpg",
+      "foto": "https://riopretoinforma.github.io/midia/feed/2026-12-25/car-calor-natal-25-01.jpg",
+      "credito_foto": "Imagem ilustrativa: Unsplash",
+      "texto": [
+        "O Natal deste ano é de calor extremo no noroeste paulista. O Instituto Nacional de Meteorologia (Inmet) mantém aviso vermelho, de grande perigo, para toda a região de Rio Preto até domingo (28), segundo o Diário da Região.",
+        "A previsão publicada no site da Prefeitura de Mirassol indica máxima de 40°C nesta sexta-feira (25). Rio Preto já registrou 37,7°C nesta semana, a maior temperatura do ano.",
+        "A orientação é beber água ao longo do dia, evitar o sol do fim da manhã ao meio da tarde, usar roupas leves e redobrar o cuidado com crianças, idosos e animais.",
+        "Em Rio Preto, as UBSs estão fechadas no feriado e as UPAs atendem 24 horas. Os ônibus circulam com a tabela de domingo, e o comércio e os bancos não abrem.",
+        "Em Bady Bassitt, o Pronto Atendimento Alcimino Assis Lourenço funciona 24 horas por dia durante o recesso, e a farmácia do PA abre todos os dias, das 7h às 19h, segundo a Prefeitura."
+      ]
+    },
+    {
       "id": "2026-12-24-cobranca-licitacao-radares-11-3-milhoes",
       "data": "2026-12-24",
       "editoria": "COBRANÇA",

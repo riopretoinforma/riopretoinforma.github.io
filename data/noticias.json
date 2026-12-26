@@ -1,6 +1,27 @@
 {
   "noticias": [
     {
+      "id": "2026-12-26-cobranca-pernilongos-bairros-rocada",
+      "data": "2026-12-26",
+      "editoria": "COBRANÇA",
+      "destaque": true,
+      "titulo": "Pernilongos tomam bairros de Rio Preto; moradores cobram roçada e limpeza de bueiros, e Prefeitura não dá data",
+      "resumo": "Jardim Nunes, Fraternidade e Vila Pompeia relatam infestação; cidade tem 6.330 casos de dengue confirmados em 2026",
+      "fonte": "Diário da Região",
+      "link": "https://www.diariodaregiao.com.br/m/pernilongos-infestam-bairros-e-moradores-cobram-providencias.1796265041442",
+      "imagem": "https://riopretoinforma.github.io/midia/feed/2026-12-26/car-cobranca-pernilongos-26-01.jpg",
+      "foto": "https://riopretoinforma.github.io/midia/feed/2026-12-26/car-cobranca-pernilongos-26-01.jpg",
+      "credito_foto": "Imagem ilustrativa: Unsplash",
+      "texto": [
+        "Moradores de vários bairros de Rio Preto relatam infestação de pernilongos e mosquitos com o calor, as chuvas, o mato alto e a água parada, segundo reportagem do Diário da Região. As reclamações vêm do Jardim Nunes, na região Norte, dos bairros Fraternidade I e II, da Vila Pompeia, na região Leste, e também do Aroeira II, Bela Vista, São Thomaz e Jardim Santa Luzia.",
+        "No Jardim Nunes, moradores apontam bueiros entupidos com folhas e galhos, mato alto na Avenida Anselmo Liso e na rotatória com a Avenida Augusto Buffulin e uma cratera na avenida. Quando chove, a enxurrada alaga a rua. No Fraternidade, a queixa é de mato alto em praças, terrenos e calçadas.",
+        "Em nota, a Prefeitura informou que vai verificar e incluir na programação os locais que precisarem de roçada e limpeza. No Fraternidade, disse que a roçada das praças e do canteiro central já está sendo feita pela Subprefeitura de Engenheiro Schmitt. O Semae disse que vai ao Jardim Nunes checar as bocas de lobo obstruídas e que fará vistoria na cratera e no piscinão citado pelos moradores.",
+        "O que não foi informado: quando a roçada e a limpeza dos bueiros vão chegar a cada bairro que reclamou.",
+        "O risco não é só o incômodo. Pelo boletim de 21 de dezembro, Rio Preto teve 12.428 notificações de dengue em 2026, com 6.330 casos confirmados e 394 em investigação. A chikungunya teve 50 casos confirmados.",
+        "A Secretaria de Saúde lembra que o Aedes aegypti, transmissor da dengue, pica mais de dia e se cria em vasos, pneus, garrafas e caixas com água. O pernilongo comum (Culex) é mais ativo à noite. Eliminar a água parada é a principal medida. A partir deste ano, a Vigilância Ambiental também vai monitorar o Culex com armadilhas luminosas."
+      ]
+    },
+    {
       "id": "2026-12-26-o-que-abre-fim-de-semana-3-cidades",
       "data": "2026-12-26",
       "editoria": "SERVIÇO",

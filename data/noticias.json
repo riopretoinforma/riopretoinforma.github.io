@@ -1,6 +1,25 @@
 {
   "noticias": [
     {
+      "id": "2026-12-26-natalidade-rio-preto-sobe-2025",
+      "data": "2026-12-26",
+      "editoria": "CIDADE",
+      "destaque": false,
+      "titulo": "Nascimentos voltam a subir em Rio Preto depois de seis anos de queda",
+      "resumo": "Alta foi de 2,1% em 2025, segundo dados do IBGE; média de filhos por mulher passou de 1,37 para 1,41, ainda abaixo da reposição",
+      "fonte": "Diário da Região, com dados do IBGE",
+      "link": "https://www.diariodaregiao.com.br/m/taxa-de-natalidade-em-rio-preto-sobe-apos-6-anos.1796265041439",
+      "imagem": "https://riopretoinforma.github.io/midia/stories/2026-12-26/story-natalidade-rio-preto-sobe-2025.jpg",
+      "foto": "https://riopretoinforma.github.io/midia/stories/2026-12-26/story-natalidade-rio-preto-sobe-2025.jpg",
+      "credito_foto": "Imagem ilustrativa: Nathan Dumlao/Unsplash",
+      "texto": [
+        "O número de nascimentos voltou a crescer em Rio Preto em 2025, depois de seis anos seguidos de queda, segundo dados do IBGE divulgados nesta semana e publicados pelo Diário da Região. A alta foi de 2,1% em relação a 2024.",
+        "A taxa de fecundidade também subiu, de 38,32 para 39,11 nascimentos para cada mil mulheres em idade fértil, mas segue abaixo dos 45,03 de 2018, o maior índice da série.",
+        "A média de filhos por mulher ficou em 1,41 em 2025, ante 1,37 em 2024. O número continua abaixo do nível de reposição da população, estimado em 2,1 filhos por mulher.",
+        "As mães também estão tendo filhos mais tarde: a idade média da maternidade passou de 27,5 anos em 2016 para 28,6 anos em 2025."
+      ]
+    },
+    {
       "id": "2026-12-26-sao-silvestrinha-engenheiro-schmitt",
       "data": "2026-12-26",
       "editoria": "CIDADE",

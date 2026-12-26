@@ -1,6 +1,25 @@
 {
   "noticias": [
     {
+      "id": "2026-12-26-recorde-calor-38-3",
+      "data": "2026-12-26",
+      "editoria": "CLIMA",
+      "destaque": true,
+      "titulo": "Rio Preto bate novo recorde de calor: 38,3°C neste sábado",
+      "resumo": "Marca da Cetesb às 15h superou os 38°C do Natal; sensação térmica passou de 41°C e o calor deve seguir pelos próximos dias",
+      "fonte": "Diário da Região, com dados da Cetesb e do Climatempo",
+      "link": "https://www.diariodaregiao.com.br/m/rio-preto-bate-recorde-de-calor-com-38-3-c-e-populacao-lota-piscinas-para-amenizar-altas-temperaturas.1796265041483",
+      "imagem": "https://riopretoinforma.github.io/midia/feed/2026-12-26/feed-recorde-calor-38-3-26.jpg",
+      "foto": "https://riopretoinforma.github.io/midia/feed/2026-12-26/feed-recorde-calor-38-3-26.jpg",
+      "credito_foto": "Imagem ilustrativa: Rajiv Bajaj/Unsplash",
+      "texto": [
+        "Rio Preto teve um novo recorde de temperatura máxima neste sábado (26). Os termômetros da Cetesb marcaram 38,3°C às 15h, acima dos 37,7°C de quarta-feira (23) e dos 38°C do dia de Natal (25), segundo o Diário da Região.",
+        "Pelo Climatempo, a sensação térmica tem ficado cerca de três graus acima da temperatura medida, o que pode ter levado a percepção de calor a mais de 41°C neste sábado.",
+        "O calor não deve dar trégua: a previsão é de tempo estável e temperaturas altas pelos próximos três dias, com um sistema de alta pressão dificultando a formação de nuvens de chuva. O alerta de calor vale até segunda-feira (28).",
+        "Clubes e o Sesc Rio Preto têm registrado piscinas lotadas. A recomendação é beber água ao longo do dia, evitar o sol entre 10h e 16h e não nadar em represas, rios e lagos sem segurança."
+      ]
+    },
+    {
       "id": "2026-12-26-natalidade-rio-preto-sobe-2025",
       "data": "2026-12-26",
       "editoria": "CIDADE",

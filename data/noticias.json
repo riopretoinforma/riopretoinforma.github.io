@@ -1,6 +1,24 @@
 {
   "noticias": [
     {
+      "id": "2026-12-26-sao-silvestrinha-engenheiro-schmitt",
+      "data": "2026-12-26",
+      "editoria": "CIDADE",
+      "destaque": false,
+      "titulo": "24ª São Silvestrinha de Engenheiro Schmitt é neste domingo (27), às 7h; kits saem hoje até 16h",
+      "resumo": "Prova de 5 km tem corrida e caminhada; SJR-365 fica totalmente fechada das 3h às 11h no trecho da largada",
+      "fonte": "Prefeitura de São José do Rio Preto",
+      "link": "https://www.riopreto.sp.gov.br/noticias/retirada-de-kits-da-sao-silvestrinha-sera-neste-sabado-em-schmitt",
+      "imagem": "https://riopretoinforma.github.io/midia/stories/2026-12-26/story-sao-silvestrinha-schmitt-27.jpg",
+      "foto": "https://riopretoinforma.github.io/midia/stories/2026-12-26/story-sao-silvestrinha-schmitt-27.jpg",
+      "credito_foto": "Distrito de Engenheiro Schmitt. Ricardo Boni/MTur, domínio público",
+      "texto": [
+        "A 24ª São Silvestrinha de Engenheiro Schmitt, distrito de Rio Preto, acontece neste domingo (27), às 7h. A prova tem 5 km, nas modalidades corrida e caminhada, com largada e chegada na Praça dos Esportes e da Cultura. A organização pede que os participantes cheguem até as 6h30.",
+        "A retirada dos kits é neste sábado (26), das 9h às 16h, na própria Praça dos Esportes e da Cultura. Quem for buscar o kit deve levar 1 kg de alimento não perecível, que será doado ao Lar Santa Rita de Cássia, o Asilo de Engenheiro Schmitt.",
+        "Trânsito: segundo a Prefeitura, a SJR-365 fica totalmente interditada das 3h às 11h de domingo, entre o Condomínio Maza Residencial e a Rua Otávio Zanetoni. Outras ruas do percurso terão bloqueios a partir das 7h. Quem precisar passar pela região deve usar rotas alternativas."
+      ]
+    },
+    {
       "id": "2026-12-26-cobranca-pernilongos-bairros-rocada",
       "data": "2026-12-26",
       "editoria": "COBRANÇA",

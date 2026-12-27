@@ -1,6 +1,27 @@
 {
   "noticias": [
     {
+      "id": "2026-12-27-cobranca-camara-custo-por-morador-carros",
+      "data": "2026-12-27",
+      "editoria": "COBRANÇA",
+      "destaque": true,
+      "titulo": "Câmara de Rio Preto custa R$ 118,49 por morador em 2026, mais que o dobro de 2022; plano para 2027 prevê 2 carros novos",
+      "resumo": "Legislativo gastou R$ 60 milhões no ano; para 2027, reserva até R$ 416 mil para dois veículos, embora já tenha 20 carros",
+      "fonte": "Diário da Região",
+      "link": "https://www.diariodaregiao.com.br/m/custo-da-camara-por-habitante-tem-salto-em-2026.1796265041507",
+      "imagem": "https://riopretoinforma.github.io/midia/feed/2026-12-27/car-camara-custo-27-01.jpg",
+      "foto": "https://riopretoinforma.github.io/midia/feed/2026-12-27/car-camara-custo-27-01.jpg",
+      "credito_foto": "Imagem ilustrativa: Daniel Dan/Unsplash",
+      "texto": [
+        "Manter a Câmara de Rio Preto, com 23 vereadores, a estrutura administrativa e a atividade legislativa, custou R$ 60 milhões em 2026, segundo levantamento do Diário da Região. Dividido pela população estimada pelo IBGE, de 506.466 habitantes, o gasto é de R$ 118,49 por morador no ano.",
+        "O valor sobe ano a ano: foram R$ 100,31 por habitante em 2025, quando a Casa passou de 17 para 23 vereadores; R$ 75,40 em 2024; e R$ 55,58 em 2022. Em quatro anos, o custo por morador mais que dobrou. O salário dos vereadores subiu 179% para a legislatura de 2025 a 2028, de R$ 5,9 mil para R$ 16,5 mil.",
+        "Dos R$ 60 milhões, R$ 34,1 milhões pagaram salários de vereadores, assessores, servidores e estagiários, e R$ 20 milhões foram para contratos com terceirizadas e serviços. Entre as compras do ano estão 175 poltronas, por R$ 879,1 mil.",
+        "O presidente da Câmara, Luciano Julião (PL), destaca a devolução de R$ 1,5 milhão aos cofres do município nesta semana: \"Esse valor devolvido é a prova de que fizemos uma gestão transparente, com responsabilidade e boa gestão\", disse ao jornal.",
+        "Para 2027, o Plano Anual de Contratações publicado no site da Câmara prevê a compra de dois veículos, sem modelo definido, com gasto de até R$ 416 mil. A Câmara já tem 20 carros. O plano inclui ainda troca de piso estimada em R$ 1,5 milhão, R$ 2 milhões em serviços terceirizados de limpeza, portaria e copa, R$ 500 mil para reparos no prédio e R$ 12,5 mil em coffee breaks. A nova Mesa Diretora, presidida por Rossini Diniz (MDB), assume em 4 de janeiro.",
+        "O que não foi explicado: por que a Câmara precisa de mais dois carros se já tem 20, e qual é o retorno para a população do aumento de gastos."
+      ]
+    },
+    {
       "id": "2026-12-26-recorde-calor-38-3",
       "data": "2026-12-26",
       "editoria": "CLIMA",

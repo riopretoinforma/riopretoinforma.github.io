@@ -1,6 +1,25 @@
 {
   "noticias": [
     {
+      "id": "2026-12-27-ferias-zoo-macacos-samba-mercadao",
+      "data": "2026-12-27",
+      "editoria": "LAZER",
+      "destaque": false,
+      "titulo": "Férias em Rio Preto: Zoo tem atividades sobre macacos até quinta (31) e Mercadão tem samba grátis de terça a quinta",
+      "resumo": "No Zoobotânico, jogos ao ar livre das 9h às 16h; no Mercadão, duas apresentações por dia, das 11h às 13h",
+      "fonte": "Prefeitura de Rio Preto",
+      "link": "https://abcdoabc.com.br/zoobotanico-de-rio-preto-agenda-ferias-dezembro/",
+      "imagem": "https://riopretoinforma.github.io/midia/fotos/2026-12-27/sagui-zoo-isaac-carvalho-unsplash.jpg",
+      "foto": "https://riopretoinforma.github.io/midia/fotos/2026-12-27/sagui-zoo-isaac-carvalho-unsplash.jpg",
+      "credito_foto": "Imagem ilustrativa: Isaac Carvalho/Unsplash",
+      "texto": [
+        "O Zoobotânico Municipal de Rio Preto mantém até quinta-feira (31) a programação de férias do Centro de Educação Ambiental, com jogos e dinâmicas ao ar livre sobre os macacos, a fauna e a conservação. As atividades vão das 9h às 16h, segundo a Secretaria Municipal de Meio Ambiente e Urbanismo.",
+        "Neste domingo (27) o tema é o Jogo dos Cartões: Macacos do Cerrado. De terça (29) a quinta (31), a atividade é Macacos e suas moradias pelo mundo.",
+        "No Mercadão Municipal, o fim de ano tem apresentações gratuitas de samba e pagode das 11h às 13h, nos decks Silva Jardim e Jorge Tibiriçá ao mesmo tempo. Na terça (29) tocam Pagode na Moral e Samba dos Imortais; na quarta (30), Joãozinho do Samba e Roberto Correa; na quinta (31), Gui Fernandes e Lucas.",
+        "As informações são da Prefeitura de Rio Preto, publicadas pelo portal ABC do ABC."
+      ]
+    },
+    {
       "id": "2026-12-27-cobranca-camara-custo-por-morador-carros",
       "data": "2026-12-27",
       "editoria": "COBRANÇA",

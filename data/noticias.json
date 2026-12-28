@@ -1,6 +1,25 @@
 {
   "noticias": [
     {
+      "id": "2026-12-28-o-que-volta-a-abrir-segunda-rio-preto",
+      "data": "2026-12-28",
+      "editoria": "SERVIÇO",
+      "destaque": true,
+      "titulo": "O que volta a abrir nesta segunda (28) em Rio Preto: teatros, bibliotecas, Shopping Azul e Área Azul",
+      "resumo": "Parques Ecológicos Norte e Sul fecham para manutenção nesta segunda; Museu Ferroviário fica fechado até quarta (30)",
+      "fonte": "Prefeitura de Rio Preto",
+      "link": "https://www.riopreto.sp.gov.br/noticias/confira-o-que-abre-e-fecha-no-feriado-de-natal",
+      "imagem": "https://riopretoinforma.github.io/midia/fotos/2026-12-28/biblioteca-susan-q-yin-unsplash.jpg",
+      "foto": "https://riopretoinforma.github.io/midia/fotos/2026-12-28/biblioteca-susan-q-yin-unsplash.jpg",
+      "credito_foto": "Imagem ilustrativa: Susan Q Yin/Unsplash",
+      "texto": [
+        "Depois do feriado de Natal, os serviços municipais de Rio Preto voltam ao horário normal nesta segunda-feira (28), segundo a Prefeitura.",
+        "O Shopping Azul (Shopping Waldemar Alves dos Santos) abre das 8h às 18h e o Shopping HB (Shopping Prefeito Antônio F. de Oliveira), das 5h às 17h. Os teatros municipais Humberto Sinibaldi Neto e Nelson Castro e a Casa de Cultura Dinorath do Valle abrem das 9h às 18h. A Biblioteca Central, a Infantojuvenil, a Sala de Estudos e a Biblioteca Ramal Pinheirinho funcionam das 8h às 17h.",
+        "As UBSs, fechadas de 24 a 27 de dezembro, voltam a atender. A cobrança do Estacione Digital (Área Azul) segue o horário normal nos dias 28, 29 e 30.",
+        "Ficam fechados: os Parques Ecológicos Norte e Sul, nesta segunda (28), para manutenção, e o Museu Ferroviário, de 28 a 30 de dezembro."
+      ]
+    },
+    {
       "id": "2026-12-27-ferias-zoo-macacos-samba-mercadao",
       "data": "2026-12-27",
       "editoria": "LAZER",

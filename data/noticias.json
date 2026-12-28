@@ -1,6 +1,25 @@
 {
   "noticias": [
     {
+      "id": "2026-12-28-cobranca-pontos-hidratacao-vandalismo",
+      "data": "2026-12-28",
+      "editoria": "COBRANÇA",
+      "destaque": true,
+      "titulo": "No auge do calor, dois pontos de hidratação de Rio Preto estão fora de uso por vandalismo; Semae não deu prazo",
+      "resumo": "Estação da avenida Philadelpho, junto ao posto da GCM, e equipamento da Represa foram danificados",
+      "fonte": "Diário da Região, com comunicado do Semae",
+      "link": "https://www.diariodaregiao.com.br/m/atos-de-vandalismo-danificam-pontos-de-hidratacao-em-rio-preto.1796265041516",
+      "imagem": "https://riopretoinforma.github.io/midia/feed/2026-12-28/car-hidratacao-vandalismo-28-01.jpg",
+      "foto": "https://riopretoinforma.github.io/midia/feed/2026-12-28/car-hidratacao-vandalismo-28-01.jpg",
+      "credito_foto": "Imagem ilustrativa: Deborah L Carlson/Unsplash",
+      "texto": [
+        "Dois pontos de hidratação de Rio Preto foram alvo de vandalismo e estão fora de funcionamento, informou o Semae em comunicado publicado pelo Diário da Região no domingo (27). Um fica na avenida Philadelpho, junto ao posto da Guarda Civil Municipal, e o outro na Represa.",
+        "Na unidade da Philadelpho, que ainda estava em fase de testes, foi preciso fechar o registro interno da Central de Produção de Hidratação, o que interrompeu o abastecimento. O equipamento da Represa também foi danificado e vai passar por manutenção. Segundo o Semae, os dois ficam indisponíveis até o fim dos reparos.",
+        "Os danos acontecem na semana em que Rio Preto bateu recorde de calor, com 38,3°C no sábado (26), e em que a Defesa Civil alerta para calor forte e risco de temporais.",
+        "O que não foi explicado: quando os dois pontos voltam a funcionar e se haverá reforço na vigilância para evitar novos ataques, inclusive no equipamento que fica ao lado de um posto da GCM."
+      ]
+    },
+    {
       "id": "2026-12-28-o-que-volta-a-abrir-segunda-rio-preto",
       "data": "2026-12-28",
       "editoria": "SERVIÇO",

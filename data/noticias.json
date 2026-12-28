@@ -1,6 +1,25 @@
 {
   "noticias": [
     {
+      "id": "2026-12-28-648-vagas-emprego-rio-preto",
+      "data": "2026-12-28",
+      "editoria": "EMPREGO",
+      "destaque": false,
+      "titulo": "Rio Preto tem 648 vagas de emprego nesta segunda (28); auxiliar de logística lidera com 102",
+      "resumo": "Cadastro e candidatura são grátis pela internet ou no Poupatempo, Ganha Tempo, Secretaria do Trabalho e Subprefeitura de Schmitt",
+      "fonte": "Prefeitura de Rio Preto",
+      "link": "https://www.riopreto.sp.gov.br/noticias/vagas-de-emprego-em-rio-preto-nesta-segunda-feira-28-de-dezembro",
+      "imagem": "https://riopretoinforma.github.io/midia/fotos/2026-12-28/estoque-ruchindra-gunasekara-unsplash.jpg",
+      "foto": "https://riopretoinforma.github.io/midia/fotos/2026-12-28/estoque-ruchindra-gunasekara-unsplash.jpg",
+      "credito_foto": "Imagem ilustrativa: Ruchindra Gunasekara/Unsplash",
+      "texto": [
+        "O serviço gratuito de intermediação de mão de obra da Prefeitura de Rio Preto tem 648 vagas de emprego abertas nesta segunda-feira (28), em várias áreas e níveis de escolaridade.",
+        "As vagas com mais oportunidades são: auxiliar de logística (102), atendente (81), auxiliar de limpeza (39), vendedor (32), repositor (31), auxiliar de estoque (28), auxiliar de expedição (28), auxiliar de produção (17), operador de caixa (15) e cozinheiro (13).",
+        "Pela internet, no Balcão de Empregos da Prefeitura, dá para consultar as vagas, cadastrar o currículo e se candidatar.",
+        "O atendimento presencial é feito no Poupatempo (rua Antônio de Godoy, 3033, Centro, das 9h às 17h), no Ganha Tempo Cidadão (avenida Alfredo Antônio de Oliveira, 2077, Jardim Planalto, das 10h às 19h), na Secretaria do Trabalho e Emprego (rua Pedro Amaral, 1282, Parque Industrial, das 8h às 17h) e na Subprefeitura de Engenheiro Schmitt (rua Voluntários da Pátria, 350, Centro, das 9h às 15h). Informações pelo telefone (17) 3211-4950 ou pelo WhatsApp (17) 99739-8710."
+      ]
+    },
+    {
       "id": "2026-12-28-cobranca-pontos-hidratacao-vandalismo",
       "data": "2026-12-28",
       "editoria": "COBRANÇA",

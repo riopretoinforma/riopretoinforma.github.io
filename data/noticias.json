@@ -1,6 +1,45 @@
 {
   "noticias": [
     {
+      "id": "2026-12-29-o-que-abre-e-fecha-ano-novo-rio-preto",
+      "data": "2026-12-29",
+      "editoria": "SERVIÇO",
+      "destaque": true,
+      "titulo": "O que abre e fecha no feriado de Ano-Novo em Rio Preto",
+      "resumo": "UBSs fecham de 31/12 a 3/1; UPAs seguem 24 horas; ônibus com tabela de sábado e de domingo; Área Azul sem cobrança",
+      "fonte": "Prefeitura de Rio Preto",
+      "link": "https://www.riopreto.sp.gov.br/noticias/confira-o-que-abre-e-fecha-no-feriado-de-ano-novo-1",
+      "imagem": "https://riopretoinforma.github.io/midia/feed/2026-12-30/car-feriado-ano-novo-rio-preto-30-01.jpg",
+      "foto": "https://riopretoinforma.github.io/midia/feed/2026-12-30/car-feriado-ano-novo-rio-preto-30-01.jpg",
+      "credito_foto": "Imagem ilustrativa: Jonnica Hill/Unsplash",
+      "texto": [
+        "A Prefeitura de Rio Preto divulgou o funcionamento dos serviços no feriado de Ano-Novo, na sexta-feira (1º).",
+        "Saúde: as UBSs ficam fechadas de 31/12 a 3/1. As UPAs Jaguaré, Tangará, Santo Antônio e Norte funcionam 24 horas para urgência e emergência. A Farmácia Municipal Central abre das 8h às 14h de 31/12 a 3/1, e a Farmácia Municipal Norte fica fechada. A telemedicina, pelo 0800 77 22 123, atende até as 19h.",
+        "Ônibus: tabela de sábado em 31/12 e 2/1 e tabela de domingo e feriado em 1º/1 e 3/1.",
+        "Compras: o Shopping Azul abre das 8h às 15h em 31/12 e 2/1 e fecha em 1º/1 e 3/1. O Shopping HB fecha de 31/12 a 3/1. No Mercadão, em 31/12, as bancas fecham às 13h e os bares e restaurantes às 16h; de 1º a 3/1 fica fechado.",
+        "Lazer: o Zoo abre até as 12h em 31/12 e fecha em 1º/1. Os Parques Ecológicos Norte e Sul, a Cidade da Criança e as piscinas públicas fecham de 31/12 a 2/1 e reabrem no domingo (3). Teatros, Casa de Cultura, museu e biblioteca também fecham.",
+        "Serviços: a Área Azul não cobra de 31/12 a 2/1. Poupatempo, Ganha Tempo e o posto de atendimento de Engenheiro Schmitt fecham de 31/12 a 2/1. O call center do SeMAE atende 24 horas."
+      ]
+    },
+    {
+      "id": "2026-12-29-bady-saude-ano-novo-pronto-atendimento",
+      "data": "2026-12-29",
+      "editoria": "BADY BASSITT",
+      "destaque": false,
+      "titulo": "Bady Bassitt mantém Pronto Atendimento 24 horas no Ano-Novo; postos voltam em 4 de janeiro",
+      "resumo": "Farmácia do PA abre todos os dias, das 7h às 19h, durante o recesso",
+      "fonte": "Prefeitura de Bady Bassitt",
+      "link": "https://www.badybassitt.sp.gov.br/portal/noticias/0/3/1416/prefeitura-de-bady-bassitt-divulga-funcionamento-dos-servicos-municipais-durante-o-recesso-de-fim-de-ano",
+      "imagem": "https://riopretoinforma.github.io/midia/stories/2026-12-29/story-bady-saude-ano-novo-pa-24h.jpg",
+      "foto": "https://riopretoinforma.github.io/midia/stories/2026-12-29/story-bady-saude-ano-novo-pa-24h.jpg",
+      "credito_foto": "Imagem ilustrativa: Christina Victoria Craft/Unsplash",
+      "texto": [
+        "Durante o recesso de fim de ano, o Pronto Atendimento Alcimino Assis Lourenço, em Bady Bassitt, funciona 24 horas por dia, todos os dias, segundo a Prefeitura. A farmácia do Pronto Atendimento abre diariamente, das 7h às 19h.",
+        "As ESFs Ana Maria, Pinto Brandão e Palmeiras, o Núcleo de Atendimento Neurodivergente e o Centro de Reabilitação retomam o atendimento normal em 4 de janeiro de 2027.",
+        "Assistência Social, CRAS, CREAS e CadÚnico também voltam em 4 de janeiro. Outras secretarias retomam o atendimento ao público em 18 de janeiro."
+      ]
+    },
+    {
       "id": "2026-12-29-cobranca-upa-norte-furto-cobre",
       "data": "2026-12-29",
       "editoria": "COBRANÇA",

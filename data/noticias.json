@@ -1,6 +1,43 @@
 {
   "noticias": [
     {
+      "id": "2026-12-29-cobranca-upa-norte-furto-cobre",
+      "data": "2026-12-29",
+      "editoria": "COBRANÇA",
+      "destaque": true,
+      "titulo": "Furto de cobre deixa UPA Norte sem nebulização e dentista; Prefeitura não diz quando volta",
+      "resumo": "Um mês depois da promessa de reforço na segurança das UPAs, unidade do Jardim Antunes tem tubulação furtada",
+      "fonte": "Diário da Região e Gazeta de Rio Preto, com informações da Secretaria de Saúde",
+      "link": "https://www.diariodaregiao.com.br/m/furto-de-tubulacao-de-cobre-prejudica-atendimento-na-upa-norte.1796265041530",
+      "imagem": "https://riopretoinforma.github.io/midia/feed/2026-12-29/car-upa-norte-furto-cobre-29-01.jpg",
+      "foto": "https://riopretoinforma.github.io/midia/feed/2026-12-29/car-upa-norte-furto-cobre-29-01.jpg",
+      "credito_foto": "Imagem ilustrativa: Kelsey Todd/Unsplash",
+      "texto": [
+        "Criminosos furtaram parte da tubulação de cobre do sistema de ar comprimido da UPA Norte, em Rio Preto, no domingo (27). Com isso, a nebulização e o atendimento odontológico da unidade foram suspensos, segundo a Secretaria Municipal de Saúde, de acordo com o Diário da Região e a Gazeta de Rio Preto.",
+        "A Secretaria informou que os pacientes desses dois serviços estão sendo encaminhados para unidades de saúde próximas e que a equipe de manutenção foi acionada para fazer os reparos. O caso foi enviado à Divisão Especializada em Investigações Criminais (Deic). A autoria ainda é desconhecida.",
+        "O furto acontece um mês depois de dois episódios de violência contra profissionais de saúde na madrugada de 29 de novembro, um deles na própria UPA Norte. Na época, a Prefeitura informou que não havia guarda da GCM dentro das unidades de madrugada e prometeu que o policiamento nas UPAs seria reforçado.",
+        "O que não foi explicado: quando a nebulização e o dentista voltam a funcionar na UPA Norte, para quais unidades exatamente os pacientes devem ir e se o reforço de segurança prometido em novembro já está em vigor. Na mesma semana, dois pontos de hidratação da cidade também foram alvo de vandalismo."
+      ]
+    },
+    {
+      "id": "2026-12-29-mirassol-fc-pre-temporada-estreia-sao-paulo",
+      "data": "2026-12-29",
+      "editoria": "MIRASSOL",
+      "destaque": false,
+      "titulo": "Mirassol volta aos treinos e estreia em 2027 no dia 10 de janeiro, contra o São Paulo",
+      "resumo": "Elenco se reapresentou no domingo (27), com Mozart no comando; jogo é no Morumbis, pelo Paulistão",
+      "fonte": "Gazeta de Rio Preto",
+      "link": "https://www.gazetaderiopreto.com.br/mirassol-inicia-preparacao-para-2027-com-apenas-14-dias-do-paulistao/",
+      "imagem": "https://riopretoinforma.github.io/midia/stories/2026-12-29/story-mirassol-fc-pre-temporada-2027.jpg",
+      "foto": "https://riopretoinforma.github.io/midia/stories/2026-12-29/story-mirassol-fc-pre-temporada-2027.jpg",
+      "credito_foto": "Imagem ilustrativa: Max Zindel/Unsplash",
+      "texto": [
+        "O Mirassol começou no domingo (27) a preparação para a temporada de 2027, segundo a Gazeta de Rio Preto. O elenco voltou das férias com avaliações físicas e exames médicos.",
+        "O time terá pouco mais de duas semanas de trabalho até a estreia, marcada para domingo, 10 de janeiro, contra o São Paulo, no Morumbis, pelo Campeonato Paulista.",
+        "O trabalho é comandado por Mozart, que inicia a segunda passagem pelo clube. Ele foi o técnico do acesso inédito do Mirassol à Série A do Brasileiro, em 2024."
+      ]
+    },
+    {
       "id": "2026-12-28-sao-silvestrinha-schmitt-1216-participantes",
       "data": "2026-12-28",
       "editoria": "CIDADE",

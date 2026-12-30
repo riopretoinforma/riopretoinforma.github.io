@@ -1,6 +1,27 @@
 {
   "noticias": [
     {
+      "id": "2026-12-30-cobranca-choque-poste-praca-campo-belo",
+      "data": "2026-12-30",
+      "editoria": "CIDADE",
+      "destaque": true,
+      "titulo": "Menino de 12 anos levou choque em poste de praça esportiva; Justiça condena a Prefeitura de Rio Preto",
+      "resumo": "Sentença manda pagar R$ 10 mil. A Prefeitura não disse se vistoriou as outras praças nem se vai recorrer",
+      "fonte": "Diário da Região",
+      "link": "https://www.diariodaregiao.com.br/m/justica-manda-prefeitura-pagar-indenizacao-a-vitima-de-choque.1796265041558",
+      "imagem": "https://riopretoinforma.github.io/midia/fotos/2026-12-30/campo-iluminado-arnold-krausz-unsplash.jpg",
+      "foto": "https://riopretoinforma.github.io/midia/fotos/2026-12-30/campo-iluminado-arnold-krausz-unsplash.jpg",
+      "credito_foto": "Imagem ilustrativa: Arnold Krausz/Unsplash",
+      "texto": [
+        "A Justiça de Rio Preto condenou a Prefeitura a pagar R$ 10 mil por danos morais a um menino de 12 anos que levou um choque em um poste de iluminação de uma praça esportiva do Jardim Campo Belo, segundo o Diário da Região.",
+        "O caso aconteceu em junho de 2025, por volta das 20h35. A criança jogava futebol com amigos, foi buscar a bola na lateral do campo e encostou no poste energizado. Ela ficou presa ao poste e ao alambrado, teve queimaduras na mão e no punho, desmaiou por cerca de 10 minutos e ficou internada no Hospital de Base entre 6 e 7 de junho.",
+        "O juiz Armando Gossn Costantini afastou a culpa da companhia de energia e escreveu que um poste metálico energizado, ao alcance das mãos e ao lado de um campo de futebol, mostra uma omissão da administração. Para ele, manter as instalações elétricas seguras e aterradas é obrigação do município.",
+        "No processo, a Procuradoria do Município alegou que a Prefeitura não sabia do problema antes. A Secretaria de Esportes e Lazer disse que só soube do acidente cerca de três dias depois, por um professor que trabalha no local, e que fez vistoria e reparo.",
+        "O que não foi explicado: a Prefeitura não informou se vistoriou os postes das outras praças esportivas da cidade depois do acidente, nem se vai recorrer da sentença. Em nota, disse apenas que vai adotar as providências cabíveis quando for notificada formalmente, lembrando que o recesso do Judiciário começou em 20 de dezembro.",
+        "A família pedia R$ 30 mil e deve recorrer, segundo o jornal."
+      ]
+    },
+    {
       "id": "2026-12-29-tamandua-bandeira-jardim-alto-alegre",
       "data": "2026-12-29",
       "editoria": "CIDADE",

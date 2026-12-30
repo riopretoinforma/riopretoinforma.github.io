@@ -1,6 +1,24 @@
 {
   "noticias": [
     {
+      "id": "2026-12-29-tamandua-bandeira-jardim-alto-alegre",
+      "data": "2026-12-29",
+      "editoria": "CIDADE",
+      "destaque": false,
+      "titulo": "Tamanduá-bandeira é flagrado nas ruas do Jardim Alto Alegre e levado ao Zoobotânico",
+      "resumo": "Biólogo filmou o animal andando pela calçada na noite de segunda (28)",
+      "fonte": "Diário da Região",
+      "link": "https://www.diariodaregiao.com.br/m/biologo-flagra-tamandua-bandeira-caminhando-por-ruas-de-rio-preto.1796265041573",
+      "imagem": "https://riopretoinforma.github.io/midia/stories/2026-12-29/story-tamandua-bandeira-alto-alegre.jpg",
+      "foto": "https://riopretoinforma.github.io/midia/stories/2026-12-29/story-tamandua-bandeira-alto-alegre.jpg",
+      "credito_foto": "Imagem ilustrativa: Nareeta Martin/Unsplash",
+      "texto": [
+        "Um tamanduá-bandeira foi visto andando pelas ruas do Jardim Alto Alegre, em Rio Preto, na noite de segunda-feira (28), segundo o Diário da Região. O animal foi capturado e levado ao Zoobotânico Municipal.",
+        "Um biólogo que passava pelo local filmou o tamanduá na calçada, perto do Ibama e do Tiro de Guerra. Ele contou ao jornal que ligou várias vezes para a emergência da Polícia Ambiental e não foi atendido.",
+        "Ao ver um animal silvestre na cidade, a orientação é não se aproximar, manter cães afastados e chamar a Polícia Ambiental ou o Corpo de Bombeiros (193)."
+      ]
+    },
+    {
       "id": "2026-12-29-o-que-abre-e-fecha-ano-novo-rio-preto",
       "data": "2026-12-29",
       "editoria": "SERVIÇO",

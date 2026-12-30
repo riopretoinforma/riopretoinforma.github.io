@@ -1,6 +1,26 @@
 {
   "noticias": [
     {
+      "id": "2026-12-30-area-azul-r4-hora-2027",
+      "data": "2026-12-30",
+      "editoria": "SERVIÇO",
+      "destaque": false,
+      "titulo": "Área Azul passa a custar R$ 4 a hora em Rio Preto a partir de 1º de janeiro",
+      "resumo": "Prazo para regularizar sobe de 1 para 5 dias úteis, com taxa única de R$ 36. De 31/12 a 2/1 não há cobrança",
+      "fonte": "Diário da Região, com informações da Emurb",
+      "link": "https://www.diariodaregiao.com.br/m/prefeitura-aumenta-tarifa-da-area-azul-para-r-4-a-hora.1796265041098",
+      "imagem": "https://riopretoinforma.github.io/midia/fotos/2026-12-30/parquimetro-john-cardamone-unsplash.jpg",
+      "foto": "https://riopretoinforma.github.io/midia/fotos/2026-12-30/parquimetro-john-cardamone-unsplash.jpg",
+      "credito_foto": "Imagem ilustrativa: John Cardamone/Unsplash",
+      "texto": [
+        "A partir de 1º de janeiro de 2027, a hora no estacionamento rotativo da Área Azul de Rio Preto passa de R$ 3,50 para R$ 4, segundo a Empresa Municipal de Urbanismo (Emurb). A tarifa estava congelada desde janeiro de 2024; o reajuste de 14,29% segue a inflação (IPCA) acumulada no período.",
+        "O prazo para regularizar o estacionamento sem pagar e evitar multa sobe de 1 para 5 dias úteis. A taxa de regularização pós-uso passa a ser única, de R$ 36, no lugar dos valores de R$ 21 e R$ 31,50.",
+        "Continuam a tolerância de 10 minutos, uma vez por dia, e a gratuidade de até 2 horas para idosos e pessoas com deficiência nas vagas reservadas.",
+        "No feriado, a Prefeitura informou que não haverá cobrança em 31/12, 1º/1 e 2/1.",
+        "A ativação pode ser feita pelo QR Code das placas, pelo aplicativo Estacione Digital, pelo WhatsApp (17) 3202-1414, com fiscais, no comércio credenciado, nas cabines da Emurb ou nos 20 parquímetros."
+      ]
+    },
+    {
       "id": "2026-12-30-cobranca-choque-poste-praca-campo-belo",
       "data": "2026-12-30",
       "editoria": "CIDADE",

@@ -1,6 +1,44 @@
 {
   "noticias": [
     {
+      "id": "2026-12-30-mirassol-hospital-regional-143-mil-atendimentos",
+      "data": "2026-12-30",
+      "editoria": "MIRASSOL",
+      "destaque": false,
+      "titulo": "Hospital Regional São Pedro fez 143 mil atendimentos no 1º ano, diz Prefeitura de Mirassol",
+      "resumo": "Balanço de 2026 cita 238 mil exames, 85 novos profissionais na saúde e duas UBSs ainda em obras, sem data de entrega",
+      "fonte": "Prefeitura de Mirassol",
+      "link": "https://www.mirassol.sp.gov.br/portal/noticias/0/3/9344/mirassol-avanca-em-2026-",
+      "imagem": "https://riopretoinforma.github.io/midia/stories/2026-12-30/story-mirassol-hospital-regional-143-mil.jpg",
+      "foto": "https://riopretoinforma.github.io/midia/stories/2026-12-30/story-mirassol-hospital-regional-143-mil.jpg",
+      "credito_foto": "Imagem ilustrativa: Gonzalo Kenny/Unsplash",
+      "texto": [
+        "O Hospital Regional São Pedro, em Mirassol, fez mais de 143 mil atendimentos e 238 mil exames no primeiro ano de funcionamento, segundo o balanço de 2026 divulgado pela Prefeitura em 29 de dezembro. O hospital também recebeu um aparelho novo de ressonância magnética, comprado com dinheiro do Estado.",
+        "Na rede municipal, a Prefeitura diz ter contratado 85 novos profissionais de saúde e implantado a Tele UPA, com consultas gratuitas por telemedicina 24 horas por dia.",
+        "Duas novas UBSs estão em obras: a do Parque dos Ipês 2, na fase de alvenaria e estrutura, e a do Parque das Flores, na fase de acabamentos. O balanço não informa quando elas serão entregues.",
+        "O texto cita ainda a ampliação da Escola Municipal Luís Carlos Matiel Pires (R$ 8 milhões, ainda na fase de projeto), a troca de 1.964 pontos de iluminação por LED (R$ 2,87 milhões) e a ponte sobre o Córrego do Fundão, na MSS-142 (cerca de R$ 1,3 milhão), em construção."
+      ]
+    },
+    {
+      "id": "2026-12-30-bady-secretarias-reabrem-18-janeiro",
+      "data": "2026-12-30",
+      "editoria": "BADY BASSITT",
+      "destaque": false,
+      "titulo": "Bady Bassitt: maior parte das secretarias só volta a atender em 18 de janeiro",
+      "resumo": "CRAS, CadÚnico, Fundo Social e Meio Ambiente reabrem em 4/1; Pronto Atendimento segue 24 horas",
+      "fonte": "Prefeitura de Bady Bassitt",
+      "link": "https://www.badybassitt.sp.gov.br/portal/noticias/0/3/1416/prefeitura-de-bady-bassitt-divulga-funcionamento-dos-servicos-municipais-durante-o-recesso-de-fim-de-ano",
+      "imagem": "https://riopretoinforma.github.io/midia/stories/2026-12-30/story-bady-secretarias-voltam-18-janeiro.jpg",
+      "foto": "https://riopretoinforma.github.io/midia/stories/2026-12-30/story-bady-secretarias-voltam-18-janeiro.jpg",
+      "credito_foto": "Imagem ilustrativa: Bernd Dittrich/Unsplash",
+      "texto": [
+        "O recesso de fim de ano da Prefeitura de Bady Bassitt vai de 21 de dezembro a 3 de janeiro, mas parte dos setores só volta a atender o público em 18 de janeiro de 2027, segundo a Prefeitura.",
+        "Reabrem em 18/1: Governo e Relações Institucionais; Administração, Finanças e Planejamento (com Lançadoria e Almoxarifado); o atendimento administrativo de Obras e Serviços Gerais; Cultura e Eventos, com a Biblioteca Monteiro Lobato; e Segurança, Trânsito e Defesa Civil.",
+        "Voltam antes, em 4 de janeiro: Assistência Social, Fundo Social, Geração de Renda, CRAS, CREAS, CCI e CadÚnico; Meio Ambiente e Urbanismo; e Indústria, Comércio e Desenvolvimento Econômico.",
+        "Na saúde, o Pronto Atendimento Alcimino Assis Lourenço funciona 24 horas, todos os dias, e a farmácia do PA abre diariamente das 7h às 19h."
+      ]
+    },
+    {
       "id": "2026-12-30-area-azul-r4-hora-2027",
       "data": "2026-12-30",
       "editoria": "SERVIÇO",

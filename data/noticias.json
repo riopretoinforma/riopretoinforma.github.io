@@ -1,6 +1,24 @@
 {
   "noticias": [
     {
+      "id": "2026-12-30-casa-thales-estabelecimento-de-saude",
+      "data": "2026-12-30",
+      "editoria": "CIDADE",
+      "destaque": false,
+      "titulo": "Casa Thales, que acolhe pacientes transplantados em Rio Preto, é reconhecida como estabelecimento de saúde",
+      "resumo": "Reconhecimento do Ministério da Saúde abre caminho para parcerias e programas do governo; casa vive de doações",
+      "fonte": "Diário da Região",
+      "link": "https://www.diariodaregiao.com.br/m/casa-thales-e-reconhecida-pelo-governo-federal-como-estabelecimento-de-saude.1796265041613",
+      "imagem": "https://riopretoinforma.github.io/midia/stories/2026-12-30/story-casa-thales-transplantados.jpg",
+      "foto": "https://riopretoinforma.github.io/midia/stories/2026-12-30/story-casa-thales-transplantados.jpg",
+      "credito_foto": "Imagem ilustrativa: Priscilla Du Preez/Unsplash",
+      "texto": [
+        "A unidade 3 da Casa de Acolhimento Thales Carvalho Zacharias, no bairro Nova Redentora, em Rio Preto, foi reconhecida pelo Ministério da Saúde como estabelecimento de saúde, segundo o Diário da Região. Com isso, a casa pode firmar novas parcerias e entrar em programas do governo.",
+        "Inaugurada em agosto de 2025, a unidade é a primeira do Noroeste paulista para pacientes transplantados. Tem 30 leitos em 10 quartos, médica responsável, enfermeira, psicóloga e cuidadoras 24 horas. Em um ano e quatro meses, recebeu mais de 250 pacientes e acompanhantes de vários estados.",
+        "A casa é gerida pela Associação Operação Alegria e vive de doações. Alimentos e produtos de limpeza e higiene podem ser entregues na Rua Dr. Raul Silva, 1.523, onde também são aceitos cupons fiscais sem CPF. Há ainda doação por Pix (CNPJ 29.822.183/0001-02, Associação Operação Alegria)."
+      ]
+    },
+    {
       "id": "2026-12-30-mirassol-hospital-regional-143-mil-atendimentos",
       "data": "2026-12-30",
       "editoria": "MIRASSOL",

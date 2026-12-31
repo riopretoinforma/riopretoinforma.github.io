@@ -1,6 +1,24 @@
 {
   "noticias": [
     {
+      "id": "2026-12-31-virada-sem-festa-publica-festas-e-precos",
+      "data": "2026-12-31",
+      "editoria": "LAZER",
+      "destaque": false,
+      "titulo": "Virada sem festa pública em Rio Preto: clubes, hotéis e bares cobram de R$ 110 a R$ 695",
+      "resumo": "Lista com as festas de Réveillon da cidade e o preço do ingresso adulto",
+      "fonte": "Diário da Região",
+      "link": "https://www.diariodaregiao.com.br/m/confira-a-programacao-em-rio-preto-para-aproveitar-a-virada-de-ano.1796265041546",
+      "imagem": "https://riopretoinforma.github.io/midia/feed/2026-12-31/car-virada-festas-precos-31-01.jpg",
+      "foto": "https://riopretoinforma.github.io/midia/feed/2026-12-31/car-virada-festas-precos-31-01.jpg",
+      "credito_foto": "Imagem ilustrativa: Michel Stockman/Unsplash",
+      "texto": [
+        "Rio Preto não terá evento público na virada de 2027, segundo o Diário da Região. A festa fica por conta de clubes, hotéis, bares e restaurantes, com ingressos de R$ 110 a R$ 695 para adultos.",
+        "Preços do ingresso adulto, conforme a lista do jornal: Rolê em Casa (chácara Viva 5, a partir das 22h), R$ 110; Rancho do Cabeça (21h às 2h), R$ 260 com open bar; Abdo's Grill (a partir das 22h), R$ 280; Vila Dionísio (a partir das 21h), R$ 280; Automóvel Clube (abertura às 22h), R$ 425 para convidados e R$ 350 para associados; Hotel Michelangelo (21h30 à 0h30), R$ 490; Coco Bambu do Shopping Iguatemi (21h às 2h30), R$ 600, com R$ 300 em consumação; Ipê Park Hotel (a partir das 19h), R$ 695. No Monte Líbano, o ingresso de associado custa R$ 420.",
+        "Os valores mudam conforme o lote. Vários locais têm espaço para crianças, e em muitos deles os pequenos até 5 anos não pagam. Vale confirmar o preço do dia antes de sair de casa."
+      ]
+    },
+    {
       "id": "2026-12-31-cobranca-upas-ubss-8-meses-sem-vigilantes",
       "data": "2026-12-31",
       "editoria": "COBRANÇA",

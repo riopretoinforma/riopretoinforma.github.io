@@ -1,6 +1,25 @@
 {
   "noticias": [
     {
+      "id": "2027-01-01-feriado-o-que-abre-e-fecha-rio-preto",
+      "data": "2027-01-01",
+      "editoria": "SERVIÇO",
+      "destaque": true,
+      "titulo": "Feriado de 1º de janeiro: o que abre e o que fecha em Rio Preto",
+      "resumo": "UPAs 24 horas, Farmácia Municipal Central das 8h às 14h e ônibus com tabela de domingo; shoppings, comércio e Mercadão fechados",
+      "fonte": "Diário da Região, com dados da Prefeitura de Rio Preto",
+      "link": "https://www.diariodaregiao.com.br/m/servicos-e-comercios-tem-horario-especial-em-rio-preto.1796265041578",
+      "imagem": "https://riopretoinforma.github.io/midia/feed/2027-01-01/car-feriado-1-janeiro-01.jpg",
+      "foto": "https://riopretoinforma.github.io/midia/feed/2027-01-01/car-feriado-1-janeiro-01.jpg",
+      "credito_foto": "Imagem ilustrativa: Pawel Czerwinski/Unsplash",
+      "texto": [
+        "Saúde: as quatro UPAs (Jaguaré, Tangará, Santo Antônio e Norte) funcionam 24 horas para urgência e emergência. As UBSs ficam fechadas até domingo (3). A Farmácia Municipal Central abre das 8h às 14h de 1º a 3 de janeiro; a unidade Norte fica fechada. A Telemedicina (0800 77 22 123) atende até as 19h.",
+        "Comércio e serviços: shoppings, lojas do centro e dos bairros e bancos fecham no feriado. O Mercadão Municipal fica fechado de 1º a 3 de janeiro. Os ônibus rodam com a tabela de domingo e feriado, e a Área Azul não cobra até sábado (2). Poupatempo e Ganha Tempo voltam na segunda; o SeMAE mantém plantão 24 horas.",
+        "Lazer: Zoológico, parques ecológicos, Cidade da Criança, Júpiter Olímpico, piscinas públicas, teatros e museu municipais ficam fechados até sábado (2).",
+        "Região: em Bady Bassitt, o Pronto Atendimento segue 24 horas. Em Mirassol, não há ônibus no sábado (2), segundo a Prefeitura."
+      ]
+    },
+    {
       "id": "2026-12-31-mirassol-pat-130-vagas-2027",
       "data": "2026-12-31",
       "editoria": "MIRASSOL",

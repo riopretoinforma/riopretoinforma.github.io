@@ -1,6 +1,25 @@
 {
   "noticias": [
     {
+      "id": "2026-12-31-cobranca-upas-ubss-8-meses-sem-vigilantes",
+      "data": "2026-12-31",
+      "editoria": "COBRANÇA",
+      "destaque": true,
+      "titulo": "UPAs e UBSs de Rio Preto estão há 8 meses sem vigilantes contratados; licitação só saiu agora",
+      "resumo": "Pregão de até R$ 4,3 milhões abre propostas em 18 de janeiro e inclui só 3 das 28 UBSs; Prefeitura não explicou o motivo",
+      "fonte": "Diário da Região",
+      "link": "https://www.diariodaregiao.com.br/m/apos-8-meses-sem-vigilancia-saude-abre-licitacao-de-r-4-3-mi-para-ubss-e-upas.1796265041645",
+      "imagem": "https://riopretoinforma.github.io/midia/feed/2026-12-31/car-vigilancia-saude-31-01.jpg",
+      "foto": "https://riopretoinforma.github.io/midia/feed/2026-12-31/car-vigilancia-saude-31-01.jpg",
+      "credito_foto": "Imagem ilustrativa: Szabolcs Antal/Unsplash",
+      "texto": [
+        "Desde maio, os prédios da Secretaria de Saúde de Rio Preto não têm vigilância terceirizada, segundo o Diário da Região. Nesse tempo, a segurança das UPAs e UBSs ficou com a Guarda Civil Municipal. No domingo (27), parte da tubulação de cobre do ar comprimido da UPA Norte foi furtada, e a unidade suspendeu a nebulização e o atendimento odontológico.",
+        "A Prefeitura abriu na quarta-feira (30) uma licitação de até R$ 4,3 milhões, com 24 postos fixos e 375 diárias extras. As propostas serão abertas em 18 de janeiro, e o contrato vale por um ano. O edital inclui as UPAs Norte, Jaguaré, Santo Antônio, Vila Toninho e Tangará, as UBSs Estoril, Anchieta e Eldorado, o Complexo Pró-Saúde, o CAPS de Engenheiro Schmitt e o Complexo de Doenças Crônicas Transmissíveis.",
+        "O próprio edital cita \"graves intercorrências\" no período sem contrato e agressões a profissionais. Rio Preto tem 28 UBSs, e a Prefeitura não explicou por que só três entraram na licitação, nem por que o serviço ficou oito meses parado.",
+        "Em nota, a Prefeitura disse que a GCM mantém policiamento nas UPAs e faz rondas, que as unidades têm câmeras e que as ocorrências de violência contra servidores caíram 42% entre outubro de 2025 e setembro de 2026."
+      ]
+    },
+    {
       "id": "2026-12-31-guia-da-virada-rio-preto-mirassol-bady",
       "data": "2026-12-31",
       "editoria": "SERVIÇO",

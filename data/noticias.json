@@ -1,6 +1,24 @@
 {
   "noticias": [
     {
+      "id": "2026-12-31-guia-da-virada-rio-preto-mirassol-bady",
+      "data": "2026-12-31",
+      "editoria": "SERVIÇO",
+      "destaque": true,
+      "titulo": "Guia da virada: o que abre e o que fecha hoje em Rio Preto, Mirassol e Bady Bassitt",
+      "resumo": "UPAs 24 horas, UBSs fechadas, Mercadão até 13h e ônibus com tabela de sábado em Rio Preto; em Mirassol, último ônibus às 17h30",
+      "fonte": "Prefeituras de Rio Preto, Mirassol e Bady Bassitt; Diário da Região",
+      "link": "https://www.mirassol.sp.gov.br/portal/noticias/0/3/9343/",
+      "imagem": "https://riopretoinforma.github.io/midia/feed/2026-12-31/car-guia-virada-3-cidades-31-01.jpg",
+      "foto": "https://riopretoinforma.github.io/midia/feed/2026-12-31/car-guia-virada-3-cidades-31-01.jpg",
+      "credito_foto": "Imagem ilustrativa: Cristian Escobar/Unsplash",
+      "texto": [
+        "Rio Preto: nesta quinta-feira (31), as UPAs funcionam 24 horas e as UBSs ficam fechadas até domingo (3). O Mercadão abre até 13h, o Zoológico até 12h e o Shopping Azul das 8h às 15h. Os ônibus rodam com a tabela de sábado e a Área Azul não cobra de 31/12 a 2/1. Não há evento público de virada na cidade.",
+        "Mirassol: o transporte coletivo tem horário especial hoje, com a última saída às 17h30 (linha Mais Park–Ipês–Gerotto–Laguna). As outras linhas encerram entre 16h15 e 17h20. No sábado (2), não há ônibus.",
+        "Bady Bassitt: o Pronto Atendimento funciona 24 horas e a farmácia do PA, das 7h às 19h. CRAS e CadÚnico voltam a atender em 4 de janeiro; as demais secretarias, em 18 de janeiro."
+      ]
+    },
+    {
       "id": "2026-12-30-casa-thales-estabelecimento-de-saude",
       "data": "2026-12-30",
       "editoria": "CIDADE",

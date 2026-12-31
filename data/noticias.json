@@ -1,6 +1,24 @@
 {
   "noticias": [
     {
+      "id": "2026-12-31-mirassol-pat-130-vagas-2027",
+      "data": "2026-12-31",
+      "editoria": "MIRASSOL",
+      "destaque": false,
+      "titulo": "PAT de Mirassol começa 2027 com 130 vagas de emprego",
+      "resumo": "Atendimento presencial a partir de segunda-feira (4), no Poupatempo da Rua Chile",
+      "fonte": "Prefeitura de Mirassol",
+      "link": "https://www.mirassol.sp.gov.br/portal/noticias/0/3/9346/",
+      "imagem": "https://riopretoinforma.github.io/midia/stories/2026-12-31/story-mirassol-pat-130-vagas.jpg",
+      "foto": "https://riopretoinforma.github.io/midia/stories/2026-12-31/story-mirassol-pat-130-vagas.jpg",
+      "credito_foto": "Imagem ilustrativa: Mina Rad/Unsplash",
+      "texto": [
+        "O Posto de Atendimento ao Trabalhador (PAT) de Mirassol tem 130 vagas de emprego abertas, em várias funções, para candidatos com e sem experiência, informou a Prefeitura.",
+        "O atendimento é presencial a partir de segunda-feira (4), no Poupatempo de Mirassol (Rua Chile, 3.326, bairro Souza), de segunda a sexta das 9h às 17h e aos sábados das 9h às 13h.",
+        "Leve currículo, carteira de trabalho, documento com foto e comprovante de residência, e informe o código da vaga desejada. As vagas podem ser preenchidas a qualquer momento."
+      ]
+    },
+    {
       "id": "2026-12-31-virada-sem-festa-publica-festas-e-precos",
       "data": "2026-12-31",
       "editoria": "LAZER",

@@ -1,6 +1,41 @@
 {
   "noticias": [
     {
+      "id": "2027-01-01-primeiro-bebe-2027-rio-preto",
+      "data": "2027-01-01",
+      "editoria": "CIDADE",
+      "destaque": false,
+      "titulo": "Luiz Miguel, nascido à 0h03 na Santa Casa, é o primeiro bebê de 2027 em Rio Preto",
+      "resumo": "Menino nasceu pelo SUS com 2,955 kg e 50 cm; mãe e filho passam bem",
+      "fonte": "Diário da Região e Santa Casa de Rio Preto",
+      "link": "https://www.diariodaregiao.com.br/m/luiz-miguel-e-o-primeiro-bebe-de-2027-a-nascer-em-rio-preto.1796265041671",
+      "imagem": "https://riopretoinforma.github.io/midia/stories/2027-01-01/story-primeiro-bebe-2027-rio-preto.jpg",
+      "foto": "https://riopretoinforma.github.io/midia/stories/2027-01-01/story-primeiro-bebe-2027-rio-preto.jpg",
+      "credito_foto": "Imagem ilustrativa: Seif Eddin Khayat/Unsplash",
+      "texto": [
+        "O primeiro morador de Rio Preto em 2027 chegou três minutos depois da virada. Luiz Miguel nasceu à 0h03 desta sexta-feira (1º) na Santa Casa, segundo a instituição, em informação publicada pelo Diário da Região.",
+        "Filho de Larissa Rodrigues de Sousa e Reginaldo Lourenço Belchior, o menino nasceu pelo SUS, com 2,955 quilos e 50 centímetros. Mãe e filho passam bem."
+      ]
+    },
+    {
+      "id": "2027-01-01-multas-notificacao-digital",
+      "data": "2027-01-01",
+      "editoria": "SERVIÇO",
+      "destaque": false,
+      "titulo": "Multa de trânsito passa a chegar só pelo celular a partir de hoje",
+      "resumo": "Donos de veículos e motoristas são ligados automaticamente ao Sistema de Notificação Eletrônica, no app CNH do Brasil",
+      "fonte": "Diário da Região e Ministério dos Transportes",
+      "link": "https://www.diariodaregiao.com.br/m/notificacoes-de-multas-passam-a-ser-digitais-a-partir-desta-sexta.1796265041690",
+      "imagem": "https://riopretoinforma.github.io/midia/stories/2027-01-01/story-multas-notificacao-digital.jpg",
+      "foto": "https://riopretoinforma.github.io/midia/stories/2027-01-01/story-multas-notificacao-digital.jpg",
+      "credito_foto": "Imagem ilustrativa: Erik Witsoe/Unsplash",
+      "texto": [
+        "Desde esta sexta-feira (1º), as notificações de multas de trânsito passam a ser enviadas por meio eletrônico em todo o país, informou o Diário da Região. Proprietários de veículos e condutores são vinculados automaticamente ao Sistema de Notificação Eletrônica (SNE), disponível no aplicativo CNH do Brasil e no portal de serviços da Senatran.",
+        "Segundo o Ministério dos Transportes, a mudança está prevista na Lei nº 14.440/2022, que fixou 1º de janeiro de 2027 como data de início. O objetivo, diz a pasta, é dar mais agilidade às comunicações e reduzir custos.",
+        "Para não perder prazos de defesa ou de pagamento com desconto, vale conferir se o cadastro no aplicativo está em dia."
+      ]
+    },
+    {
       "id": "2027-01-01-bady-balanco-2026-prefeitura",
       "data": "2027-01-01",
       "editoria": "BADY BASSITT",

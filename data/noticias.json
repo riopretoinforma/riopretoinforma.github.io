@@ -1,6 +1,25 @@
 {
   "noticias": [
     {
+      "id": "2027-01-01-mirassol-contrata-atacante-claudio-spinelli",
+      "data": "2027-01-01",
+      "editoria": "MIRASSOL",
+      "destaque": false,
+      "titulo": "Mirassol contrata o atacante argentino Claudio Spinelli, emprestado pelo Vasco até o fim de 2027",
+      "resumo": "Centroavante de 29 anos marcou 28 gols pelo Independiente del Valle em 2025 e já treina com o elenco de Mozart",
+      "fonte": "Diário da Região",
+      "link": "https://www.diariodaregiao.com.br/m/mirassol-anuncia-contratacao-do-atacante-argentino-claudio-spinelli-do-vasco.1796265041670",
+      "imagem": "https://riopretoinforma.github.io/midia/stories/2027-01-01/story-mirassol-spinelli-reforco.jpg",
+      "foto": "https://riopretoinforma.github.io/midia/stories/2027-01-01/story-mirassol-spinelli-reforco.jpg",
+      "credito_foto": "Imagem ilustrativa: Omar Ramadan/Unsplash",
+      "texto": [
+        "O Mirassol anunciou a contratação do atacante argentino Claudio Spinelli, de 29 anos, segundo o Diário da Região. O centroavante chega por empréstimo do Vasco até dezembro de 2027 e vai disputar o Campeonato Paulista, a Copa do Brasil e a Série A pelo time do técnico Mozart.",
+        "Spinelli se apresentou na segunda-feira (28), fez exames médicos e já participa da pré-temporada. Ele é o segundo reforço do Leão para 2027.",
+        "No Vasco, onde chegou em fevereiro de 2026, o argentino fez 37 jogos e marcou sete gols. Em 2025, pelo Independiente del Valle, do Equador, foram 28 gols, a melhor temporada da carreira.",
+        "A estreia do Mirassol em 2027 está marcada para 10 de janeiro, contra o São Paulo, no Morumbis."
+      ]
+    },
+    {
       "id": "2027-01-01-cobranca-venda-da-divida-segue-travada",
       "data": "2027-01-01",
       "editoria": "COBRANÇA",

@@ -1,6 +1,24 @@
 {
   "noticias": [
     {
+      "id": "2027-01-01-bady-balanco-2026-prefeitura",
+      "data": "2027-01-01",
+      "editoria": "BADY BASSITT",
+      "destaque": false,
+      "titulo": "Bady Bassitt: balanço de 2026 da Prefeitura cita Ideb 6,8 e financiamento do hospital, ainda sem data",
+      "resumo": "Vídeo de retrospectiva lista o financiamento do Hospital Municipal, o início da duplicação da Rodovia Maurício Goulart e a nota do Ideb",
+      "fonte": "Prefeitura de Bady Bassitt",
+      "link": "https://www.instagram.com/prefeituradebady/reel/DhnoCsLpUZ8/",
+      "imagem": "https://riopretoinforma.github.io/midia/stories/2027-01-01/story-bady-balanco-2026-ideb.jpg",
+      "foto": "https://riopretoinforma.github.io/midia/stories/2027-01-01/story-bady-balanco-2026-ideb.jpg",
+      "credito_foto": "Imagem ilustrativa: Allen Y/Unsplash",
+      "texto": [
+        "A Prefeitura de Bady Bassitt publicou em suas redes um balanço de 2026 com o trabalho das 12 secretarias. Entre os destaques, ela cita o financiamento assinado para construir o Hospital Municipal, o início da duplicação da Rodovia Maurício Goulart e a nota 6,8 no Ideb dos anos iniciais do ensino fundamental.",
+        "O balanço não traz prazo para a obra do hospital. Em dezembro, a Prefeitura anunciou a assinatura do financiamento, mas não informou o valor, o local nem a data de início da construção.",
+        "A maior parte das secretarias de Bady só volta ao atendimento normal em 18 de janeiro. O Pronto Atendimento funciona 24 horas durante o recesso."
+      ]
+    },
+    {
       "id": "2027-01-01-mirassol-contrata-atacante-claudio-spinelli",
       "data": "2027-01-01",
       "editoria": "MIRASSOL",

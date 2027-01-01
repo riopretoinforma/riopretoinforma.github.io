@@ -1,6 +1,25 @@
 {
   "noticias": [
     {
+      "id": "2027-01-01-cobranca-venda-da-divida-segue-travada",
+      "data": "2027-01-01",
+      "editoria": "COBRANÇA",
+      "destaque": false,
+      "titulo": "Justiça mantém travada a \"venda da dívida\" de Rio Preto; Prefeitura não diz o que fará",
+      "resumo": "TJ-SP negou recurso e manteve suspenso o trecho que fazia o município garantidor dos investidores",
+      "fonte": "Diário da Região",
+      "link": "https://www.diariodaregiao.com.br/m/tj-nega-pedido-da-prefeitura-e-venda-da-divida-segue-travada.1796265041604",
+      "imagem": "https://riopretoinforma.github.io/midia/feed/2027-01-01/car-venda-da-divida-01.jpg",
+      "foto": "https://riopretoinforma.github.io/midia/feed/2027-01-01/car-venda-da-divida-01.jpg",
+      "credito_foto": "Imagem ilustrativa: Sasun Bughdaryan/Unsplash",
+      "texto": [
+        "O Tribunal de Justiça de São Paulo negou, em 17 de dezembro, o pedido da Prefeitura de Rio Preto para derrubar a liminar que suspende parte da lei da \"venda da dívida\", segundo o Diário da Região. A decisão é da desembargadora Silvana Malandrino Mollo, da 3ª Câmara de Direito Público.",
+        "A lei, proposta pelo prefeito Coronel Fábio Candido (PL) e aprovada pela Câmara em outubro, autoriza a Prefeitura a vender créditos da dívida ativa, como IPTU e ISS atrasados, a investidores em troca de dinheiro imediato. Na votação, os vereadores rejeitaram 22 emendas. O texto não detalha os valores envolvidos.",
+        "O trecho suspenso pela 2ª Vara da Fazenda de Rio Preto previa que, se a lei fosse alterada ou revogada, o município assumiria a posição de garantidor perante os investidores. A Justiça proibiu contratos com essa garantia, sob multa de R$ 50 mil, mas permitiu negociações em que o risco fique com as instituições contratadas. A ação popular é do advogado Henrique Augusto Dias.",
+        "A Procuradoria do Município defende que a lei é legal, que não se trata de operação de crédito e que a ação popular não é o caminho para questioná-la. A assessoria da Prefeitura não informou que medida vai adotar depois da nova decisão."
+      ]
+    },
+    {
       "id": "2027-01-01-feriado-o-que-abre-e-fecha-rio-preto",
       "data": "2027-01-01",
       "editoria": "SERVIÇO",

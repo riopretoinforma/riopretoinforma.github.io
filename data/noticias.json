@@ -1,6 +1,62 @@
 {
   "noticias": [
     {
+      "id": "2027-01-02-domingo-lazer-reabre-rio-preto",
+      "data": "2027-01-02",
+      "editoria": "LAZER",
+      "destaque": false,
+      "titulo": "Domingo (3): parques, Cidade da Criança, Júpiter Olímpico e piscinas públicas reabrem em Rio Preto",
+      "resumo": "Parques e Cidade da Criança abrem das 9h às 17h; ônibus rodam com tabela de domingo",
+      "fonte": "Prefeitura de Rio Preto",
+      "link": "https://www.riopreto.sp.gov.br/noticias/confira-o-que-abre-e-fecha-no-feriado-de-ano-novo-1",
+      "imagem": "https://riopretoinforma.github.io/midia/feed/2027-01-02/car-domingo-3-lazer-01.jpg",
+      "foto": "https://riopretoinforma.github.io/midia/feed/2027-01-02/car-domingo-3-lazer-01.jpg",
+      "credito_foto": "Imagem ilustrativa: cin/Unsplash",
+      "texto": [
+        "Depois do feriado, o lazer volta neste domingo (3) em Rio Preto, segundo a Prefeitura. Os Parques Ecológicos Norte e Sul e a Cidade da Criança abrem das 9h às 17h, e o Júpiter Olímpico, das 8h às 22h.",
+        "As piscinas públicas dos centros esportivos Pinheirinho e Schmitt funcionam das 8h às 11h e das 14h às 17h. Segundo a Secretaria de Esportes, as piscinas públicas têm salva-vidas, e o Corpo de Bombeiros lembra: com criança na água, o adulto deve ficar a no máximo um braço de distância.",
+        "O transporte coletivo roda com tabela de domingo e feriado. A Farmácia Municipal Central abre das 8h às 14h e as UPAs atendem 24 horas. O Shopping Azul, o Shopping HB, o Mercadão e a Biblioteca Pública ficam fechados; os shoppings populares reabrem na segunda (4)."
+      ]
+    },
+    {
+      "id": "2027-01-02-cobranca-entidades-prioridades-prefeito-2027",
+      "data": "2027-01-02",
+      "editoria": "COBRANÇA",
+      "destaque": false,
+      "titulo": "Treze entidades cobram o prefeito para 2027: vigilantes nas UBSs, ar nas escolas, vagas em creche e o Centro",
+      "resumo": "OAB, sindicatos, Acirp, Ciesp e entidades sociais listaram as prioridades para o terceiro ano do mandato de Coronel Fábio Candido",
+      "fonte": "Diário da Região",
+      "link": "https://www.diariodaregiao.com.br/m/entidades-cobram-acoes-em-saude-educacao-e-economia-para-2027.1796265041715",
+      "imagem": "https://riopretoinforma.github.io/midia/stories/2027-01-02/story-cobranca-13-entidades-prefeito-2027.jpg",
+      "foto": "https://riopretoinforma.github.io/midia/stories/2027-01-02/story-cobranca-13-entidades-prefeito-2027.jpg",
+      "credito_foto": "Imagem ilustrativa: 2y.kang/Unsplash",
+      "texto": [
+        "Treze entidades, associações e sindicatos ouvidos pelo Diário da Região listaram o que o prefeito Coronel Fábio Candido (PL) deveria priorizar em 2027, terceiro ano de mandato. Saúde, educação, assistência social, emprego, transparência e o Centro aparecem entre as cobranças.",
+        "Na saúde, o SinSaúde pede a volta dos vigilantes às unidades municipais, materiais e equipes completas. A Saúde ficou oito meses sem contrato de vigilância e só agora abriu licitação de R$ 4,3 milhões para UBSs e UPAs, com propostas marcadas para 18 de janeiro.",
+        "Na educação, a ATEM cobra reforma das escolas, ar-condicionado nas salas e a revisão da redução de vagas na educação infantil. O Sindicato dos Servidores pede reposição das perdas salariais. A OAB quer mais visitas domiciliares a famílias vulneráveis, e a Associação Viva Centro pede segurança, limpeza, iluminação e calçadas na região central.",
+        "Pelo lado empresarial, Acirp, Sincomércio e Ciesp Noroeste Paulista pedem menos burocracia, licenças mais rápidas e mais diálogo com o setor produtivo. O presidente do Sincomércio afirmou que a cidade tem problemas de gestão na definição de prioridades.",
+        "O que a Prefeitura ainda não explicou: quando os vigilantes voltam às unidades de saúde e qual o plano para o ar-condicionado e as vagas de creche em 2027. A reportagem do Diário não traz resposta da Prefeitura. O Rio Preto Informa segue acompanhando."
+      ]
+    },
+    {
+      "id": "2027-01-02-salario-minimo-1743",
+      "data": "2027-01-02",
+      "editoria": "ECONOMIA",
+      "destaque": false,
+      "titulo": "Salário mínimo de R$ 1.743 já vale; valor novo entra no pagamento de fevereiro",
+      "resumo": "Reajuste é de R$ 122, ou 7,53%. Hora de trabalho passa a R$ 8,30",
+      "fonte": "Agência Estado, via Diário da Região, e Diário Oficial da União",
+      "link": "https://www.diariodaregiao.com.br/m/novo-salario-minimo-ja-esta-valendo.1796265041712",
+      "imagem": "https://riopretoinforma.github.io/midia/stories/2027-01-02/story-salario-minimo-1743.jpg",
+      "foto": "https://riopretoinforma.github.io/midia/stories/2027-01-02/story-salario-minimo-1743.jpg",
+      "credito_foto": "Imagem ilustrativa: Daniel Dan/Unsplash",
+      "texto": [
+        "O novo salário mínimo, de R$ 1.743, passou a valer na sexta-feira (1º). O reajuste é de R$ 122, ou 7,53%, sobre o piso anterior, de R$ 1.621, segundo o Decreto nº 13.219, publicado em edição extra do Diário Oficial da União.",
+        "Quem recebe o mínimo vê o valor novo no pagamento de fevereiro, referente a janeiro. Os pagamentos feitos em janeiro, referentes a dezembro, ainda seguem o valor antigo.",
+        "O decreto fixa o mínimo diário em R$ 58,10 e o valor da hora em R$ 8,30, considerando 210 horas por mês."
+      ]
+    },
+    {
       "id": "2027-01-02-bady-prefeitura-recesso-volta-segunda",
       "data": "2027-01-02",
       "editoria": "BADY BASSITT",

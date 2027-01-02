@@ -1,6 +1,43 @@
 {
   "noticias": [
     {
+      "id": "2027-01-02-mega-da-virada-quina-rio-preto",
+      "data": "2027-01-02",
+      "editoria": "CIDADE",
+      "destaque": false,
+      "titulo": "Mega da Virada: bolão do Riopreto Shopping leva R$ 183 mil na quina; 12 apostas da região foram premiadas",
+      "resumo": "Rio Preto teve quatro apostas com cinco acertos; nenhuma aposta da região levou o prêmio principal",
+      "fonte": "Diário da Região e Caixa",
+      "link": "https://www.diariodaregiao.com.br/m/doze-apostas-da-regiao-de-rio-preto-faturam-a-quina-na-mega-da-virada.1796265041699",
+      "imagem": "https://riopretoinforma.github.io/midia/stories/2027-01-02/story-mega-virada-quina-rio-preto.jpg",
+      "foto": "https://riopretoinforma.github.io/midia/stories/2027-01-02/story-mega-virada-quina-rio-preto.jpg",
+      "credito_foto": "Imagem ilustrativa: Daniel Dan/Unsplash",
+      "texto": [
+        "Doze apostas da região de Rio Preto acertaram cinco números da Mega da Virada, sorteada na sexta-feira (1º), segundo a Caixa e o Diário da Região. Os números sorteados no concurso 3.100 foram 05, 15, 35, 49, 54 e 59.",
+        "Em Rio Preto foram quatro apostas premiadas. O maior prêmio da região ficou com um bolão de 14 números e 50 cotas feito na Lotérica Menis, no Riopreto Shopping: R$ 183.230, o equivalente a nove quinas, cerca de R$ 3,6 mil por cota. As outras três apostas da cidade, duas feitas pela internet e uma na Pé Kent Loterias, na Redentora, ganharam R$ 20.358,90 cada.",
+        "Também houve apostas premiadas em Cardoso, Catanduva, José Bonifácio, Nhandeara, Olímpia, Santa Fé do Sul e Votuporanga. Sete apostas do país acertaram as seis dezenas e cada uma recebe R$ 129,3 milhões."
+      ]
+    },
+    {
+      "id": "2027-01-02-afogamento-27-mortes-regiao-2026",
+      "data": "2027-01-02",
+      "editoria": "CIDADE",
+      "destaque": false,
+      "titulo": "Região teve 27 mortes por afogamento em 2026, cinco delas em Rio Preto; Bombeiros pedem atenção nas férias",
+      "resumo": "Número caiu em relação a 2025, quando foram 60 mortes. Com criança na água, o adulto deve ficar a no máximo um braço de distância",
+      "fonte": "Diário da Região e Corpo de Bombeiros",
+      "link": "https://www.diariodaregiao.com.br/m/calor-extremo-amplifica-os-riscos-de-afogamento.1796265041706",
+      "imagem": "https://riopretoinforma.github.io/midia/stories/2027-01-02/story-afogamento-27-mortes-regiao.jpg",
+      "foto": "https://riopretoinforma.github.io/midia/stories/2027-01-02/story-afogamento-27-mortes-regiao.jpg",
+      "credito_foto": "Imagem ilustrativa: Markus Spiske/Unsplash",
+      "texto": [
+        "De janeiro a 18 de dezembro de 2026, 27 pessoas morreram afogadas na área do 13º Agrupamento de Bombeiros, que cobre a região de Rio Preto. Cinco das mortes foram em Rio Preto, segundo dados do Corpo de Bombeiros publicados pelo Diário da Região.",
+        "Os números são menores que os de 2025, quando a região registrou 60 mortes por afogamento e Rio Preto, 16.",
+        "Com o calor e as férias, os Bombeiros reforçam os cuidados. Com crianças, o adulto deve ficar a no máximo um braço de distância, e boias não substituem o colete salva-vidas homologado nem a supervisão. Em rios sem corredeira, a orientação é que a água não passe da altura do quadril. Bebida alcoólica antes de nadar e entrar em locais desconhecidos estão entre os principais riscos para adultos.",
+        "Segundo a Secretaria de Esportes e Lazer, quatro das cinco piscinas públicas de Rio Preto estão abertas e todas têm salva-vidas. Em emergência, ligue 193."
+      ]
+    },
+    {
       "id": "2027-01-02-sabado-o-que-abre-e-fecha-rio-preto",
       "data": "2027-01-02",
       "editoria": "SERVIÇO",

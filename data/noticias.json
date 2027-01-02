@@ -1,6 +1,41 @@
 {
   "noticias": [
     {
+      "id": "2027-01-02-bady-prefeitura-recesso-volta-segunda",
+      "data": "2027-01-02",
+      "editoria": "BADY BASSITT",
+      "destaque": false,
+      "titulo": "Prefeitura de Bady Bassitt sai do recesso de fim de ano na segunda-feira (4)",
+      "resumo": "Recesso vai até domingo (3); alguns setores têm datas e horários próprios de retorno",
+      "fonte": "Prefeitura de Bady Bassitt",
+      "link": "https://www.instagram.com/prefeituradebady/p/DhAyOuMFsxT/",
+      "imagem": "https://riopretoinforma.github.io/midia/stories/2027-01-02/story-bady-recesso-volta-segunda.jpg",
+      "foto": "https://riopretoinforma.github.io/midia/stories/2027-01-02/story-bady-recesso-volta-segunda.jpg",
+      "credito_foto": "Imagem ilustrativa: Jon Tyson/Unsplash",
+      "texto": [
+        "A Prefeitura de Bady Bassitt está em recesso de fim de ano de 21 de dezembro de 2026 a 3 de janeiro de 2027, segundo comunicado oficial. Com isso, o atendimento regular volta na segunda-feira (4).",
+        "De acordo com a Prefeitura, durante o recesso alguns serviços mantiveram atendimento e outros voltam em datas diferentes. As datas e horários de cada secretaria e departamento estão nos cards publicados no perfil oficial da Prefeitura."
+      ]
+    },
+    {
+      "id": "2027-01-02-mirassol-estreia-paulistao-2027",
+      "data": "2027-01-02",
+      "editoria": "MIRASSOL",
+      "destaque": false,
+      "titulo": "Faltam oito dias: Mirassol estreia no Paulistão 2027 contra o São Paulo, fora de casa, no domingo (10)",
+      "resumo": "Jogo será às 20h30; a primeira fase termina contra o Santos, no Maião",
+      "fonte": "Mirassol Futebol Clube e Federação Paulista de Futebol",
+      "link": "https://www.instagram.com/mirassolfc/p/DhQnBSNIP0A/",
+      "imagem": "https://riopretoinforma.github.io/midia/stories/2027-01-02/story-mirassol-estreia-paulistao-8-dias.jpg",
+      "foto": "https://riopretoinforma.github.io/midia/stories/2027-01-02/story-mirassol-estreia-paulistao-8-dias.jpg",
+      "credito_foto": "Imagem ilustrativa: Carlos Felipe Ramírez Mesa/Unsplash",
+      "texto": [
+        "O Mirassol abre a temporada 2027 no domingo, 10 de janeiro, às 20h30, contra o São Paulo, fora de casa, pela primeira rodada do Campeonato Paulista. A data consta da tabela detalhada da primeira fase divulgada pela Federação Paulista de Futebol e publicada pelo clube.",
+        "Segundo o Mirassol, o time fecha a primeira fase contra o Santos, no estádio José Maria de Campos Maia, o Maião.",
+        "Para a temporada, o clube vende o Passaporte do Leão, com desconto de 50% para mulheres e crianças de até 12 anos na arquibancada descoberta."
+      ]
+    },
+    {
       "id": "2027-01-02-area-azul-r4-o-que-mudou",
       "data": "2027-01-02",
       "editoria": "SERVIÇO",

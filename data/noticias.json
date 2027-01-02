@@ -1,6 +1,26 @@
 {
   "noticias": [
     {
+      "id": "2027-01-02-area-azul-r4-o-que-mudou",
+      "data": "2027-01-02",
+      "editoria": "SERVIÇO",
+      "destaque": false,
+      "titulo": "Área Azul de Rio Preto passa a custar R$ 4 a hora; prazo para regularizar sobe para cinco dias úteis",
+      "resumo": "Tarifa estava congelada desde janeiro de 2024. Taxa de regularização pós-uso passa a ser única, de R$ 36",
+      "fonte": "Emurb, via Diário da Região, e Prefeitura de Rio Preto",
+      "link": "https://www.diariodaregiao.com.br/m/prefeitura-aumenta-tarifa-da-area-azul-para-r-4-a-hora.1796265041098",
+      "imagem": "https://riopretoinforma.github.io/midia/feed/2027-01-02/car-area-azul-r4-01.jpg",
+      "foto": "https://riopretoinforma.github.io/midia/feed/2027-01-02/car-area-azul-r4-01.jpg",
+      "credito_foto": "Imagem ilustrativa: Luke Liscom/Unsplash",
+      "texto": [
+        "Desde 1º de janeiro, a hora na Área Azul de Rio Preto custa R$ 4, e não mais R$ 3,50. Segundo a Empresa Municipal de Urbanismo (Emurb), a tarifa estava congelada desde janeiro de 2024. O reajuste, de 14,29%, foi calculado com base na inflação do IPCA entre dezembro de 2023 e outubro de 2026, que somou 14,42%.",
+        "O prazo para regularizar uma pendência e evitar multa passou de um para cinco dias úteis. A regularização pós-utilização agora tem valor único de R$ 36 em toda a cidade, no lugar dos antigos R$ 21 e R$ 31,50.",
+        "Continuam valendo a tolerância de dez minutos, uma vez por dia, e a gratuidade de até duas horas para idosos e pessoas com deficiência nas vagas reservadas. O sistema tem 2.650 vagas.",
+        "Dá para pagar pelo QR Code das placas (Pix), pelo aplicativo Estacione Digital, pelo WhatsApp (17) 3202-1414, com os fiscais, em comércios credenciados, nas sete cabines da Emurb ou nos 20 parquímetros físicos.",
+        "Segundo a Prefeitura, não houve cobrança em 31/12, 1º/1 e neste sábado (2). A tarifa nova vale a partir do próximo dia de cobrança."
+      ]
+    },
+    {
       "id": "2027-01-02-mega-da-virada-quina-rio-preto",
       "data": "2027-01-02",
       "editoria": "CIDADE",

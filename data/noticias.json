@@ -1,6 +1,26 @@
 {
   "noticias": [
     {
+      "id": "2027-01-02-sabado-o-que-abre-e-fecha-rio-preto",
+      "data": "2027-01-02",
+      "editoria": "SERVIÇO",
+      "destaque": false,
+      "titulo": "Sábado (2): o que abre e o que fecha em Rio Preto; lazer volta no domingo",
+      "resumo": "Shopping Azul abre das 8h às 15h, ônibus rodam com tabela de sábado e a Área Azul segue sem cobrança",
+      "fonte": "Prefeitura de Rio Preto",
+      "link": "https://www.riopreto.sp.gov.br/noticias/confira-o-que-abre-e-fecha-no-feriado-de-ano-novo-1",
+      "imagem": "https://riopretoinforma.github.io/midia/feed/2027-01-02/car-sabado-2-janeiro-01.jpg",
+      "foto": "https://riopretoinforma.github.io/midia/feed/2027-01-02/car-sabado-2-janeiro-01.jpg",
+      "credito_foto": "Imagem ilustrativa: Alexander Faé/Unsplash",
+      "texto": [
+        "Neste sábado (2), o Shopping Azul abre das 8h às 15h, e o Shopping HB continua fechado até domingo. Os ônibus rodam com a tabela de sábado, os pontos de apoio funcionam das 7h às 19h e a Área Azul segue sem cobrança, segundo a Prefeitura de Rio Preto.",
+        "Na saúde, as UPAs Jaguaré, Tangará, Santo Antônio e Norte atendem 24 horas. A Farmácia Municipal Central abre das 8h às 14h, e a Norte fica fechada. As UBSs estão fechadas até domingo (3). A telemedicina (0800 77 22 123) atende até as 19h.",
+        "O Mercadão, o Poupatempo, o Ganha Tempo, os teatros, a Casa de Cultura e o Museu continuam fechados.",
+        "O lazer volta no domingo (3). Os Parques Ecológicos Norte e Sul e a Cidade da Criança abrem das 9h às 17h, o Júpiter Olímpico das 8h às 22h e as piscinas públicas do Pinheirinho e de Schmitt das 8h às 11h e das 14h às 17h.",
+        "Em Mirassol não há ônibus neste sábado. Em Bady Bassitt, o Pronto Atendimento funciona 24 horas."
+      ]
+    },
+    {
       "id": "2027-01-01-primeiro-bebe-2027-rio-preto",
       "data": "2027-01-01",
       "editoria": "CIDADE",
